@@ -1,0 +1,322 @@
+1
+00:00:00,310 --> 00:00:03,870
+So we've looked at how
+to use contrasts for
+
+2
+00:00:03,870 --> 00:00:06,870
+creating compositions
+using abstract shapes.
+
+3
+00:00:06,870 --> 00:00:11,020
+And now I'm going to take some of those
+same compositions and just switch
+
+4
+00:00:11,020 --> 00:00:16,710
+the abstract shapes, switch those
+graphic forms out for typographic forms.
+
+5
+00:00:17,900 --> 00:00:20,900
+So let's start out by looking at scale and
+form.
+
+6
+00:00:22,300 --> 00:00:27,310
+So before we'd had a very large circle and
+a very small square, so
+
+7
+00:00:27,310 --> 00:00:31,170
+if we were to replace those
+with typographic forms,
+
+8
+00:00:31,170 --> 00:00:34,745
+we might get a composition that
+looked something like this.
+
+9
+00:00:34,745 --> 00:00:38,280
+And the reason why I'm gonna very
+quickly do this with type and
+
+10
+00:00:38,280 --> 00:00:41,960
+switch it out is just to kinda
+illustrate some of the same concepts and
+
+11
+00:00:41,960 --> 00:00:46,700
+how those concepts in composition work
+with letter forms as supposed to objects.
+
+12
+00:00:47,830 --> 00:00:52,160
+So in this case,
+we'd be looking at the letters O and
+
+13
+00:00:52,160 --> 00:00:55,610
+the letter H as being different forms.
+
+14
+00:00:55,610 --> 00:00:58,490
+They will be the same typeface,
+but actually,
+
+15
+00:00:58,490 --> 00:01:01,030
+the form would be the letters
+that we're choosing.
+
+16
+00:01:02,450 --> 00:01:05,888
+So if we then start to think
+about how to add texture,
+
+17
+00:01:05,888 --> 00:01:10,439
+that would really be about the kinda
+typeface that we were choosing.
+
+18
+00:01:10,439 --> 00:01:15,246
+So you can see here that
+one typeface is sans serif.
+
+19
+00:01:15,246 --> 00:01:19,820
+The other is a very decorative
+ornamental initial cap.
+
+20
+00:01:19,820 --> 00:01:24,577
+So there's two very, very different
+feelings to have those typefaces drawn to
+
+21
+00:01:24,577 --> 00:01:26,855
+kinda the texture of the letter form.
+
+22
+00:01:26,855 --> 00:01:32,435
+[BLANK AUDIO] So now, if we keep going and
+try and look at scale, form,
+
+23
+00:01:32,435 --> 00:01:38,645
+texture and direction with type, you can
+see we're starting to get a composition
+
+24
+00:01:38,645 --> 00:01:44,409
+that feels that it's working in a similar
+way to how we looked with objects.
+
+25
+00:01:44,409 --> 00:01:48,337
+You're getting direction out of certain
+shapes of letter forms, like the A,
+
+26
+00:01:48,337 --> 00:01:49,122
+for instance.
+
+27
+00:01:49,122 --> 00:01:53,882
+The B has some formal qualities very
+different from the other letters.
+
+28
+00:01:53,882 --> 00:01:58,668
+So we can use what we've learned in
+our composition class and really use
+
+29
+00:01:58,668 --> 00:02:03,640
+that as a way to experiment with type and
+look at typographic form as well.
+
+30
+00:02:05,090 --> 00:02:07,390
+So let's take one of the other
+examples that we looked at.
+
+31
+00:02:07,390 --> 00:02:10,595
+We looked at weight and form together, and
+
+32
+00:02:10,595 --> 00:02:15,410
+we'd looked at three different shapes
+with three different tones to them.
+
+33
+00:02:15,410 --> 00:02:18,290
+So again,
+we could look at perhaps three different
+
+34
+00:02:19,410 --> 00:02:24,140
+typefaces with three different
+weights to each letter form.
+
+35
+00:02:26,310 --> 00:02:30,720
+If we then start to look at how those
+might work in terms of how they're
+
+36
+00:02:30,720 --> 00:02:35,830
+composed within space, we can see that,
+again, we're disrupting
+
+37
+00:02:35,830 --> 00:02:40,710
+legibility of this point and we're no
+longer sure where to start reading.
+
+38
+00:02:40,710 --> 00:02:45,180
+But the letter forms now become a little
+bit more like elements in the composition.
+
+39
+00:02:46,710 --> 00:02:51,680
+So as we add other aspects of composition,
+we add scale here,
+
+40
+00:02:53,510 --> 00:02:56,380
+and then we add some
+direction to the composition.
+
+41
+00:02:56,380 --> 00:02:58,410
+You can see that these
+typographic elements,
+
+42
+00:02:58,410 --> 00:03:02,750
+when they're broken down into single
+letters, they actually function in a very,
+
+43
+00:03:02,750 --> 00:03:07,770
+very similar way to how the objects were
+functioning in our other compositions.
+
+44
+00:03:09,480 --> 00:03:10,490
+Where it changes and
+
+45
+00:03:10,490 --> 00:03:15,260
+they function a little bit less is when
+we start to reach a level of complexity
+
+46
+00:03:15,260 --> 00:03:20,770
+where again, the form becomes a little
+bit noisy and a little bit overwhelming.
+
+47
+00:03:20,770 --> 00:03:24,471
+And part of the reason why we're not
+really use to this with typography,
+
+48
+00:03:24,471 --> 00:03:26,351
+apart from perhaps in ransom notes,
+
+49
+00:03:26,351 --> 00:03:30,312
+is because we're not used to seeing
+single letters in different typefaces.
+
+50
+00:03:30,312 --> 00:03:33,540
+We're used to seeing words
+in different typefaces.
+
+51
+00:03:33,540 --> 00:03:37,953
+So at this stage it becomes quite
+difficult to think about this as
+
+52
+00:03:37,953 --> 00:03:42,283
+typography, and it becomes
+a little bit more like lettering,
+
+53
+00:03:42,283 --> 00:03:45,892
+working really with just
+letters in a composition.
+
+54
+00:03:45,892 --> 00:03:50,231
+So at this stage I'm not really thinking
+about legibility or readability,
+
+55
+00:03:50,231 --> 00:03:53,500
+how things make sense, or
+if they even say anything.
+
+56
+00:03:53,500 --> 00:03:56,690
+I'm just looking at
+the letter forms as forms.
+
+57
+00:03:56,690 --> 00:03:59,842
+You could actually counteract this
+a little bit if you took away that
+
+58
+00:03:59,842 --> 00:04:02,200
+typographic cacophony.
+
+59
+00:04:02,200 --> 00:04:05,900
+If we look at this composition, for
+instance, and we tried to replicate that,
+
+60
+00:04:05,900 --> 00:04:10,800
+this one typographically, and we did
+it with actually a family of typefaces.
+
+61
+00:04:10,800 --> 00:04:14,250
+So here it's all in universe,
+for instance.
+
+62
+00:04:14,250 --> 00:04:17,180
+Suddenly, it feels a little
+bit more harmonious.
+
+63
+00:04:17,180 --> 00:04:21,460
+And so perhaps when working
+with letter forms in this way,
+
+64
+00:04:21,460 --> 00:04:27,500
+a better strategy might be to work
+with a family that has a broad range,
+
+65
+00:04:27,500 --> 00:04:30,670
+a lot of different weights and
+a lot of different condensed and
+
+66
+00:04:30,670 --> 00:04:35,600
+extended versions, rather than working
+with a range of different typefaces.

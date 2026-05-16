@@ -1,0 +1,357 @@
+1
+00:00:00,380 --> 00:00:03,860
+We've look at typographic
+terminology to do with letters and
+
+2
+00:00:03,860 --> 00:00:06,170
+to do with words, and
+now we're going to look and
+
+3
+00:00:06,170 --> 00:00:10,810
+see what happens to that terminology
+when we look at a block of text.
+
+4
+00:00:10,810 --> 00:00:12,686
+And they get suddenly more complicated,
+
+5
+00:00:12,686 --> 00:00:15,160
+there's a whole new set of
+terms that are introduced.
+
+6
+00:00:16,340 --> 00:00:21,830
+When the text is set in a block like this
+to be read, it's called body text, and
+
+7
+00:00:21,830 --> 00:00:26,150
+one of the first things to think about
+is how that text is going to be aligned.
+
+8
+00:00:26,150 --> 00:00:31,160
+The two most commonly used settings for
+text are either justified or range left.
+
+9
+00:00:31,160 --> 00:00:34,890
+So here let's look at range left,
+also known as rag right.
+
+10
+00:00:34,890 --> 00:00:38,565
+When the text is range left, you can see
+on the left hand side it aligns evenly,
+
+11
+00:00:38,565 --> 00:00:43,610
+whereas on the right hand
+side it's uneven or rugged.
+
+12
+00:00:43,610 --> 00:00:47,957
+When the text is justified text,
+you can see that it's even on both sides,
+
+13
+00:00:47,957 --> 00:00:52,442
+both the left and the right, and it tends
+to form more of a square solid shape,
+
+14
+00:00:52,442 --> 00:00:56,513
+whereas range left tends to look
+a little more friendly, I think, and
+
+15
+00:00:56,513 --> 00:00:58,530
+it's a little bit easier to read.
+
+16
+00:00:59,940 --> 00:01:04,000
+If you're setting range left text,
+you probably want to have 9 to 12 words
+
+17
+00:01:04,000 --> 00:01:07,874
+in your line length, and this area
+across here, this is the line length,
+
+18
+00:01:07,874 --> 00:01:12,058
+which is also known as the measure,
+and that's about 60 to 70 characters,
+
+19
+00:01:12,058 --> 00:01:14,760
+which is a comfortable amount to read for
+anybody.
+
+20
+00:01:14,760 --> 00:01:17,299
+It means they get to
+the end of the line and
+
+21
+00:01:17,299 --> 00:01:21,054
+can easily find their way to
+the beginning of the next line.
+
+22
+00:01:21,054 --> 00:01:26,096
+And justified text has a few more words
+per line, and it gives you a little
+
+23
+00:01:26,096 --> 00:01:30,905
+bit more characters per line as well,
+probably around 70 or 80.
+
+24
+00:01:30,905 --> 00:01:34,120
+So, justified text can be
+a little bit more economical, but
+
+25
+00:01:34,120 --> 00:01:37,140
+it can feel a little harsher on the page.
+
+26
+00:01:37,140 --> 00:01:41,965
+Another aspect of typography that can
+dramatically affect how type looks and
+
+27
+00:01:41,965 --> 00:01:44,770
+its legibility Is
+something called leading.
+
+28
+00:01:44,770 --> 00:01:47,120
+So here's two pieces of typography.
+
+29
+00:01:47,120 --> 00:01:49,250
+The type size is 9 point, the same.
+
+30
+00:01:49,250 --> 00:01:53,110
+And the leading is 12 point,
+which is also the same.
+
+31
+00:01:53,110 --> 00:01:56,690
+So what that 12 point refers to
+is the leading that the 9 point
+
+32
+00:01:56,690 --> 00:01:58,430
+type is sitting on.
+
+33
+00:01:58,430 --> 00:02:01,290
+And leading is basically the space that
+
+34
+00:02:01,290 --> 00:02:04,269
+exists in the lines of type
+from baseline to baseline.
+
+35
+00:02:05,360 --> 00:02:09,360
+So if you imagine these baselines being
+visible, you could measure that space,
+
+36
+00:02:09,360 --> 00:02:14,330
+and it wouldn't necessarily be
+the same measurement as the type size.
+
+37
+00:02:14,330 --> 00:02:17,100
+So let's see what happens
+when we change the leading.
+
+38
+00:02:17,100 --> 00:02:21,164
+So here's two samples of type, the same
+type size but set with different leading,
+
+39
+00:02:21,164 --> 00:02:24,400
+and you can see straight away
+how different they look.
+
+40
+00:02:24,400 --> 00:02:28,730
+They're both 9 point type, but the one on
+the right is much, much easier to read.
+
+41
+00:02:28,730 --> 00:02:31,380
+So, here you can see the type
+is 9 point on 9 point.
+
+42
+00:02:31,380 --> 00:02:33,400
+So that's very tight.
+
+43
+00:02:33,400 --> 00:02:36,040
+There's very little space
+between each line of type,
+
+44
+00:02:36,040 --> 00:02:40,490
+and that's called being set solid when the
+type size and the leading are the same.
+
+45
+00:02:40,490 --> 00:02:44,440
+With the 9 on 16, you can see there's
+much more space between the lines.
+
+46
+00:02:44,440 --> 00:02:47,600
+They're clearly visible, and
+this might be too much leading, and
+
+47
+00:02:47,600 --> 00:02:49,980
+the way that you can tell if
+your leading is too much or
+
+48
+00:02:49,980 --> 00:02:53,300
+too little is really just to think
+about the comfort of reading.
+
+49
+00:02:53,300 --> 00:02:55,910
+When you get to the end of a line,
+how easy is it for
+
+50
+00:02:55,910 --> 00:02:59,190
+you to travel back to
+the beginning of the next line?
+
+51
+00:02:59,190 --> 00:03:01,050
+Do you lose your way?
+
+52
+00:03:01,050 --> 00:03:03,470
+Or is your eye taken there quite easily?
+
+53
+00:03:03,470 --> 00:03:07,570
+On the left, the lines are too tight
+together, so that might be confusing, but
+
+54
+00:03:07,570 --> 00:03:11,550
+on the right they might be so
+loose that you can also lose your way.
+
+55
+00:03:11,550 --> 00:03:16,030
+A handy trick to tell if your leading's
+approximately right on the computer
+
+56
+00:03:16,030 --> 00:03:18,960
+is just to take your cursor and
+highlight the text.
+
+57
+00:03:18,960 --> 00:03:22,700
+If you can see too much space between
+the black bars that are formed,
+
+58
+00:03:22,700 --> 00:03:24,470
+then your type probably
+has too much leading.
+
+59
+00:03:24,470 --> 00:03:26,140
+And if you can't see any space at all,
+
+60
+00:03:26,140 --> 00:03:28,480
+your type probably needs
+a little bit more leading.
+
+61
+00:03:29,990 --> 00:03:35,180
+We've looked at point sizes and how that's
+measured from typesetting on a body, but
+
+62
+00:03:35,180 --> 00:03:39,160
+let's look at how different typefaces
+can appear to be visually different,
+
+63
+00:03:39,160 --> 00:03:41,160
+even though they're the same type size.
+
+64
+00:03:41,160 --> 00:03:44,960
+So here's three different typefaces,
+and these would all be the same size.
+
+65
+00:03:44,960 --> 00:03:46,439
+They'd all be on the same body.
+
+66
+00:03:46,439 --> 00:03:49,320
+They might be all 72 point, for instance.
+
+67
+00:03:49,320 --> 00:03:52,990
+But they certainly don't appear
+to visually be the same size.
+
+68
+00:03:52,990 --> 00:03:55,400
+So even though all three
+typefaces are on the same body,
+
+69
+00:03:55,400 --> 00:03:58,940
+you can see the typeface in
+the middle is visually much larger.
+
+70
+00:03:58,940 --> 00:04:01,620
+It has a much larger x height.
+
+71
+00:04:01,620 --> 00:04:04,140
+It has shorter ascenders and descenders.
+
+72
+00:04:04,140 --> 00:04:06,880
+So it's taking up more
+space within the body and
+
+73
+00:04:06,880 --> 00:04:09,630
+this is worth thinking about,
+because when you set type,
+
+74
+00:04:09,630 --> 00:04:14,070
+it isn't just the point size that's gonna
+affect how the type visually appears.
+
+75
+00:04:14,070 --> 00:04:15,973
+It's also the typeface that you choose.

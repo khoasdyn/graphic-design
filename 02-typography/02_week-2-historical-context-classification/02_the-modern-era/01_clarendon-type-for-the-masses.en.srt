@@ -1,0 +1,269 @@
+1
+00:00:01,410 --> 00:00:05,600
+At the beginning of the 19th century,
+traditional Roman book typography had
+
+2
+00:00:05,600 --> 00:00:09,150
+reached a pinnacle of refinement
+in modern serifs like Didot.
+
+3
+00:00:10,640 --> 00:00:14,630
+But the context in which
+typography existed was changing.
+
+4
+00:00:14,630 --> 00:00:19,410
+The Industrial Revolution was underway
+in Western Europe and the United States.
+
+5
+00:00:19,410 --> 00:00:23,710
+People were moving from the country to
+the cities, taking jobs in factories and
+
+6
+00:00:23,710 --> 00:00:28,810
+offices, buying manufactured goods in
+department stores, reading newspapers and
+
+7
+00:00:28,810 --> 00:00:29,950
+novels.
+
+8
+00:00:29,950 --> 00:00:34,270
+And typography was the common medium
+of communication in this new literate
+
+9
+00:00:34,270 --> 00:00:35,919
+urban consumer society.
+
+10
+00:00:37,500 --> 00:00:38,680
+So in this case study,
+
+11
+00:00:38,680 --> 00:00:42,630
+we're going to look at a type face
+that came out of this new context.
+
+12
+00:00:42,630 --> 00:00:43,890
+The type face, Clarendon.
+
+13
+00:00:45,970 --> 00:00:51,017
+With the emergence of a literate mass
+market, came all sorts of new uses for
+
+14
+00:00:51,017 --> 00:00:51,720
+type.
+
+15
+00:00:51,720 --> 00:00:56,480
+Instead of just existing in books,
+type now appeared on posters and
+
+16
+00:00:56,480 --> 00:01:00,960
+fliers, on product packaging and
+in advertisements.
+
+17
+00:01:02,625 --> 00:01:07,150
+And these new roles for type, demanded
+letter forms that were larger, bolder and
+
+18
+00:01:07,150 --> 00:01:09,080
+more eye-catching.
+
+19
+00:01:09,080 --> 00:01:13,180
+Traditional metal type could only get so
+big before it became too heavy and
+
+20
+00:01:13,180 --> 00:01:15,260
+unwieldy to print with.
+
+21
+00:01:15,260 --> 00:01:20,280
+So it was a real breakthrough when in
+1823, an American type manufacturer
+
+22
+00:01:20,280 --> 00:01:25,120
+named Darius Wells developed a process for
+manufacturing type out of wood.
+
+23
+00:01:26,210 --> 00:01:29,570
+Wood type was a lot lighter than
+metal type and it allowed for
+
+24
+00:01:29,570 --> 00:01:32,820
+the design of larger,
+more complex letter forms.
+
+25
+00:01:34,890 --> 00:01:36,920
+Over the course of the 19th century,
+
+26
+00:01:36,920 --> 00:01:41,210
+type designers and founders,
+companies that produced type,
+
+27
+00:01:41,210 --> 00:01:47,520
+competed with one another to produce ever
+more novel and exotic typographic forms.
+
+28
+00:01:47,520 --> 00:01:52,200
+They designed ultra bold modern
+serifs called fat faces.
+
+29
+00:01:52,200 --> 00:01:56,380
+They lobbed the serifs of of type
+altogether to create the first san serifs.
+
+30
+00:01:56,380 --> 00:02:00,330
+They designed type that
+looked three dimensional and
+
+31
+00:02:00,330 --> 00:02:04,020
+type with patterns, ornaments, and
+textures incorporated into it.
+
+32
+00:02:05,190 --> 00:02:09,070
+And in the printing of the time, these
+different type styles were often combined
+
+33
+00:02:09,070 --> 00:02:13,919
+into eclectic compositions designed to
+shout their message as loudly as possible.
+
+34
+00:02:15,470 --> 00:02:18,650
+One style from this period
+that has remained popular
+
+35
+00:02:18,650 --> 00:02:22,050
+is what was at the time
+called Egyptian style type.
+
+36
+00:02:22,050 --> 00:02:24,320
+And is today called slab serif type.
+
+37
+00:02:24,320 --> 00:02:28,610
+The most successful Egyptian
+typeface is Clarendon.
+
+38
+00:02:28,610 --> 00:02:32,999
+Designed in around 1845 by
+the English designer Robert Besley.
+
+39
+00:02:34,040 --> 00:02:35,410
+So let's take a closer look.
+
+40
+00:02:36,700 --> 00:02:41,210
+Slab serifs get their name from
+their thick, block-like serifs.
+
+41
+00:02:41,210 --> 00:02:46,000
+Egyptians, like Clarendon, also have
+distinctive ornate looking terminals
+
+42
+00:02:46,000 --> 00:02:50,990
+on letters, like the c, r, and
+y in this word, called ball terminals.
+
+43
+00:02:52,140 --> 00:02:55,420
+Slab serifs usually have a vertical axis.
+
+44
+00:02:55,420 --> 00:02:57,810
+And they tend to have
+a very large x-height,
+
+45
+00:02:57,810 --> 00:03:00,370
+which gives them a sturdy industrial look.
+
+46
+00:03:02,070 --> 00:03:03,910
+So why Egyptian?
+
+47
+00:03:03,910 --> 00:03:07,570
+Well, the 19th century was the age
+of European imperialism and
+
+48
+00:03:07,570 --> 00:03:09,670
+exploration in Africa and Asia.
+
+49
+00:03:09,670 --> 00:03:14,340
+And there was a popular obsession in
+Europe with what were perceived as exotic
+
+50
+00:03:14,340 --> 00:03:15,470
+cultures and aesthetics.
+
+51
+00:03:16,490 --> 00:03:21,280
+So the name Egyptian may simply have been
+an effort to associate the exotic forms of
+
+52
+00:03:21,280 --> 00:03:24,415
+this type style with
+this romantic fetish for
+
+53
+00:03:24,415 --> 00:03:26,890
+foreignness that was present
+in Europe at the time.
+
+54
+00:03:28,650 --> 00:03:32,958
+Unsurprisingly, because of
+their distinctively ornate and
+
+55
+00:03:32,958 --> 00:03:37,017
+exotic forms and
+their sturdy industrial construction,
+
+56
+00:03:37,017 --> 00:03:41,737
+slab serifs today conjure up
+associations with the Victorian era,
+
+57
+00:03:41,737 --> 00:03:45,321
+with industrialism,
+spectacle, and ornament.

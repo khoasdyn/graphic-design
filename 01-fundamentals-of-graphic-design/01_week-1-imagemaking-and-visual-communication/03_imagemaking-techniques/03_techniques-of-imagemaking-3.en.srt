@@ -1,0 +1,387 @@
+1
+00:00:01,230 --> 00:00:05,060
+Another aspect of image-making
+to think about is cropping.
+
+2
+00:00:05,060 --> 00:00:10,390
+What this means is how close up to or
+how far away you are from your image,
+
+3
+00:00:10,390 --> 00:00:13,750
+and this determines exactly what
+you're gonna see of the image.
+
+4
+00:00:13,750 --> 00:00:16,640
+So here for instance,
+we can see a closeup of the apple, but
+
+5
+00:00:16,640 --> 00:00:18,960
+we can still determine that it's an apple.
+
+6
+00:00:18,960 --> 00:00:22,570
+There's still enough visual information
+there to let us know what it is.
+
+7
+00:00:22,570 --> 00:00:27,329
+So sometimes it's useful to think about,
+what is the closest that I can get to my
+
+8
+00:00:27,329 --> 00:00:31,308
+object and still represent it in
+a recognizable way versus what's
+
+9
+00:00:31,308 --> 00:00:36,301
+the furthest away that I could get from my
+object and still have it be recognizable?
+
+10
+00:00:36,301 --> 00:00:40,540
+And this notion of recognizability
+can really be pushed in image making.
+
+11
+00:00:40,540 --> 00:00:42,360
+Particularly in an exercise like this,
+
+12
+00:00:42,360 --> 00:00:45,750
+where you're making a lot of different
+versions of images of the same object.
+
+13
+00:00:47,690 --> 00:00:50,770
+So for instance, this image might
+only really look like an apple
+
+14
+00:00:50,770 --> 00:00:55,320
+in the context of you seeing it in a group
+of images with a bunch of other apples.
+
+15
+00:00:55,320 --> 00:00:58,610
+On its own you might have a hard
+time recognizing what it is.
+
+16
+00:00:58,610 --> 00:01:02,520
+But that's okay in this instance, because
+part of what we're trying to do here
+
+17
+00:01:02,520 --> 00:01:04,490
+is get you to experiment
+with different techniques,
+
+18
+00:01:04,490 --> 00:01:06,450
+and they're not always going to work.
+
+19
+00:01:09,370 --> 00:01:11,950
+So try things that you
+don't know how to use.
+
+20
+00:01:11,950 --> 00:01:16,240
+Try things you haven't done before, maybe
+for some people that might mean looking at
+
+21
+00:01:16,240 --> 00:01:20,720
+technology and trying to use new programs
+that they may be uncomfortable with.
+
+22
+00:01:20,720 --> 00:01:23,910
+For other people it might be
+getting more hands on skills and
+
+23
+00:01:23,910 --> 00:01:25,540
+working off the computer.
+
+24
+00:01:25,540 --> 00:01:30,280
+But try whatever you can and just really
+experiment and just see what happens.
+
+25
+00:01:32,460 --> 00:01:36,560
+Part of what I think is valuable about
+this kind of visual experimentation,
+
+26
+00:01:36,560 --> 00:01:41,310
+is that you really push the boundaries of
+denotation and understand where they lie.
+
+27
+00:01:41,310 --> 00:01:44,590
+You're really testing when is this
+image going to break down, and
+
+28
+00:01:44,590 --> 00:01:48,790
+stop being readable as the object that
+it was intended to be readable as.
+
+29
+00:01:48,790 --> 00:01:50,550
+When does this apple stop being an apple?
+
+30
+00:01:52,630 --> 00:01:56,810
+Another aspect of image making that
+you can think about is texture.
+
+31
+00:01:56,810 --> 00:02:00,510
+We quite often think about things being
+very flat in a digital world, and
+
+32
+00:02:00,510 --> 00:02:03,010
+having a pixel texture.
+
+33
+00:02:03,010 --> 00:02:08,110
+But if you're making images by hand, and
+with objects, and paint, and raw materials
+
+34
+00:02:08,110 --> 00:02:13,410
+onto different surfaces, quite often that
+texture can be much, much more important.
+
+35
+00:02:13,410 --> 00:02:17,400
+So sometimes even the simplest element,
+the simplest representation of that object
+
+36
+00:02:17,400 --> 00:02:19,389
+with a little texture,
+can be really interesting.
+
+37
+00:02:22,310 --> 00:02:26,210
+And one of the things that can
+accentuate the texture of an object or
+
+38
+00:02:26,210 --> 00:02:29,220
+of an illustration can be a contrast.
+
+39
+00:02:29,220 --> 00:02:33,380
+So here we can see there's two
+different ways of making this image.
+
+40
+00:02:33,380 --> 00:02:35,988
+There's the soft crayon line, but
+
+41
+00:02:35,988 --> 00:02:40,688
+then mixed with this very rough and
+textured collage element.
+
+42
+00:02:40,688 --> 00:02:43,800
+So the contrast is actually
+what's giving the texture, or
+
+43
+00:02:43,800 --> 00:02:45,200
+making the texture be visible.
+
+44
+00:02:46,410 --> 00:02:49,940
+So often it can be really interesting
+to take different processes and
+
+45
+00:02:49,940 --> 00:02:53,880
+different kinds of materials and
+image making techniques and mix them up.
+
+46
+00:02:53,880 --> 00:02:55,180
+Mix them together.
+
+47
+00:02:55,180 --> 00:02:57,320
+So maybe take something
+you're very familiar with and
+
+48
+00:02:57,320 --> 00:03:01,430
+something you're less familiar with and
+see what happens when you pair the two.
+
+49
+00:03:01,430 --> 00:03:05,190
+One of the best things about this is
+quite often the images that you make
+
+50
+00:03:05,190 --> 00:03:07,100
+can end up being quite surprising.
+
+51
+00:03:07,100 --> 00:03:10,950
+And again, surprising to the viewer, but
+also to surprising to you as an image
+
+52
+00:03:10,950 --> 00:03:13,740
+maker, and
+that means they get to be fun to make.
+
+53
+00:03:13,740 --> 00:03:17,510
+And quite often, the more that you can
+mix these different ways of working, and
+
+54
+00:03:17,510 --> 00:03:19,690
+the more unexpected the work becomes,
+
+55
+00:03:19,690 --> 00:03:23,960
+and the image making becomes,
+then the more original the image becomes.
+
+56
+00:03:23,960 --> 00:03:27,620
+And you start to make things that,
+not only, surprise yourself, but
+
+57
+00:03:27,620 --> 00:03:30,785
+they're images that you probably
+haven't seen before, or
+
+58
+00:03:30,785 --> 00:03:33,219
+you haven't seen them
+made in this exact way.
+
+59
+00:03:33,219 --> 00:03:34,100
+And that's really great.
+
+60
+00:03:34,100 --> 00:03:37,990
+It starts to get an originality and
+starts to get you
+
+61
+00:03:37,990 --> 00:03:41,469
+developing your own personal style and
+your own way of image making.
+
+62
+00:03:43,500 --> 00:03:46,640
+And trying to get at this
+idea of originality or
+
+63
+00:03:46,640 --> 00:03:50,040
+an original way of image making,
+can quite often mean
+
+64
+00:03:50,040 --> 00:03:54,640
+that you have to do some things that might
+surprise yourself or seem a little silly.
+
+65
+00:03:54,640 --> 00:03:55,690
+So here for example,
+
+66
+00:03:55,690 --> 00:04:00,240
+some of these images are made by not
+taking the pen off the piece of paper.
+
+67
+00:04:00,240 --> 00:04:03,440
+Or by deliberately drawing in a naive way.
+
+68
+00:04:03,440 --> 00:04:07,960
+Well here for instance, these drawings
+are made blind so the designer,
+
+69
+00:04:07,960 --> 00:04:11,181
+the illustrator isn't even looking at
+the piece of paper while they're drawing.
+
+70
+00:04:12,550 --> 00:04:16,830
+Again, here the image is made by just one
+continuous line without taking the pen
+
+71
+00:04:16,830 --> 00:04:19,290
+off, but
+it's in a totally different style.
+
+72
+00:04:19,290 --> 00:04:23,619
+It feels much more like a contour
+map as a way of drawing the apple.
+
+73
+00:04:26,300 --> 00:04:29,250
+Be inventive and try and
+think of strange ways to make images.
+
+74
+00:04:29,250 --> 00:04:34,890
+And that can sometimes be taking a low
+tech or guerilla approach to image making.
+
+75
+00:04:34,890 --> 00:04:36,000
+So this image, for instance,
+
+76
+00:04:36,000 --> 00:04:39,260
+is made just by putting the apple
+core straight on the scanner and
+
+77
+00:04:39,260 --> 00:04:43,035
+scanning the image without really knowing
+what it's going to come out like.
+
+78
+00:04:43,035 --> 00:04:46,770
+Or here's the same idea with
+a different low-tech device.
+
+79
+00:04:46,770 --> 00:04:48,400
+Here the apple is cut in half and
+
+80
+00:04:48,400 --> 00:04:52,640
+just placed on the glass surface
+of a photocopier, and again
+
+81
+00:04:52,640 --> 00:04:56,570
+what's great about this is you can get
+very surprising images very, very quickly.

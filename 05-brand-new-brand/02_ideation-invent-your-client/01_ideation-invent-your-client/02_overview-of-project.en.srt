@@ -1,0 +1,335 @@
+1
+00:00:00,000 --> 00:00:04,760
+What we're going to do with this project is try and figure out a vehicle for you to take
+
+2
+00:00:04,760 --> 00:00:08,380
+all of the knowledge that you've learned in the specialization and put it all together
+
+3
+00:00:08,380 --> 00:00:09,800
+in one project.
+
+4
+00:00:09,800 --> 00:00:12,479
+And that project is going to be a branding project.
+
+5
+00:00:12,479 --> 00:00:16,239
+Now it's quite a complicated project, there's a lot of moving parts to it, but I'm going
+
+6
+00:00:16,239 --> 00:00:20,120
+to walk you through it piece by piece so that you'll have a model to work with when you
+
+7
+00:00:20,120 --> 00:00:23,520
+come to make your own brand.
+
+8
+00:00:23,520 --> 00:00:28,520
+In a lot of ways, branding is the intersection between graphic design and marketing.
+
+9
+00:00:29,040 --> 00:00:33,959
+What that means is, it's a way to take something that doesn't necessarily have a form or an
+
+10
+00:00:33,959 --> 00:00:38,799
+identity and to give it a visual identity and a strategic identity that's going to make
+
+11
+00:00:38,799 --> 00:00:41,080
+it immediately recognizable.
+
+12
+00:00:41,080 --> 00:00:45,139
+I'm willing to bet that when you look at this list of companies and products, it's pretty
+
+13
+00:00:45,139 --> 00:00:49,619
+hard for you to look at them and not imagine their logotypes.
+
+14
+00:00:49,619 --> 00:00:54,000
+It's hard to look at Nike without thinking about its mark, the swoosh.
+
+15
+00:00:54,000 --> 00:00:56,040
+And the same for other companies as well.
+
+16
+00:00:56,040 --> 00:01:00,639
+You can't imagine Coca-Cola without seeing its signature typographic form and its red
+
+17
+00:01:00,639 --> 00:01:02,279
+and white colors.
+
+18
+00:01:02,279 --> 00:01:06,300
+Or Adidas and its geometric typographic forms and its logotype.
+
+19
+00:01:06,300 --> 00:01:08,599
+And the same goes for all of these companies.
+
+20
+00:01:08,599 --> 00:01:14,639
+They have strong visual identities that become much, much stronger than just the words themselves.
+
+21
+00:01:14,639 --> 00:01:19,680
+We're used to either associating a graphic mark or a logotype with them.
+
+22
+00:01:19,680 --> 00:01:24,599
+For this project, we're not really going to look so much at the marketing and the strategy
+
+23
+00:01:24,599 --> 00:01:26,760
+involved in brand design.
+
+24
+00:01:26,760 --> 00:01:30,400
+We're really going to try and focus on the graphic design part of it.
+
+25
+00:01:30,400 --> 00:01:35,839
+So we're going to be looking at typographic form, at color, and shape, and imagery, and
+
+26
+00:01:35,839 --> 00:01:39,040
+all of the things that we've looked at already.
+
+27
+00:01:39,040 --> 00:01:44,319
+Most identities comprise of a word mark, or as I like to call it, a logotype.
+
+28
+00:01:44,319 --> 00:01:48,680
+These two terms are synonymous, and what they basically mean is the name of the company
+
+29
+00:01:48,680 --> 00:01:54,800
+or the client that has been treated typographically in a very distinct way.
+
+30
+00:01:54,800 --> 00:01:58,959
+More often than not, this means tweaking the letter forms.
+
+31
+00:01:58,959 --> 00:02:04,080
+So they might actually change and less be a typeface that already exists and be much
+
+32
+00:02:04,080 --> 00:02:06,120
+more customized.
+
+33
+00:02:06,120 --> 00:02:11,520
+Part of this customization really involves looking at the letter forms in a particular
+
+34
+00:02:11,520 --> 00:02:12,520
+word.
+
+35
+00:02:12,520 --> 00:02:16,240
+So for instance here, we're looking at the word logotype, and we're changing it bit by
+
+36
+00:02:16,240 --> 00:02:19,559
+bit to give it a more distinct look.
+
+37
+00:02:19,559 --> 00:02:22,860
+So we might look at spacing, for instance, within the letter forms.
+
+38
+00:02:22,860 --> 00:02:27,919
+We might look at ligatures, or scale and position of letter forms as well.
+
+39
+00:02:27,919 --> 00:02:31,240
+We might tweak little parts of the letter forms to give them a better relationship.
+
+40
+00:02:31,240 --> 00:02:37,399
+But a lot of these things are about the relationship between just the letters in this form.
+
+41
+00:02:37,399 --> 00:02:42,360
+So it's less about using an alphabet that already exists, a typeface that already exists,
+
+42
+00:02:42,360 --> 00:02:48,639
+I should say, and much more about customizing letter forms where their only job is to operate
+
+43
+00:02:48,639 --> 00:02:53,520
+distinctly with the letter forms that they're sitting next to in a particular word, the
+
+44
+00:02:53,520 --> 00:02:55,639
+name of your company.
+
+45
+00:02:55,639 --> 00:03:01,119
+A brand is made up of many different component parts, a logotype being one of them, and color
+
+46
+00:03:01,119 --> 00:03:02,639
+being another.
+
+47
+00:03:02,639 --> 00:03:06,679
+Brands quite often have a corporate color, a distinct color that's handpicked for that
+
+48
+00:03:06,679 --> 00:03:12,199
+particular company to work together with the logotype to form a strong and memorable
+
+49
+00:03:12,199 --> 00:03:16,320
+visual identity.
+
+50
+00:03:16,320 --> 00:03:21,759
+As well as the logotype and color, there's often a mark or an icon that goes with that
+
+51
+00:03:21,759 --> 00:03:23,899
+particular company.
+
+52
+00:03:23,899 --> 00:03:28,600
+Sometimes that can be an abstract mark, sometimes it's a pictorial mark.
+
+53
+00:03:28,600 --> 00:03:30,759
+Normally these things work together.
+
+54
+00:03:30,759 --> 00:03:34,160
+Sometimes the logotype can sit next to the mark.
+
+55
+00:03:34,160 --> 00:03:37,199
+Sometimes the mark is embedded in the logotype.
+
+56
+00:03:37,199 --> 00:03:41,839
+If you think of something like Nike, for instance, the swoosh is the mark and the logotype is
+
+57
+00:03:41,839 --> 00:03:47,639
+the actual word Nike in the particular script-based typeface that you see it in often.
+
+58
+00:03:47,639 --> 00:03:52,500
+So the mark can operate on its own quite often as well if you think about Apple that has
+
+59
+00:03:52,500 --> 00:03:55,479
+a very distinct and recognizable mark.
+
+60
+00:03:55,479 --> 00:04:00,119
+But these are all parts of just a larger kit and that's what we're going to do with this
+
+61
+00:04:00,119 --> 00:04:01,119
+project.
+
+62
+00:04:01,119 --> 00:04:06,479
+We're going to develop each of these individual parts and try and get them to work together.
+
+63
+00:04:06,479 --> 00:04:10,919
+Once you start to get them to work together, you'll have a logotype and you'll also have
+
+64
+00:04:10,919 --> 00:04:14,160
+a mark and they'll start to have a relationship.
+
+65
+00:04:14,160 --> 00:04:20,320
+Whether they sit together, whether they're multiples, whether they have a flexible relationship
+
+66
+00:04:20,320 --> 00:04:22,359
+or a fixed relationship.
+
+67
+00:04:22,359 --> 00:04:27,600
+But they'll become components that will help you give your brand an identity.
+
+68
+00:04:27,600 --> 00:04:32,799
+One of the reasons we're looking at identity in terms of graphic design is because it's
+
+69
+00:04:32,799 --> 00:04:36,119
+an area that's increasing and ever-growing.
+
+70
+00:04:36,119 --> 00:04:42,720
+It seems that everybody these days has a logotype or a company that needs a logotype and I think
+
+71
+00:04:42,720 --> 00:04:46,399
+this is going to just increasingly happen more and more, particularly as everyone has
+
+72
+00:04:46,399 --> 00:04:50,000
+a visual visibility for their company online.
+
+73
+00:04:50,000 --> 00:04:54,480
+It means that even the smallest company needs to have a logotype and I feel like at some
+
+74
+00:04:54,480 --> 00:04:58,720
+point we're going to reach the point where every single individual is going to need to
+
+75
+00:04:58,720 --> 00:05:01,480
+have a logotype as well.
+
+76
+00:05:01,480 --> 00:05:05,559
+But for now what we're going to work on is a brand development guide.
+
+77
+00:05:05,559 --> 00:05:09,279
+So what we're not going to do is make an identity manual.
+
+78
+00:05:09,279 --> 00:05:13,959
+So our brand development guide is going to be a place where we take each of these pieces
+
+79
+00:05:13,959 --> 00:05:19,559
+of our brand identity and we figure out how to show our working process and put them together
+
+80
+00:05:19,559 --> 00:05:20,940
+into this guide.
+
+81
+00:05:20,940 --> 00:05:25,579
+So it'll become a way for you to showcase all of the work that you've done and have
+
+82
+00:05:25,579 --> 00:05:29,059
+it culminate in some finished graphic design as well.
+
+83
+00:05:29,059 --> 00:05:34,339
+So you'll get to show people both your process and you'll get to show them the final results
+
+84
+00:05:34,339 --> 00:05:35,660
+of that process as well.

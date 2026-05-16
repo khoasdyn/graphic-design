@@ -1,0 +1,383 @@
+1
+00:00:00,006 --> 00:00:03,520
+In this module, we're going to
+look at creating a local type for
+
+2
+00:00:03,520 --> 00:00:06,649
+your imaginary startup company.
+
+3
+00:00:06,649 --> 00:00:11,552
+Rather than diving in and starting
+to choose type phase straight away.
+
+4
+00:00:11,552 --> 00:00:12,158
+First of all,
+
+5
+00:00:12,158 --> 00:00:15,360
+we're going to look at the shapes of
+the letters that you have to work with.
+
+6
+00:00:15,360 --> 00:00:19,820
+So we're going to look at the words or
+the word that is your company name.
+
+7
+00:00:19,820 --> 00:00:21,770
+And try and
+examine that a little more closely.
+
+8
+00:00:23,080 --> 00:00:29,010
+So if we use my scargo as an example, you
+can see here just by varying the uppercase
+
+9
+00:00:29,010 --> 00:00:34,330
+and the lowercase, we get several
+different shapes out of the letter forms.
+
+10
+00:00:34,330 --> 00:00:37,940
+So already, just in one typeface,
+we've got plenty of decisions to make.
+
+11
+00:00:37,940 --> 00:00:41,432
+And it's not just the difference
+between uppercase and
+
+12
+00:00:41,432 --> 00:00:45,980
+lowercase that can create
+a different feeling in your name.
+
+13
+00:00:45,980 --> 00:00:47,060
+Here for instance,
+
+14
+00:00:47,060 --> 00:00:50,820
+I'm looking at different types of
+graphic marks that break the word up.
+
+15
+00:00:50,820 --> 00:00:54,580
+And you can see that they start to
+feel very different just from again,
+
+16
+00:00:54,580 --> 00:00:55,690
+one change.
+
+17
+00:00:55,690 --> 00:00:59,910
+So it's worth exploring
+the variations in that one change.
+
+18
+00:00:59,910 --> 00:01:04,250
+And sometimes that's a good way to
+generate a lot of very fast variations
+
+19
+00:01:04,250 --> 00:01:06,360
+to try on think of a category.
+
+20
+00:01:06,360 --> 00:01:09,570
+A change that you might make
+like uppercase or lowercase or
+
+21
+00:01:09,570 --> 00:01:12,750
+in this case, changing the punctuation.
+
+22
+00:01:12,750 --> 00:01:16,623
+And then trying examine all the
+possibilities to that could possibly me.
+
+23
+00:01:16,623 --> 00:01:21,740
+And it doesn't mean that you're
+going to necessarily usual of this.
+
+24
+00:01:21,740 --> 00:01:24,820
+But it's a way to sometimes come
+up with something that you might
+
+25
+00:01:24,820 --> 00:01:28,030
+not have originally thought of or
+you might not have been able to imagine.
+
+26
+00:01:29,670 --> 00:01:33,950
+And some of these decisions are going
+to affect the overall shape
+
+27
+00:01:33,950 --> 00:01:36,270
+that your logo type is going to make.
+
+28
+00:01:36,270 --> 00:01:39,640
+And again,
+regardless of what typeface you choose,
+
+29
+00:01:39,640 --> 00:01:43,370
+some of the basic shapes
+are going to be the same.
+
+30
+00:01:43,370 --> 00:01:45,960
+So if we set a logo type in all caps for
+instance,
+
+31
+00:01:45,960 --> 00:01:49,390
+it's going to make a much
+more rectilinear shape.
+
+32
+00:01:49,390 --> 00:01:52,210
+It's going to have a lot
+of more direction to it.
+
+33
+00:01:52,210 --> 00:01:54,880
+But on the other hand,
+if we set it in upper and lowercase,
+
+34
+00:01:54,880 --> 00:01:58,950
+it’s going to have a little more rhythm,
+a little more bounce to it.
+
+35
+00:01:58,950 --> 00:02:01,550
+And it's also going to probably
+feel a little more human as well.
+
+36
+00:02:02,580 --> 00:02:05,380
+As well as looking at
+the shape of the word,
+
+37
+00:02:05,380 --> 00:02:08,580
+we can also look at
+the individual characters.
+
+38
+00:02:08,580 --> 00:02:12,280
+And this is where we start to
+begin to get the direction for
+
+39
+00:02:12,280 --> 00:02:14,480
+what kind of typefaces we might look at.
+
+40
+00:02:14,480 --> 00:02:18,280
+Within any given letter form,
+there's a number of variations to it and
+
+41
+00:02:18,280 --> 00:02:21,200
+it's still recognizable
+as that letter form.
+
+42
+00:02:21,200 --> 00:02:24,227
+So if we look at the lowercase a for
+instance,
+
+43
+00:02:24,227 --> 00:02:27,586
+we can see a number of
+different variations to it.
+
+44
+00:02:27,586 --> 00:02:31,640
+It can be a single-storey,
+a double-storey.
+
+45
+00:02:31,640 --> 00:02:35,450
+It can have a serif,
+no serifs, slap serifs.
+
+46
+00:02:35,450 --> 00:02:39,040
+So there are a lot of variations
+just in the shapes and again,
+
+47
+00:02:39,040 --> 00:02:41,230
+it's worth doing a little
+bit of research and
+
+48
+00:02:41,230 --> 00:02:44,900
+examining all of these possibilities and
+all of these shapes.
+
+49
+00:02:44,900 --> 00:02:48,370
+Because there might be some
+shapes in a particular typeface
+
+50
+00:02:48,370 --> 00:02:52,020
+that you want to use in a typeface
+that doesn't have them.
+
+51
+00:02:52,020 --> 00:02:55,340
+So for instance, you might decide
+you want to make a double-storey
+
+52
+00:02:55,340 --> 00:02:59,139
+g in a sans serif when it's
+traditionally only been seen in a serif.
+
+53
+00:03:00,460 --> 00:03:04,420
+And if we compare the amount of variations
+that's possible in the letter forms
+
+54
+00:03:04,420 --> 00:03:07,726
+between the lowercase on the left and
+the uppercase on the right.
+
+55
+00:03:07,726 --> 00:03:12,600
+You can see that there's actually
+a lot more variation in the lowercase.
+
+56
+00:03:12,600 --> 00:03:16,580
+So this gives us a lot more possibilities
+in terms of the shapes that we might
+
+57
+00:03:16,580 --> 00:03:17,850
+use in our logo type.
+
+58
+00:03:17,850 --> 00:03:20,600
+If you look at the right-hand
+side with the capital letters,
+
+59
+00:03:20,600 --> 00:03:22,130
+the uppercase letters.
+
+60
+00:03:22,130 --> 00:03:26,460
+Those tend to have a little less variation
+and tend to be much more similar
+
+61
+00:03:26,460 --> 00:03:29,710
+despite being the same range of type
+phases that you can see on the left.
+
+62
+00:03:30,780 --> 00:03:33,800
+And there are obviously
+certain characters,
+
+63
+00:03:33,800 --> 00:03:37,940
+certain letters that have a lot
+more variation than others.
+
+64
+00:03:37,940 --> 00:03:42,470
+So a and the g for instance,
+are good examples of letter forms
+
+65
+00:03:42,470 --> 00:03:46,060
+that are quite intricate and
+complex and have a lot of variation.
+
+66
+00:03:46,060 --> 00:03:49,450
+So these might be worth identifying
+as places that could be
+
+67
+00:03:49,450 --> 00:03:51,910
+typographically interesting
+in your logo type.
+
+68
+00:03:53,720 --> 00:03:58,460
+But if we look at certain other letters,
+so for instance, looking at the letter o.
+
+69
+00:03:58,460 --> 00:04:02,330
+There's a little less variation there,
+it's very, very similar.
+
+70
+00:04:02,330 --> 00:04:06,970
+So this might be a letter form that we
+know that can't pull it around too much
+
+71
+00:04:06,970 --> 00:04:10,850
+and change its form too much because it's
+a little bit less to work with that.
+
+72
+00:04:12,340 --> 00:04:16,350
+So again, what we're doing here before
+we even look at anything to do with
+
+73
+00:04:16,350 --> 00:04:17,210
+typefaces.
+
+74
+00:04:17,210 --> 00:04:19,990
+Is really looking at
+individual letter forms,
+
+75
+00:04:19,990 --> 00:04:22,840
+looking at whichever letter
+forms they sit next to.
+
+76
+00:04:22,840 --> 00:04:25,700
+Trying to look at the overall
+shape of the word.
+
+77
+00:04:25,700 --> 00:04:29,130
+But also trying to identify
+what particular letter forms
+
+78
+00:04:29,130 --> 00:04:32,290
+might have interesting shape and
+might have possibilities.
+
+79
+00:04:32,290 --> 00:04:34,770
+For us to develop in an interesting
+way in our logo type.

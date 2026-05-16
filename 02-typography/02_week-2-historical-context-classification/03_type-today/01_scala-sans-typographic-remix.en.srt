@@ -1,0 +1,253 @@
+1
+00:00:01,630 --> 00:00:04,550
+In the 1980s and 90s,
+techniques for setting and
+
+2
+00:00:04,550 --> 00:00:08,230
+reproducing type underwent
+dramatic change.
+
+3
+00:00:08,230 --> 00:00:12,410
+With personal computers, graphic
+designers no longer had to spec type for
+
+4
+00:00:12,410 --> 00:00:15,470
+typesetting by a third party typesetter.
+
+5
+00:00:15,470 --> 00:00:17,830
+Now they could own, create, distribute and
+
+6
+00:00:17,830 --> 00:00:21,060
+manipulate type directly on
+the screens of their computers.
+
+7
+00:00:22,500 --> 00:00:26,970
+These technical advances
+coincided with changing attitudes.
+
+8
+00:00:26,970 --> 00:00:31,090
+Many designers were rejecting what
+they saw as the oppressive sameness of
+
+9
+00:00:31,090 --> 00:00:35,170
+modernist design, and were looking
+with new interest at historical and
+
+10
+00:00:35,170 --> 00:00:37,420
+vernacular typography.
+
+11
+00:00:37,420 --> 00:00:41,610
+And what resulted from the combination
+of new technical possibilities, and
+
+12
+00:00:41,610 --> 00:00:45,660
+new thinking was an explosion
+of typographic forms.
+
+13
+00:00:45,660 --> 00:00:49,515
+This is part of the typeface
+catalog of Emigre Fonts,
+
+14
+00:00:49,515 --> 00:00:52,006
+an early pioneer in digital type.
+
+15
+00:00:52,006 --> 00:00:56,425
+The computer also changed the way type was
+distributed, allowing for a new crop of
+
+16
+00:00:56,425 --> 00:01:00,600
+small independent type foundries to
+begin creating and distributing type.
+
+17
+00:01:01,620 --> 00:01:05,560
+Today, there are more foundries and
+typefaces than ever.
+
+18
+00:01:05,560 --> 00:01:10,140
+New typefaces today tend to draw from
+many different sources of historical and
+
+19
+00:01:10,140 --> 00:01:12,650
+contemporary inspiration, while also
+
+20
+00:01:12,650 --> 00:01:16,230
+trying to respond to the particular
+requirements of contemporary media.
+
+21
+00:01:17,740 --> 00:01:21,645
+In this final case study, we're going to
+look at one successful contemporary
+
+22
+00:01:21,645 --> 00:01:27,315
+typeface, Scala Sans, designed in 1992 by
+the Dutch type designer, Martin Majoor.
+
+23
+00:01:29,020 --> 00:01:33,209
+Scala Sans falls into a category
+of type we haven't looked at yet.
+
+24
+00:01:33,209 --> 00:01:35,262
+It's a sans-serif, but
+
+25
+00:01:35,262 --> 00:01:40,410
+it has a slightly tilted axis
+like an old-style serif typeface.
+
+26
+00:01:40,410 --> 00:01:41,200
+And the shapes and
+
+27
+00:01:41,200 --> 00:01:45,846
+proportions of the letters are also
+reminiscent of an old-style typeface.
+
+28
+00:01:45,846 --> 00:01:49,270
+The bowl of the a, and
+the eye of the e are really small, for
+
+29
+00:01:49,270 --> 00:01:51,370
+instance, and the g has two loops.
+
+30
+00:01:52,740 --> 00:01:56,720
+This style of typeface, sans-serif, but
+with many of the qualities of an old
+
+31
+00:01:56,720 --> 00:02:01,330
+style serif,
+is called a humanist sans-serif.
+
+32
+00:02:01,330 --> 00:02:06,330
+One of the first and best-known humanist
+sans-serif typefaces was Gill Sans,
+
+33
+00:02:06,330 --> 00:02:09,490
+designed in the 1920s by
+the British designer Eric Gill.
+
+34
+00:02:10,660 --> 00:02:14,420
+Gill was associated with the arts and
+crafts movement at the start of the 20th
+
+35
+00:02:14,420 --> 00:02:18,520
+century, and his aim was to
+reconcile the classic features of
+
+36
+00:02:18,520 --> 00:02:22,907
+old style serif type with the clean
+aesthetics of sans serifs.
+
+37
+00:02:22,907 --> 00:02:27,300
+So Scala Sans references
+an old style sans serif
+
+38
+00:02:27,300 --> 00:02:29,370
+that in turn references older serifs.
+
+39
+00:02:30,490 --> 00:02:34,550
+It also adds the contemporary twist
+of actually having an old style serif
+
+40
+00:02:34,550 --> 00:02:39,790
+counterpart, the typeface Scala, designed
+by Majoor two years earlier in 1990.
+
+41
+00:02:39,790 --> 00:02:46,520
+Scala and Scala Sans have quite different
+strokes and stylistic flourishes.
+
+42
+00:02:46,520 --> 00:02:50,020
+But the two typefaces share
+a common structure, or skeleton.
+
+43
+00:02:51,140 --> 00:02:54,570
+Typefaces of different styles
+that are designed to go together
+
+44
+00:02:54,570 --> 00:02:59,450
+are called superfamilies and have become
+increasingly common as type designers
+
+45
+00:02:59,450 --> 00:03:02,149
+seek to meet the needs of
+contemporary typography.
+
+46
+00:03:03,700 --> 00:03:05,995
+So like many contemporary typefaces,
+
+47
+00:03:05,995 --> 00:03:11,180
+Scala Sans has many influences
+both historical and contemporary.
+
+48
+00:03:11,180 --> 00:03:15,440
+And for this reason,
+its connotations are layered and nuanced.
+
+49
+00:03:15,440 --> 00:03:17,890
+It has the warmth of
+a humanist typeface but
+
+50
+00:03:17,890 --> 00:03:21,252
+the mechanical look of
+a rationalist sans serif.
+
+51
+00:03:21,252 --> 00:03:25,600
+Its proportions are classical but
+its stylistic features are contemporary.
+
+52
+00:03:26,610 --> 00:03:28,460
+In this mixture of references and
+
+53
+00:03:28,460 --> 00:03:32,950
+associations is really characteristic
+of contemporary type design.

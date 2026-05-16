@@ -1,0 +1,294 @@
+1
+00:00:01,560 --> 00:00:04,930
+One way you can make a typographic
+composition look refined
+
+2
+00:00:04,930 --> 00:00:08,710
+is to define a structure for
+the space of page or screen and
+
+3
+00:00:08,710 --> 00:00:12,550
+then to align elements in
+the composition to this structure.
+
+4
+00:00:12,550 --> 00:00:15,300
+And in typography,
+this structure is called a grid.
+
+5
+00:00:17,240 --> 00:00:19,340
+People have been using
+grids of one kind or
+
+6
+00:00:19,340 --> 00:00:22,129
+another since the earliest
+days of printing and before.
+
+7
+00:00:23,230 --> 00:00:25,260
+In traditional Chinese manuscripts for
+
+8
+00:00:25,260 --> 00:00:28,810
+instance, text is arranged in
+columns of equal width, and
+
+9
+00:00:28,810 --> 00:00:32,360
+each character takes up a perfectly
+square space, within it's column.
+
+10
+00:00:33,680 --> 00:00:37,540
+In Medieval Europe, the pages of books
+were sometimes laid out with margins that
+
+11
+00:00:37,540 --> 00:00:42,640
+were defined by the golden ratio,
+a special mathematical proportion.
+
+12
+00:00:42,640 --> 00:00:43,290
+Scribes and
+
+13
+00:00:43,290 --> 00:00:48,660
+later typesetters often used systems
+of lines to measure out these margins.
+
+14
+00:00:48,660 --> 00:00:51,520
+They noticed that this system creates
+margins that are of different
+
+15
+00:00:51,520 --> 00:00:54,370
+widths at the top, bottom,
+left, and right of the page.
+
+16
+00:00:54,370 --> 00:00:58,670
+And this creates a composition with
+a dynamic rather than a static feel.
+
+17
+00:01:00,400 --> 00:01:04,920
+The proportion of the golden ratio,
+roughly 1.618
+
+18
+00:01:04,920 --> 00:01:08,150
+Continued to inform typographic
+composition in the 20th century.
+
+19
+00:01:09,430 --> 00:01:12,400
+Jan Tschichold,
+the German typographer who advocated for
+
+20
+00:01:12,400 --> 00:01:16,680
+sans serif type in the 1920's,
+studied medieval manuscripts and
+
+21
+00:01:16,680 --> 00:01:19,300
+often applied the golden
+ratio to his compositions.
+
+22
+00:01:20,380 --> 00:01:24,470
+In this poster from 1938 for instance,
+Tschichold arranged elements in
+
+23
+00:01:24,470 --> 00:01:26,900
+relationship to a structure
+based on that ratio.
+
+24
+00:01:28,850 --> 00:01:33,370
+In the mid twentieth century designers of
+the Neue Grafik movement in Switzerland
+
+25
+00:01:33,370 --> 00:01:37,400
+refined the use of grids to create
+highly organized visual structures.
+
+26
+00:01:38,890 --> 00:01:41,870
+Here's a poster by
+Josef Müller-Brockmann from 1955 and
+
+27
+00:01:44,110 --> 00:01:46,890
+here's a page spread from Neue Grafik,
+the publication.
+
+28
+00:01:49,270 --> 00:01:49,900
+Defining and
+
+29
+00:01:49,900 --> 00:01:53,890
+using a grid can help you create
+compositions that feel visually refined.
+
+30
+00:01:54,920 --> 00:01:58,020
+Grids are particularly
+useful in publications
+
+31
+00:01:58,020 --> 00:02:01,100
+where they can help each spread
+feel like it belongs to the next.
+
+32
+00:02:02,150 --> 00:02:04,770
+So let's look at the elements
+of a classic page grid.
+
+33
+00:02:06,590 --> 00:02:10,720
+Margins define the borders of
+the main printed area of the page.
+
+34
+00:02:10,720 --> 00:02:14,750
+If you're setting up margins for a book,
+it's important to remember that the inside
+
+35
+00:02:14,750 --> 00:02:18,600
+margin corresponds to the spine, so
+depending on how the publication
+
+36
+00:02:18,600 --> 00:02:22,129
+will be bound, it's a good idea to
+make that margin pretty generous.
+
+37
+00:02:23,650 --> 00:02:25,610
+Some layouts use a hang line.
+
+38
+00:02:25,610 --> 00:02:29,500
+The point on the page where for instance
+text, and new chapters might begin.
+
+39
+00:02:30,970 --> 00:02:34,670
+Large format publications
+often use multiple columns so
+
+40
+00:02:34,670 --> 00:02:36,490
+that line length can be kept reasonable.
+
+41
+00:02:37,630 --> 00:02:40,200
+Often those columns
+are in turn subdivided so
+
+42
+00:02:40,200 --> 00:02:44,540
+that the designer has the flexibility to
+create text blocks of different widths.
+
+43
+00:02:44,540 --> 00:02:46,140
+Some spanning several columns.
+
+44
+00:02:47,750 --> 00:02:50,600
+The space between columns
+is called the gutter and
+
+45
+00:02:50,600 --> 00:02:53,860
+often the width of the gutter is set
+to the size of the type's leading.
+
+46
+00:02:55,360 --> 00:02:59,420
+Finally, a baseline grid can be used
+to make sure that lines of text and
+
+47
+00:02:59,420 --> 00:03:03,070
+adjacent columns are on succeeding
+pages lined up with one another.
+
+48
+00:03:03,070 --> 00:03:03,930
+There.
+
+49
+00:03:03,930 --> 00:03:07,160
+And the interval of these lines will
+be defined by the leading of the type.
+
+50
+00:03:09,570 --> 00:03:13,360
+Today, grids are almost
+everywhere that typography is.
+
+51
+00:03:13,360 --> 00:03:16,030
+On the web,
+they're often actually built into the CSS.
+
+52
+00:03:16,030 --> 00:03:21,730
+A popular website grid like the one
+used on this sight on grid systems
+
+53
+00:03:21,730 --> 00:03:27,000
+is 960 pixels wide, with 6,
+12, or 16 columns across.
+
+54
+00:03:29,330 --> 00:03:31,660
+Grids are a really useful tool.
+
+55
+00:03:31,660 --> 00:03:35,780
+Still, if they're used incorrectly or
+just too much, they can limit and
+
+56
+00:03:35,780 --> 00:03:38,030
+constrain your compositions.
+
+57
+00:03:38,030 --> 00:03:41,700
+So I'd recommend always starting
+compositions without a grid.
+
+58
+00:03:41,700 --> 00:03:45,850
+And then once you figured out what you
+want to do, go back and reverse-engineer
+
+59
+00:03:45,850 --> 00:03:49,660
+a grid that will help you refine
+alignments and make distances consistent.
+
+60
+00:03:50,910 --> 00:03:54,971
+And always remember that there are plenty
+of instances where a grid may not be
+
+61
+00:03:54,971 --> 00:03:57,079
+necessary or even appropriate at all.

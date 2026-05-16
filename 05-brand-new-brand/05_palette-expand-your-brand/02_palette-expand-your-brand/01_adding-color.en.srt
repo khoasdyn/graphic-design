@@ -1,0 +1,278 @@
+1
+00:00:00,640 --> 00:00:04,000
+In this module we're going
+to expand your brand.
+
+2
+00:00:04,000 --> 00:00:07,060
+We're going to add some
+extra elements to it so
+
+3
+00:00:07,060 --> 00:00:09,580
+we've got a broader palette to work with.
+
+4
+00:00:09,580 --> 00:00:13,089
+And it might be that we don't use all
+of these elements all the time, but
+
+5
+00:00:13,089 --> 00:00:16,264
+it gives us a little more range and
+flexibility in the identity.
+
+6
+00:00:18,621 --> 00:00:22,500
+The first thing that we're going
+to do is think about adding color.
+
+7
+00:00:22,500 --> 00:00:27,700
+Most identities have some kind of
+corporate color or commonly used color.
+
+8
+00:00:27,700 --> 00:00:31,650
+So it's up to you to try and
+think of what might work for your company,
+
+9
+00:00:31,650 --> 00:00:35,840
+and there's various different ways about
+thinking about what's the right color.
+
+10
+00:00:35,840 --> 00:00:38,930
+Color can always be fairly subjective,
+but you can try and
+
+11
+00:00:38,930 --> 00:00:43,670
+think about reasons for why your
+company might use a certain color.
+
+12
+00:00:43,670 --> 00:00:46,620
+And it might be something that
+just feels very appropriate.
+
+13
+00:00:46,620 --> 00:00:51,980
+So for instance, with my SCARGO company, I
+might begin by looking at browns in greens
+
+14
+00:00:51,980 --> 00:00:56,800
+because they look like nature, but also
+because they're the color of snails and
+
+15
+00:00:56,800 --> 00:00:59,900
+of snail shells, but
+also of the snails when they're cooked.
+
+16
+00:01:01,630 --> 00:01:04,480
+Another way to think about
+coming up with color ideas,
+
+17
+00:01:04,480 --> 00:01:06,920
+is to go back to your research.
+
+18
+00:01:06,920 --> 00:01:09,740
+You can look at your adjectives
+about your company, and
+
+19
+00:01:09,740 --> 00:01:12,990
+you can see if there are any
+colors that fit those adjectives.
+
+20
+00:01:12,990 --> 00:01:15,530
+But you could also look at
+your image research, and
+
+21
+00:01:15,530 --> 00:01:20,040
+see if there's a way to pull colors out
+of the images that you've already got.
+
+22
+00:01:20,040 --> 00:01:24,940
+So for instance here, I'm looking at
+a dark, muddy green that's coming out of
+
+23
+00:01:24,940 --> 00:01:30,100
+the snail's shell or the snails themselves
+when they're cooked, or perhaps a bright
+
+24
+00:01:30,100 --> 00:01:36,240
+red orange color that looks like
+the protest posters from 1968 in Paris.
+
+25
+00:01:36,240 --> 00:01:39,070
+Or I might look at the 2 CV and try and
+
+26
+00:01:39,070 --> 00:01:41,979
+find a color that's commonly used for
+that car.
+
+27
+00:01:43,150 --> 00:01:44,860
+Once you've got some initial ideas for
+
+28
+00:01:44,860 --> 00:01:47,158
+the kind of colors you think
+are going to be successful,
+
+29
+00:01:47,158 --> 00:01:51,430
+you can put them into a digital context,
+and pull them around on screen.
+
+30
+00:01:51,430 --> 00:01:55,500
+So you can change the hue,
+the saturation, the value, and
+
+31
+00:01:55,500 --> 00:02:00,680
+this will give you a chance to see your
+logo type, actually in the finished color.
+
+32
+00:02:00,680 --> 00:02:04,760
+So you'll be able to judge, fairly
+accurately, whether it's working or not.
+
+33
+00:02:04,760 --> 00:02:07,090
+When you're looking at color for
+your logo type,
+
+34
+00:02:07,090 --> 00:02:10,950
+it's also very useful to look at it in
+both a positive and a negative way.
+
+35
+00:02:10,950 --> 00:02:13,930
+In other words,
+to look at the color when it's the figure,
+
+36
+00:02:13,930 --> 00:02:18,380
+the color of the logo type, and when it's
+the ground, the background color as well.
+
+37
+00:02:19,520 --> 00:02:22,900
+Sometimes this makes judging
+the colors a little bit easier.
+
+38
+00:02:22,900 --> 00:02:27,120
+Because when it's aground, quite often
+the field of the color is larger, so
+
+39
+00:02:27,120 --> 00:02:28,562
+you see more of the color, so
+
+40
+00:02:28,562 --> 00:02:31,120
+it becomes a little more apparent
+when it’s working and when it’s not.
+
+41
+00:02:33,220 --> 00:02:37,110
+One other thing to think about,
+is how your color is going to appear.
+
+42
+00:02:37,110 --> 00:02:38,740
+Is it going to be printed?
+
+43
+00:02:38,740 --> 00:02:39,910
+Is it a Pantone color?
+
+44
+00:02:39,910 --> 00:02:41,290
+A spot color?
+
+45
+00:02:41,290 --> 00:02:43,130
+Or is it CMYK?
+
+46
+00:02:43,130 --> 00:02:45,080
+Or is it going to be primarily on screen,
+
+47
+00:02:45,080 --> 00:02:47,570
+in which case you really
+want it to look good in RGB.
+
+48
+00:02:48,610 --> 00:02:52,259
+So it's worth taking your colors and
+seeing the difference between how they
+
+49
+00:02:52,259 --> 00:02:54,837
+might look on screen and
+how they might look in print.
+
+50
+00:02:54,837 --> 00:02:59,013
+And this difference is going to be
+a little bit less apparent on screen,
+
+51
+00:02:59,013 --> 00:03:03,333
+because you're not really going
+through the same process as CMYK, but
+
+52
+00:03:03,333 --> 00:03:06,210
+you can still see a little difference.
+
+53
+00:03:06,210 --> 00:03:09,675
+So if we zoom into these three colors for
+instance,
+
+54
+00:03:09,675 --> 00:03:14,430
+you'll be able to see hopefully
+a little bit of difference where quite
+
+55
+00:03:14,430 --> 00:03:18,379
+often the colors will be
+a little bit darker than CMYK's,
+
+56
+00:03:18,379 --> 00:03:23,720
+a little bit brighter and cleaner when
+they're being produced as RGB colors.
+
+57
+00:03:23,720 --> 00:03:28,808
+But what you really looking for
+here is something that is fairly
+
+58
+00:03:28,808 --> 00:03:33,422
+close in both its RGB and
+its CMYK or Pantone iterations.

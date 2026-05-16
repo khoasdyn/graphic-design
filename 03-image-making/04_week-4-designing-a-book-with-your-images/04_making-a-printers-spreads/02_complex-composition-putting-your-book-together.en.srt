@@ -1,0 +1,232 @@
+1
+00:00:01,830 --> 00:00:05,510
+Okay, so last week we experimented
+with creating a single compositions
+
+2
+00:00:05,510 --> 00:00:07,230
+across two page spreads.
+
+3
+00:00:07,230 --> 00:00:10,460
+This week I want to show you how
+this spreads could work on a book.
+
+4
+00:00:10,460 --> 00:00:13,540
+And what design decisions you may have
+to make when putting together your book.
+
+5
+00:00:14,960 --> 00:00:18,950
+A book is a living thing that exist in
+physical space with pages that are open
+
+6
+00:00:18,950 --> 00:00:20,900
+and turn in real time.
+
+7
+00:00:20,900 --> 00:00:25,100
+It's made of sheets of paper with four
+edges and four corners folded and
+
+8
+00:00:25,100 --> 00:00:25,790
+bound together.
+
+9
+00:00:27,010 --> 00:00:31,810
+To review, a spread is made up of two
+separate pages, but those two pages
+
+10
+00:00:31,810 --> 00:00:36,690
+are seen simultaneously as individual
+pages and together as one composition.
+
+11
+00:00:37,700 --> 00:00:41,880
+And then each two page composition
+is part of the whole of the book
+
+12
+00:00:41,880 --> 00:00:45,180
+where all the layouts are sympathetic
+to and affected by each other.
+
+13
+00:00:47,950 --> 00:00:51,090
+So we might use those same compositional
+strategies we used while building our
+
+14
+00:00:51,090 --> 00:00:52,500
+single page spreads.
+
+15
+00:00:52,500 --> 00:00:55,630
+We now have the interesting
+complication of the relationship
+
+16
+00:00:55,630 --> 00:00:57,920
+of the sequence of pages to each other.
+
+17
+00:00:57,920 --> 00:01:00,140
+Plus the closure of the front and
+back covers.
+
+18
+00:01:01,660 --> 00:01:05,030
+I've made some rough thumbnail sketches
+to help me think about pacing and
+
+19
+00:01:05,030 --> 00:01:07,610
+also work out some compositions
+I might want to test.
+
+20
+00:01:09,810 --> 00:01:13,140
+I'm working in InDesign, and
+as a designer working on the screen,
+
+21
+00:01:13,140 --> 00:01:15,690
+you have to bend your mind around
+the working environment, and
+
+22
+00:01:15,690 --> 00:01:18,430
+how the actual book will be laid out for
+printing.
+
+23
+00:01:18,430 --> 00:01:21,410
+I'm going to be moving these
+images around on this spread and
+
+24
+00:01:21,410 --> 00:01:24,760
+to other spreads adding,
+subtracting, overlapping and
+
+25
+00:01:24,760 --> 00:01:27,590
+changing scale as I
+compose the whole book.
+
+26
+00:01:27,590 --> 00:01:30,092
+Consider how a visual thought for
+instance and
+
+27
+00:01:30,092 --> 00:01:34,390
+their [INAUDIBLE] pattern might begin
+on one spread and continue to the next.
+
+28
+00:01:34,390 --> 00:01:38,140
+Or that visual idea of maybe
+revisited on a later spread.
+
+29
+00:01:38,140 --> 00:01:42,960
+For instance, if I want to suggest the
+passage of time or a narrative by moving
+
+30
+00:01:42,960 --> 00:01:47,600
+this giraffe to the edge of the page and
+continuing it to the next spread.
+
+31
+00:01:48,930 --> 00:01:52,402
+It's sort of as if the giraffe walked
+from the first spread to the next.
+
+32
+00:01:59,444 --> 00:02:02,680
+Maybe I'll leave this layout just as is.
+
+33
+00:02:02,680 --> 00:02:07,450
+You might set it up so that one spread may
+have many images while another has a few,
+
+34
+00:02:07,450 --> 00:02:09,510
+or one, or none.
+
+35
+00:02:09,510 --> 00:02:11,720
+Variations like this
+will become integral and
+
+36
+00:02:11,720 --> 00:02:14,470
+creating a sense of pacing and
+overall rhythm in a book.
+
+37
+00:02:15,752 --> 00:02:20,230
+I'm going to draw geometric shape to
+give weight density and contrast.
+
+38
+00:02:20,230 --> 00:02:22,120
+And this shape has another job too.
+
+39
+00:02:22,120 --> 00:02:23,960
+It stands in for the body of the draft.
+
+40
+00:02:25,050 --> 00:02:28,210
+As you work on your book, this some
+kind of compositional strategy might
+
+41
+00:02:28,210 --> 00:02:31,500
+come in to play in other ways,
+on other spreads.
+
+42
+00:02:31,500 --> 00:02:35,110
+This way of thinking about
+composing develops as you work.
+
+43
+00:02:35,110 --> 00:02:36,610
+So you just to keep trying things out.
+
+44
+00:02:36,610 --> 00:02:40,590
+And at some point when you're
+putting your book together,
+
+45
+00:02:40,590 --> 00:02:43,980
+consider how you'd like to open
+your book or how you will close it.
+
+46
+00:02:45,360 --> 00:02:49,590
+Keep in mind that the first page and
+the last have no facing pages.
+
+47
+00:02:49,590 --> 00:02:53,180
+Page one might offer an opportunity
+to add a title or set the stage for
+
+48
+00:02:53,180 --> 00:02:55,400
+what we'll see when we turn the page.
+
+49
+00:02:55,400 --> 00:02:57,398
+And then there's the last page.

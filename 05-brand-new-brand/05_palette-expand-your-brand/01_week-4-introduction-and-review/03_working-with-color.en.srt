@@ -1,0 +1,359 @@
+1
+00:00:01,630 --> 00:00:05,410
+In this video, we're going to look at
+color, and how designers use color.
+
+2
+00:00:05,410 --> 00:00:09,210
+And this is a really tricky
+area to investigate.
+
+3
+00:00:09,210 --> 00:00:13,910
+Partly because color can be
+both objective and subjective.
+
+4
+00:00:13,910 --> 00:00:17,480
+We tend to read color and
+use color in many different ways for
+
+5
+00:00:17,480 --> 00:00:18,740
+many different things.
+
+6
+00:00:20,190 --> 00:00:23,990
+Our primary response to color
+is an emotional response.
+
+7
+00:00:23,990 --> 00:00:27,250
+And I think this comes from
+our reaction to nature.
+
+8
+00:00:27,250 --> 00:00:32,950
+When we see blues and greens,
+they might makes us think of the sky,
+
+9
+00:00:32,950 --> 00:00:38,260
+the ocean, or even grass, but
+somehow those are relatively calming.
+
+10
+00:00:38,260 --> 00:00:41,340
+Where as if we see red for instance,
+
+11
+00:00:41,340 --> 00:00:46,110
+that might make us think of blood and
+danger for instance.
+
+12
+00:00:46,110 --> 00:00:51,120
+And these kind of colors have been
+also saturated into our culture.
+
+13
+00:00:51,120 --> 00:00:54,820
+So for instance, a stop sign is
+in red to gain our attention,
+
+14
+00:00:54,820 --> 00:00:56,700
+to play on that emotional response.
+
+15
+00:00:57,920 --> 00:01:01,800
+But on top of that emotional response,
+is a subjective response.
+
+16
+00:01:02,860 --> 00:01:07,080
+And this is really the way that
+each individual thinks about color.
+
+17
+00:01:07,080 --> 00:01:10,100
+Everybody has colors they like and
+don't like.
+
+18
+00:01:10,100 --> 00:01:14,970
+Certain hues that are their favorites, and
+others that are their least favorites, and
+
+19
+00:01:14,970 --> 00:01:17,660
+this is a subjective response to color.
+
+20
+00:01:17,660 --> 00:01:20,510
+And ultimately,
+this response doesn't matter.
+
+21
+00:01:20,510 --> 00:01:23,120
+It's the least important way
+you can respond to color.
+
+22
+00:01:24,980 --> 00:01:28,340
+There's also a more scientific response,
+and
+
+23
+00:01:28,340 --> 00:01:34,100
+this might be thought of much more as a
+strategic way to use color as a designer.
+
+24
+00:01:34,100 --> 00:01:37,520
+Really looking at which colors
+go with which other ones.
+
+25
+00:01:37,520 --> 00:01:42,760
+Maybe less about mood, and
+more about specific contrasts and values.
+
+26
+00:01:42,760 --> 00:01:47,040
+Perhaps it would be better to call
+it a technical response to color.
+
+27
+00:01:47,040 --> 00:01:50,440
+And as soon as we bring any
+kind of form into the color,
+
+28
+00:01:50,440 --> 00:01:53,110
+that might represent
+something in the real world,
+
+29
+00:01:53,110 --> 00:01:56,530
+even something as simply
+here as a horizon line.
+
+30
+00:01:56,530 --> 00:02:02,100
+We start to connect how we read color and
+how we think of color, to that real world.
+
+31
+00:02:02,100 --> 00:02:05,400
+So for instance here,
+just the horizon line might make us
+
+32
+00:02:05,400 --> 00:02:09,610
+connect the read of this,
+to being green grass and a blue sky.
+
+33
+00:02:11,717 --> 00:02:13,800
+So where does color come from?
+
+34
+00:02:13,800 --> 00:02:16,490
+And how can we start thinking about color,
+when there are so
+
+35
+00:02:16,490 --> 00:02:18,730
+many colors to think about.
+
+36
+00:02:18,730 --> 00:02:22,840
+Well one easy way, one starting point
+might be to look at white light.
+
+37
+00:02:22,840 --> 00:02:28,060
+And when that shines through a prism,
+it divides up into the color spectrum.
+
+38
+00:02:28,060 --> 00:02:31,240
+And we're all fairly familiar with this
+color spectrum as being the colors of
+
+39
+00:02:31,240 --> 00:02:36,670
+the rainbow, red, orange, yellow,
+green, blue, indigo and violet.
+
+40
+00:02:36,670 --> 00:02:40,900
+In the spectrum, these colors blend
+together and blur one into the other.
+
+41
+00:02:40,900 --> 00:02:43,290
+So even though we think of
+them as being seven colors,
+
+42
+00:02:43,290 --> 00:02:45,280
+there are actually a lot more than that.
+
+43
+00:02:46,610 --> 00:02:50,160
+Scientifically, the color is
+broken up due to difference
+
+44
+00:02:50,160 --> 00:02:52,540
+in the wavelength of the color.
+
+45
+00:02:52,540 --> 00:02:56,130
+So red has the longest wavelength
+at one end of the spectrum.
+
+46
+00:02:56,130 --> 00:02:59,070
+And violet the shortest wavelength
+at the other end of the spectrum.
+
+47
+00:03:00,430 --> 00:03:04,280
+And when we think about color,
+we're mostly thinking about hue.
+
+48
+00:03:04,280 --> 00:03:06,420
+Red, orange, yellow, green, blue.
+
+49
+00:03:06,420 --> 00:03:10,940
+These are actually hues, but color
+has two other important values to it.
+
+50
+00:03:12,670 --> 00:03:17,070
+Hue is probably the most powerful and
+the most visible attribute of color.
+
+51
+00:03:18,390 --> 00:03:21,650
+The second attribute of
+color is light to dark.
+
+52
+00:03:21,650 --> 00:03:24,590
+In other words, it's value.
+
+53
+00:03:24,590 --> 00:03:28,240
+Now we can think of this as gray scale,
+like we're looking at here.
+
+54
+00:03:28,240 --> 00:03:29,810
+And that's very easy to see.
+
+55
+00:03:29,810 --> 00:03:33,945
+At one end of the scale is
+100% of the color, black, and
+
+56
+00:03:33,945 --> 00:03:37,690
+at the other end is zero percent, white.
+
+57
+00:03:37,690 --> 00:03:40,870
+But value obviously,
+works with any single color.
+
+58
+00:03:40,870 --> 00:03:44,390
+So, here we can see
+a range of values of red,
+
+59
+00:03:44,390 --> 00:03:47,390
+for instance ranging from 100% of the red.
+
+60
+00:03:47,390 --> 00:03:51,240
+The darkest color, to white over here,
+
+61
+00:03:51,240 --> 00:03:52,930
+with zero percent of the red,
+the lightest color.
+
+62
+00:03:54,920 --> 00:03:59,900
+And you can obviously take any color and
+look at it as a range of different values,
+
+63
+00:03:59,900 --> 00:04:06,358
+take any hue and you look at it with
+the values of 100% to zero percent.
+
+64
+00:04:06,358 --> 00:04:12,830
+Saturation is the third attribute of
+color, and perhaps the hardest to grasp.
+
+65
+00:04:12,830 --> 00:04:17,180
+The way that I find it the most easy to
+think about, is that if the value and
+
+66
+00:04:17,180 --> 00:04:21,310
+the hue were to stay exactly the same,
+and you were to just say change
+
+67
+00:04:21,310 --> 00:04:25,930
+the saturation, you would see that
+color go from a very dull color.
+
+68
+00:04:25,930 --> 00:04:31,170
+For instance, over here where it's pretty
+much a grey with no color in there at all.
+
+69
+00:04:31,170 --> 00:04:36,823
+All the way up to a much more
+saturated pure color over here.
+
+70
+00:04:36,823 --> 00:04:41,580
+And if you really want to see the effects
+of altering levels of hue and
+
+71
+00:04:41,580 --> 00:04:43,260
+saturation and value.
+
+72
+00:04:44,320 --> 00:04:49,059
+A good idea is maybe just to open up
+a file in a program like Photoshop,
+
+73
+00:04:49,059 --> 00:04:53,749
+where the settings, the colors can
+be changed to HSL or HSV values.
+
+74
+00:04:53,749 --> 00:04:56,003
+And you can just pull
+the sliders around and
+
+75
+00:04:56,003 --> 00:04:59,830
+really see what happens as you change
+each of those attributes of color.

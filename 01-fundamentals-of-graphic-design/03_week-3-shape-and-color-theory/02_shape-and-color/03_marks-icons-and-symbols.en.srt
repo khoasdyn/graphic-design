@@ -1,0 +1,249 @@
+1
+00:00:01,720 --> 00:00:06,020
+In this video, we're going to look at
+the difference between marks, icons, and
+
+2
+00:00:06,020 --> 00:00:07,660
+symbols.
+
+3
+00:00:07,660 --> 00:00:10,000
+And we've really been looking at marks so
+far.
+
+4
+00:00:10,000 --> 00:00:11,790
+We've been looking at graphic shapes.
+
+5
+00:00:11,790 --> 00:00:15,830
+So these are the kind of
+shapes that are quite familiar
+
+6
+00:00:15,830 --> 00:00:20,490
+from the last video where we've
+looked at circle, square, triangle.
+
+7
+00:00:20,490 --> 00:00:23,459
+We've looked at solid forms,
+we've looked at linear forms.
+
+8
+00:00:24,610 --> 00:00:28,770
+And these are the kinda marks that
+graphic designers use a lot as
+
+9
+00:00:28,770 --> 00:00:31,840
+elements in their compositions and
+with their graphic form.
+
+10
+00:00:33,280 --> 00:00:35,680
+And these can be geometric and straight.
+
+11
+00:00:35,680 --> 00:00:38,920
+They can be much more abstract and loose,
+
+12
+00:00:38,920 --> 00:00:42,420
+and organic even, but
+they're still graphic marks.
+
+13
+00:00:43,640 --> 00:00:47,380
+And basically graphic marks
+are devoid of meaning.
+
+14
+00:00:47,380 --> 00:00:53,290
+So they don't really hold any connotation,
+so all they hold is denotation.
+
+15
+00:00:53,290 --> 00:00:59,000
+So they become the equivalent of
+denotative graphic form, if you like.
+
+16
+00:00:59,000 --> 00:01:00,490
+So in other words, circle,
+
+17
+00:01:00,490 --> 00:01:05,100
+square, triangle equals exactly circle,
+square,triangle.
+
+18
+00:01:05,100 --> 00:01:10,090
+So when the viewer tries to read these
+forms all they can read into them
+
+19
+00:01:10,090 --> 00:01:12,190
+is just what the form is itself.
+
+20
+00:01:15,520 --> 00:01:18,660
+Icons and
+symbols work in a slightly different way.
+
+21
+00:01:18,660 --> 00:01:21,990
+Both icons and
+the symbols represent other things.
+
+22
+00:01:24,140 --> 00:01:30,510
+So an icon you can see here is generally
+a pictorial representation of something.
+
+23
+00:01:30,510 --> 00:01:35,320
+Where as a symbol often represents
+something more abstract, an idea or
+
+24
+00:01:35,320 --> 00:01:36,010
+a construct.
+
+25
+00:01:37,110 --> 00:01:41,180
+So here you can see that they
+both have simplified form and
+
+26
+00:01:41,180 --> 00:01:42,980
+that's what they have in common.
+
+27
+00:01:42,980 --> 00:01:45,500
+And that's why people sometimes
+get confused between the two.
+
+28
+00:01:47,020 --> 00:01:50,230
+But basically an icon is pictorial.
+
+29
+00:01:50,230 --> 00:01:52,190
+It represents actual things.
+
+30
+00:01:52,190 --> 00:01:53,750
+It's easy to read.
+
+31
+00:01:53,750 --> 00:01:58,290
+Whereas a symbol, non pictorial,
+represents ideas or products, and
+
+32
+00:01:58,290 --> 00:01:59,650
+it has to be learned.
+
+33
+00:01:59,650 --> 00:02:01,660
+In other words it's coded.
+
+34
+00:02:01,660 --> 00:02:05,010
+You can't look at it and
+figure it out, you actually have to
+
+35
+00:02:05,010 --> 00:02:08,260
+be told what it means, what it represents,
+in order to figure it out.
+
+36
+00:02:10,730 --> 00:02:12,230
+So while both icons and
+
+37
+00:02:12,230 --> 00:02:16,090
+symbols can be built from the kind of
+simplified graphic forms that we've
+
+38
+00:02:16,090 --> 00:02:20,440
+been looking at, symbols are perhaps
+the most interesting to look at.
+
+39
+00:02:20,440 --> 00:02:25,610
+Because they can have a pure abstract
+form because they're non pictoral.
+
+40
+00:02:25,610 --> 00:02:27,840
+They just represent an idea and
+
+41
+00:02:27,840 --> 00:02:31,030
+the representation of that idea
+can take an abstract form.
+
+42
+00:02:32,050 --> 00:02:35,400
+So for instance if we look
+at these four symbols and
+
+43
+00:02:35,400 --> 00:02:40,420
+think about how they might be read what
+they're associated meaning might be,
+
+44
+00:02:40,420 --> 00:02:44,510
+certainly within a US culture,
+they would read quite differently.
+
+45
+00:02:44,510 --> 00:02:47,740
+They'd have quite different
+concepts attached to them,
+
+46
+00:02:47,740 --> 00:02:51,120
+even though they're actually
+quite similar forms.
+
+47
+00:02:51,120 --> 00:02:55,746
+So if we read from left to right, they
+would read as being about Christianity,
+
+48
+00:02:55,746 --> 00:02:58,761
+the red cross perhaps
+representing the hospital,
+
+49
+00:02:58,761 --> 00:03:03,618
+the green cross a pharmacy and the black
+X, representing something being wrong.
+
+50
+00:03:05,118 --> 00:03:09,957
+What this demonstrates is that even
+with a very, very simple forms and
+
+51
+00:03:09,957 --> 00:03:14,468
+very rudimentary tools,
+the designer has an incredible control
+
+52
+00:03:14,468 --> 00:03:20,180
+over the meaning of something,
+over the meaning of an image or mark.
+
+53
+00:03:20,180 --> 00:03:25,170
+So, graphic elements can be really, really
+powerful, even in their simplest forms.

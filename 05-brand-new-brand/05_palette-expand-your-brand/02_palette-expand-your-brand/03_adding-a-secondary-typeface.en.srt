@@ -1,0 +1,211 @@
+1
+00:00:01,040 --> 00:00:05,290
+The next component that we're going
+to add is a secondary typeface, and
+
+2
+00:00:05,290 --> 00:00:08,560
+this is something that just
+helps us build out our palette.
+
+3
+00:00:08,560 --> 00:00:12,740
+And it means that whenever we're going to
+have any large amounts of text or even
+
+4
+00:00:12,740 --> 00:00:17,490
+small amounts of text, we're going to try
+to and give that a distinct voice as well.
+
+5
+00:00:17,490 --> 00:00:20,720
+Quite often, the secondary type
+face is something that works
+
+6
+00:00:20,720 --> 00:00:22,360
+together with the logo type.
+
+7
+00:00:22,360 --> 00:00:25,835
+It doesn't necessarily have to
+be the same kind of typeface.
+
+8
+00:00:25,835 --> 00:00:30,875
+But it could be used to signify or
+add another kind of message
+
+9
+00:00:30,875 --> 00:00:34,105
+that might have been one of your
+adjectives or might have been something
+
+10
+00:00:34,105 --> 00:00:38,070
+very important in your company, that
+isn't being communicated by the logotype.
+
+11
+00:00:39,455 --> 00:00:42,440
+So here are three typefaces
+that I chose to look at.
+
+12
+00:00:42,440 --> 00:00:47,270
+Antique Olive which we saw before the
+Roger Excoffon typeface which I feel is
+
+13
+00:00:47,270 --> 00:00:49,590
+very friendly, very French, and
+
+14
+00:00:49,590 --> 00:00:53,450
+has some nice rounded forms to
+it in this particular cut of it.
+
+15
+00:00:53,450 --> 00:00:58,640
+And then I have Ashley Script, which is
+a handwritten typeface, and I particularly
+
+16
+00:00:58,640 --> 00:01:03,190
+like the capitals because I feel like
+they're written with a paintbrush.
+
+17
+00:01:03,190 --> 00:01:07,900
+And those I'm choosing because they really
+relate to the student protest graphic.
+
+18
+00:01:07,900 --> 00:01:11,135
+And then my last typeface
+choice is Apercu.
+
+19
+00:01:12,190 --> 00:01:16,280
+And this is a modern typeface,
+very recent typeface.
+
+20
+00:01:16,280 --> 00:01:18,930
+But it's geometric and very clean.
+
+21
+00:01:18,930 --> 00:01:23,360
+So this is a way for me to try and get
+a little bit of a modern contemporary feel
+
+22
+00:01:23,360 --> 00:01:27,450
+into my identity and
+also to keep it looking clean and classy.
+
+23
+00:01:29,200 --> 00:01:33,020
+So once I've started to pick my typefaces,
+I really need to take them for
+
+24
+00:01:33,020 --> 00:01:34,560
+a test drive.
+
+25
+00:01:34,560 --> 00:01:38,850
+So one of the best things to do is to
+see how they work as body text and
+
+26
+00:01:38,850 --> 00:01:41,350
+also see how they work as headlines, and
+
+27
+00:01:41,350 --> 00:01:45,770
+also see how they work as a medium size,
+like a sub-heading.
+
+28
+00:01:45,770 --> 00:01:49,160
+What I find useful to do is to put them
+next to some of the other components that
+
+29
+00:01:49,160 --> 00:01:50,550
+I've already made.
+
+30
+00:01:50,550 --> 00:01:54,380
+So here, I'm adding in my mark and
+my logo type so
+
+31
+00:01:54,380 --> 00:01:59,460
+I can see the three different typefaces
+all together with those elements.
+
+32
+00:01:59,460 --> 00:02:01,810
+And I can start to judge which
+ones I think are working better.
+
+33
+00:02:03,470 --> 00:02:06,140
+So when I look at these,
+I quite like the bottom one,
+
+34
+00:02:06,140 --> 00:02:10,700
+the Apercu because it feels very clean,
+it's very legible, and
+
+35
+00:02:10,700 --> 00:02:15,070
+it feels like if I was going to eat food,
+I would trust that kind of typeface.
+
+36
+00:02:16,150 --> 00:02:17,758
+But I feel like the middle one,
+
+37
+00:02:17,758 --> 00:02:22,730
+the Ashley script, is probably
+the most interesting, formally.
+
+38
+00:02:22,730 --> 00:02:26,050
+And it adds this elements
+of student protest and
+
+39
+00:02:26,050 --> 00:02:28,050
+a little bit of a hand made nature or
+
+40
+00:02:28,050 --> 00:02:32,790
+perhaps a little bit of nostalgia that I
+think is missing from my other elements.
+
+41
+00:02:32,790 --> 00:02:37,589
+So I think I' m going to choose that to
+use probably just for headlines since it's
+
+42
+00:02:37,589 --> 00:02:42,055
+hard to read as a text face, and then
+maybe I'll use Apercu as my text face.
+
+43
+00:02:42,055 --> 00:02:45,379
+So again,
+I'm building a suite of components.
+
+44
+00:02:45,379 --> 00:02:48,770
+And I may not use them all the time but
+they're there if I need them.

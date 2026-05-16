@@ -1,0 +1,150 @@
+1
+00:00:00,125 --> 00:00:08,687
+[MUSIC]
+
+2
+00:00:08,687 --> 00:00:12,433
+So far in this course, we've broken design
+down into smaller parts in order to
+
+3
+00:00:12,433 --> 00:00:14,580
+investigate and experience it.
+
+4
+00:00:14,580 --> 00:00:17,270
+To make it understandable and
+to learn about it.
+
+5
+00:00:17,270 --> 00:00:20,430
+Now we're going to think about how to
+put some of those component pieces back
+
+6
+00:00:20,430 --> 00:00:21,280
+together again.
+
+7
+00:00:21,280 --> 00:00:23,300
+And we're going to use
+composition to do that.
+
+8
+00:00:24,330 --> 00:00:27,700
+Historically, composition was at
+the core of the designer's role.
+
+9
+00:00:27,700 --> 00:00:30,130
+An ad agency might have
+come up with the concept,
+
+10
+00:00:30,130 --> 00:00:31,740
+a photographer have taken the photo.
+
+11
+00:00:31,740 --> 00:00:35,240
+An illustrator made the image,
+a typesetter laid out the type, and
+
+12
+00:00:35,240 --> 00:00:37,215
+a copywriter written the text.
+
+13
+00:00:37,215 --> 00:00:38,900
+So, what did the designer do?
+
+14
+00:00:38,900 --> 00:00:41,100
+Well, the designer arranged
+everything on the page.
+
+15
+00:00:42,380 --> 00:00:46,330
+It seems like a small thing, but
+you can make many designs, both good and
+
+16
+00:00:46,330 --> 00:00:48,230
+bad, with the same elements.
+
+17
+00:00:48,230 --> 00:00:52,450
+The arrangement can dramatically affect
+the visual appeal of the piece of design.
+
+18
+00:00:52,450 --> 00:00:56,150
+It can also make or break the message that
+the designer is trying to communicate.
+
+19
+00:00:57,430 --> 00:00:59,720
+Think of it like a room full of furniture.
+
+20
+00:00:59,720 --> 00:01:04,070
+How you arrange the room can dramatically
+affect your experience of the room.
+
+21
+00:01:04,070 --> 00:01:07,610
+How it feels, how it looks, what it
+tells you about who lives in the room.
+
+22
+00:01:07,610 --> 00:01:10,630
+And it can be the same
+pieces of furniture.
+
+23
+00:01:10,630 --> 00:01:13,080
+And it can make you feel like
+the room is very organized.
+
+24
+00:01:13,080 --> 00:01:17,620
+Or very messy, spatially comfortable,
+or really annoying and awkward to be in.
+
+25
+00:01:18,740 --> 00:01:22,450
+Composition can make design be direct,
+logical, and functional.
+
+26
+00:01:22,450 --> 00:01:27,470
+But composition can also make design
+feel more complex, engaging, and dense.
+
+27
+00:01:27,470 --> 00:01:30,520
+It can be the difference between success
+and failure of a piece of design.
+
+28
+00:01:32,290 --> 00:01:35,270
+This week, we'll look at the basic
+principles of composition.
+
+29
+00:01:35,270 --> 00:01:37,940
+How to create and control visual contrast.
+
+30
+00:01:37,940 --> 00:01:41,869
+We'll examine and understand how more
+complex hierarchical relationships work.
+
+31
+00:01:43,230 --> 00:01:46,310
+Finally, we'll be looking at how to
+create a more complex piece of design.
+
+32
+00:01:46,310 --> 00:01:50,290
+And we'll be using your knowledge from
+all the previous weeks in the course.

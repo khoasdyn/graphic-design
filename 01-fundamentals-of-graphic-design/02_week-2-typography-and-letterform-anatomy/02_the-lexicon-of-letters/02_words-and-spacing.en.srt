@@ -1,0 +1,207 @@
+1
+00:00:00,610 --> 00:00:04,520
+Now we've looked at typographic
+terminology to do with letterforms,
+
+2
+00:00:04,520 --> 00:00:08,300
+let's look at some of
+the terminology to do with words.
+
+3
+00:00:08,300 --> 00:00:12,040
+Here's a word made up of single
+letterforms, and they look like they're
+
+4
+00:00:12,040 --> 00:00:15,800
+floating in space on the page, but
+they're not really floating in space,
+
+5
+00:00:15,800 --> 00:00:19,320
+they're aligned on an invisible
+line called a baseline.
+
+6
+00:00:19,320 --> 00:00:23,360
+The baseline falls at the bottom
+of the capital letters and
+
+7
+00:00:23,360 --> 00:00:28,640
+it falls at the bottom of the main,
+central part of the lower case letters.
+
+8
+00:00:28,640 --> 00:00:34,120
+And you can see where a letter form like
+an x, for instance, really delineates
+
+9
+00:00:34,120 --> 00:00:40,480
+that height of the lower case letters,
+and that in fact is called the x-height.
+
+10
+00:00:40,480 --> 00:00:44,313
+Most lowercase letters
+share a common x-height.
+
+11
+00:00:44,313 --> 00:00:46,870
+And there's other measurements
+that we look at as well.
+
+12
+00:00:46,870 --> 00:00:52,220
+If you look at the height of a capital
+letter, that's called the cap-height.
+
+13
+00:00:52,220 --> 00:00:56,280
+Now some letter forms have pieces
+that go above and below the x-height.
+
+14
+00:00:56,280 --> 00:00:59,190
+When they go above the x-height,
+they're called ascenders,
+
+15
+00:00:59,190 --> 00:01:02,839
+and when they go below the x-height,
+they're called descenders.
+
+16
+00:01:05,120 --> 00:01:09,010
+Roman letter forms normally
+come in two different types.
+
+17
+00:01:09,010 --> 00:01:14,720
+There's the capital letters or
+uppercase and then there's the lowercase.
+
+18
+00:01:17,370 --> 00:01:20,370
+And the reason why these letter
+forms are called upper case and
+
+19
+00:01:20,370 --> 00:01:23,600
+lower case,
+is because in the old days of metal type,
+
+20
+00:01:23,600 --> 00:01:27,880
+the metal type would be kept in
+a type drawer or a type case.
+
+21
+00:01:27,880 --> 00:01:31,710
+And these cases would be stacked
+right next to the printing press.
+
+22
+00:01:31,710 --> 00:01:36,560
+And the lower case letters would be
+kept in a case that was down below, and
+
+23
+00:01:36,560 --> 00:01:42,010
+the upper case letters or capitals,
+would be kept in a case that is up above.
+
+24
+00:01:42,010 --> 00:01:46,610
+A lot of typography has to do with
+relationships of contrast between
+
+25
+00:01:46,610 --> 00:01:48,150
+darks and lights.
+
+26
+00:01:48,150 --> 00:01:51,400
+Whether that's ink on a page or
+pixels on a screen.
+
+27
+00:01:51,400 --> 00:01:55,735
+And as soon as you have relationships
+that rely on these negative and positive
+
+28
+00:01:55,735 --> 00:02:00,211
+contrasts, you realize how important
+something like space is to typography.
+
+29
+00:02:00,211 --> 00:02:03,210
+And there's various kinds
+of space in typography.
+
+30
+00:02:03,210 --> 00:02:07,760
+So here you can see that the space between
+letters is called letter space, or
+
+31
+00:02:07,760 --> 00:02:11,270
+sometimes that's referred to as kerning,
+when you alter that space.
+
+32
+00:02:11,270 --> 00:02:15,440
+The space between words is called
+a word space and if you alter
+
+33
+00:02:15,440 --> 00:02:20,000
+both the letter spacing and the word
+spacing then that's called tracking.
+
+34
+00:02:20,000 --> 00:02:23,200
+So let's take a quick look at
+how the letter spacing and
+
+35
+00:02:23,200 --> 00:02:27,340
+word spacing affects both look and
+feel of the type and also the legibility.
+
+36
+00:02:28,360 --> 00:02:32,290
+So, let's change the tracking on
+these two words and see what happens.
+
+37
+00:02:32,290 --> 00:02:37,180
+You can see if we make that very tight,
+then the words become very hard to read.
+
+38
+00:02:37,180 --> 00:02:40,226
+They start to collide with each other.
+
+39
+00:02:40,226 --> 00:02:44,248
+And on the other hand, if we increase
+the tracking and make the type very loose,
+
+40
+00:02:44,248 --> 00:02:47,729
+you can see that there's a lot of
+space between the letter forms, and
+
+41
+00:02:47,729 --> 00:02:51,060
+that's also going to make
+it seem very hard to read.
+
+42
+00:02:51,060 --> 00:02:55,060
+You're going to start to see individual
+letter forms instead of reading words.

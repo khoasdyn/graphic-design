@@ -1,0 +1,364 @@
+1
+00:00:00,980 --> 00:00:04,590
+We've looked at some of the terminology
+used with typography and we've looked at
+
+2
+00:00:04,590 --> 00:00:09,610
+how to choose a typeface and a little bit
+about how typographic form communicates.
+
+3
+00:00:09,610 --> 00:00:12,710
+So now we're gonna try and put all of
+that knowledge together and try and
+
+4
+00:00:12,710 --> 00:00:15,760
+build a piece of design
+using just typography.
+
+5
+00:00:15,760 --> 00:00:18,840
+I'm gonna walk you through the process
+of how to design a typographic
+
+6
+00:00:18,840 --> 00:00:20,290
+monogram for yourself.
+
+7
+00:00:20,290 --> 00:00:23,680
+And then how to use that as part
+of the design of a business card.
+
+8
+00:00:23,680 --> 00:00:26,960
+This'll give you some kind of context for
+the typography.
+
+9
+00:00:26,960 --> 00:00:29,420
+It'll give you a chance to take all
+the knowledge that you have and
+
+10
+00:00:29,420 --> 00:00:31,470
+apply it to a piece of design.
+
+11
+00:00:31,470 --> 00:00:34,980
+I'm also hoping that by showing you and
+going through this with you,
+
+12
+00:00:34,980 --> 00:00:39,009
+it'll give you an idea of process and
+methodology of how to use type as well.
+
+13
+00:00:40,587 --> 00:00:42,680
+So let's take a look at our format.
+
+14
+00:00:42,680 --> 00:00:46,970
+We're gonna work with a standard
+American sized business card,
+
+15
+00:00:46,970 --> 00:00:52,620
+which is 3.5 inches by 2 inches, and
+that can be horizontal or vertical.
+
+16
+00:00:52,620 --> 00:00:55,020
+So first of all,
+let's make a list of contents so
+
+17
+00:00:55,020 --> 00:00:57,912
+we know what's actually gonna
+be on our business card.
+
+18
+00:00:57,912 --> 00:01:02,180
+We're gonna have our name, email, phone,
+and a monogram that we're going to make.
+
+19
+00:01:03,490 --> 00:01:06,240
+So let's start out by
+working on the monogram.
+
+20
+00:01:06,240 --> 00:01:09,779
+And what that is is it's a design that's
+going to be based out of your initials
+
+21
+00:01:09,779 --> 00:01:11,288
+from your first and last name.
+
+22
+00:01:11,288 --> 00:01:13,130
+So I'm gonna use an M and
+
+23
+00:01:13,130 --> 00:01:17,870
+a W because those are the initials
+of my first and last name.
+
+24
+00:01:17,870 --> 00:01:21,555
+So the first thing that I might do is
+start to look at a variety of different
+
+25
+00:01:21,555 --> 00:01:26,170
+typefaces and look at those specific
+letters in a range of typefaces.
+
+26
+00:01:26,170 --> 00:01:28,580
+Partly because it will help me
+see a lot of different shapes,
+
+27
+00:01:28,580 --> 00:01:31,760
+a lot of different M's, and
+a lot of different W's.
+
+28
+00:01:31,760 --> 00:01:35,370
+So when I start doing this I really have
+no idea how I'm gonna use the M's and
+
+29
+00:01:35,370 --> 00:01:36,380
+the W's.
+
+30
+00:01:36,380 --> 00:01:39,170
+I don't know how they're gonna
+fit together into a monogram, but
+
+31
+00:01:39,170 --> 00:01:42,310
+what I do know is that maybe when
+I have some interesting forms,
+
+32
+00:01:42,310 --> 00:01:45,570
+so I'm starting to look and
+see what the range of forms are.
+
+33
+00:01:45,570 --> 00:01:50,990
+So you can see that here we've got
+a straight M, a flared M, we've
+
+34
+00:01:50,990 --> 00:01:56,100
+got an italic M with a look in the middle,
+there's a nice foot to this italic M.
+
+35
+00:01:56,100 --> 00:01:59,300
+I'm looking at serifs,
+I'm looking at sans serifs.
+
+36
+00:01:59,300 --> 00:02:03,030
+So I'm getting an idea of the kind of
+range of letters that might be interesting
+
+37
+00:02:03,030 --> 00:02:03,850
+for me to work with.
+
+38
+00:02:05,060 --> 00:02:08,420
+And in terms of process, this is something
+that you can look at quite quickly.
+
+39
+00:02:08,420 --> 00:02:12,675
+You can really just set a lot of different
+letterforms and just look at them and
+
+40
+00:02:12,675 --> 00:02:13,536
+analyze them.
+
+41
+00:02:13,536 --> 00:02:17,066
+And it's a way of forcing yourself to
+really look at the different shapes and
+
+42
+00:02:17,066 --> 00:02:19,560
+give yourself a range of starting points.
+
+43
+00:02:19,560 --> 00:02:21,130
+So here's a bunch more M's and W's.
+
+44
+00:02:21,130 --> 00:02:25,590
+You can see some are made out of solid
+shapes using negative and positive.
+
+45
+00:02:25,590 --> 00:02:29,450
+Again, there's a nice cross
+in the middle of the W here.
+
+46
+00:02:29,450 --> 00:02:32,922
+There's rounded forms,
+again straight forms,
+
+47
+00:02:32,922 --> 00:02:36,960
+flared forms,
+more traditional serifs down here.
+
+48
+00:02:36,960 --> 00:02:39,340
+But they're all different and
+I have no idea what I'm gonna do yet.
+
+49
+00:02:39,340 --> 00:02:41,450
+I'm just really seeing well,
+what's out there?
+
+50
+00:02:41,450 --> 00:02:44,460
+What are all the different
+letters that have possibilities?
+
+51
+00:02:44,460 --> 00:02:46,730
+And they're all readable as M's and W's.
+
+52
+00:02:46,730 --> 00:02:50,990
+Every letter has a variety of ways that it
+can be written and still be recognizable.
+
+53
+00:02:50,990 --> 00:02:54,490
+So I could keep going and
+look at even more.
+
+54
+00:02:54,490 --> 00:02:59,200
+Here are some letterforms that we've
+seen in some of the earlier lessons.
+
+55
+00:02:59,200 --> 00:03:02,990
+So I'd really go for a range here
+of things that are traditional,
+
+56
+00:03:02,990 --> 00:03:07,490
+from different time periods, things that
+are perhaps a little more quirky and
+
+57
+00:03:07,490 --> 00:03:09,120
+a little more unusual.
+
+58
+00:03:09,120 --> 00:03:13,090
+But sometimes you can take
+a very normal letterform, and
+
+59
+00:03:13,090 --> 00:03:16,730
+when you look at it up close you can start
+to see that there are some strange and
+
+60
+00:03:16,730 --> 00:03:19,770
+interesting things happening in the form.
+
+61
+00:03:19,770 --> 00:03:23,260
+And you can choose which typefaces
+you're gonna set your letters in.
+
+62
+00:03:23,260 --> 00:03:27,000
+For any number of reasons, they can
+really be just personal preference,
+
+63
+00:03:27,000 --> 00:03:28,300
+things that you like,
+
+64
+00:03:28,300 --> 00:03:32,850
+it can be absolutely subjective, things
+that you think have interesting forms.
+
+65
+00:03:32,850 --> 00:03:35,090
+And they might not even,
+none of them might work out.
+
+66
+00:03:35,090 --> 00:03:36,640
+But what's important in this as well,
+
+67
+00:03:36,640 --> 00:03:38,790
+is you're getting to know
+a range of typefaces.
+
+68
+00:03:38,790 --> 00:03:42,620
+And you're getting to really look
+closely at a range of letters.
+
+69
+00:03:42,620 --> 00:03:45,370
+So in a way, you're educating
+yourself about typography and
+
+70
+00:03:45,370 --> 00:03:48,960
+about typeface choice by going
+through an exercise like this.
+
+71
+00:03:48,960 --> 00:03:52,339
+You're forcing yourself to really get
+to know your own library of type.
+
+72
+00:03:54,600 --> 00:03:57,910
+So now I've got all these different
+kinds of letterform to work with.
+
+73
+00:03:57,910 --> 00:04:01,830
+I'm going to spend some time to play
+around with them and just experiment, and
+
+74
+00:04:01,830 --> 00:04:04,420
+see what comes out of
+combining the M's and
+
+75
+00:04:04,420 --> 00:04:07,790
+the W's together with each
+typeface in a variety of ways.
+
+76
+00:04:07,790 --> 00:04:09,700
+And then we'll look at
+some of those results.

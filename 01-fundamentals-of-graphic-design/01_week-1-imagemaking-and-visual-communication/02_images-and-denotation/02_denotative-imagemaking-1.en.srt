@@ -1,0 +1,411 @@
+1
+00:00:00,660 --> 00:00:02,910
+What is denotative imagemaking?
+
+2
+00:00:02,910 --> 00:00:04,820
+Well, it sounds quite complicated, but
+
+3
+00:00:04,820 --> 00:00:08,690
+in fact, denotative imagemaking is
+the simplest kind of imagemaking.
+
+4
+00:00:08,690 --> 00:00:11,000
+Let's say you're making
+an image of an object.
+
+5
+00:00:11,000 --> 00:00:14,860
+Denotative imagemaking is when you
+make an image of that object, and
+
+6
+00:00:14,860 --> 00:00:17,000
+it is exactly what the object is.
+
+7
+00:00:17,000 --> 00:00:20,080
+Your image is an exact
+representation of that object.
+
+8
+00:00:20,080 --> 00:00:22,590
+There's no other meaning attached to it.
+
+9
+00:00:22,590 --> 00:00:25,060
+It literally is what it is.
+
+10
+00:00:25,060 --> 00:00:27,990
+So for this project we're gonna
+look at some every day objects.
+
+11
+00:00:27,990 --> 00:00:31,250
+And we're gonna use those as the basis for
+some image making techniques and
+
+12
+00:00:31,250 --> 00:00:32,720
+skill development.
+
+13
+00:00:32,720 --> 00:00:37,104
+So, let's start out by looking
+at a few good ideas for
+
+14
+00:00:37,104 --> 00:00:39,547
+what those objects might be.
+
+15
+00:00:39,547 --> 00:00:42,254
+So, here's a very denotative
+image of a pencil.
+
+16
+00:00:42,254 --> 00:00:46,187
+It'd be quite hard for a viewer to look at
+this and really get any other message from
+
+17
+00:00:46,187 --> 00:00:48,640
+this image other than
+the fact that it's a pencil.
+
+18
+00:00:49,670 --> 00:00:53,470
+A lot of denotation is really trying
+to get the essence of an image.
+
+19
+00:00:53,470 --> 00:00:57,330
+Trying to strip it down to
+its core communicative value,
+
+20
+00:00:57,330 --> 00:01:00,340
+and that's a useful skill
+to have as a designer.
+
+21
+00:01:00,340 --> 00:01:02,232
+So here for instance is a pair of glasses.
+
+22
+00:01:02,232 --> 00:01:04,900
+Again, it'd be hard to read
+that as anything else.
+
+23
+00:01:04,900 --> 00:01:07,690
+Other good objects for this project
+might be something like a cup.
+
+24
+00:01:08,980 --> 00:01:10,930
+Or perhaps even a pair of scissors.
+
+25
+00:01:10,930 --> 00:01:15,160
+Something where it's an object that
+has a range of possibilities, but
+
+26
+00:01:15,160 --> 00:01:17,470
+also has a level of
+simplicity to the object.
+
+27
+00:01:19,150 --> 00:01:21,420
+So you could use something
+like a bunch of keys.
+
+28
+00:01:23,910 --> 00:01:25,080
+Perhaps a cork screw.
+
+29
+00:01:27,360 --> 00:01:28,650
+Or a shoe.
+
+30
+00:01:28,650 --> 00:01:31,210
+I'd pick something that
+is an everyday object,
+
+31
+00:01:31,210 --> 00:01:34,100
+something that's just laying
+around the house that you can use.
+
+32
+00:01:34,100 --> 00:01:37,870
+Something that has a level of simplicity
+to it in terms of how it can be
+
+33
+00:01:37,870 --> 00:01:40,930
+represented visually, but
+also has the possibility for
+
+34
+00:01:40,930 --> 00:01:42,510
+a little bit of complexity as well.
+
+35
+00:01:44,680 --> 00:01:49,350
+So it could be a pair of headphones or
+the object that I'm going to use for
+
+36
+00:01:49,350 --> 00:01:51,030
+this example, which is an apple.
+
+37
+00:01:52,990 --> 00:01:56,990
+When you make an image of an object,
+a denotative image that is, the first
+
+38
+00:01:56,990 --> 00:02:01,320
+thing that you have to really think about
+is, what is the essence of that object?
+
+39
+00:02:01,320 --> 00:02:04,790
+How do we recognize this image,
+for instance, as an apple?
+
+40
+00:02:04,790 --> 00:02:06,280
+Well, it's partly the shape.
+
+41
+00:02:06,280 --> 00:02:10,460
+It's partly the color, the texture,
+it might be the proportions of it,
+
+42
+00:02:10,460 --> 00:02:13,180
+and it might be that it
+has certain elements
+
+43
+00:02:13,180 --> 00:02:16,120
+that help us recognize that it's
+an apple and not something else.
+
+44
+00:02:17,810 --> 00:02:22,980
+It's important to understand that a single
+object can exist in many different states
+
+45
+00:02:22,980 --> 00:02:25,050
+and still communicate itself.
+
+46
+00:02:25,050 --> 00:02:27,570
+So, for instance, here's half an apple.
+
+47
+00:02:27,570 --> 00:02:29,370
+It has very different signifiers,
+
+48
+00:02:29,370 --> 00:02:32,970
+very different things that tell us
+it's an apple than the first image.
+
+49
+00:02:32,970 --> 00:02:34,670
+But we still understand it.
+
+50
+00:02:34,670 --> 00:02:38,500
+Now the pips and that stalk and
+the shape of the apple, communicate
+
+51
+00:02:38,500 --> 00:02:42,470
+much more than just the skin of the apple
+and shape of the apple in the first image.
+
+52
+00:02:44,020 --> 00:02:47,360
+And we can break that image down
+to an even smaller segment and
+
+53
+00:02:47,360 --> 00:02:49,350
+it'd still be recognizable as an apple.
+
+54
+00:02:52,010 --> 00:02:54,910
+We can even use the pieces
+to make up a new whole and
+
+55
+00:02:54,910 --> 00:02:59,030
+still understand that it's an apple,
+and we could also change our viewpoint.
+
+56
+00:02:59,030 --> 00:03:02,710
+If you think of yourself as a camera
+you can move all around the object and
+
+57
+00:03:02,710 --> 00:03:04,020
+see it from different angles.
+
+58
+00:03:06,380 --> 00:03:10,670
+So the apple in real life can
+exist in many forms or states, but
+
+59
+00:03:10,670 --> 00:03:14,010
+apple as a representation,
+as an image, well,
+
+60
+00:03:14,010 --> 00:03:17,710
+that also exists in a lot of different
+states, but we have to make that.
+
+61
+00:03:17,710 --> 00:03:20,610
+We have to communicate
+that to an audience, and
+
+62
+00:03:20,610 --> 00:03:24,010
+we're making marks here as designers and
+illustrators, so
+
+63
+00:03:24,010 --> 00:03:27,380
+we have to understand, well,
+what's the essence of that object?
+
+64
+00:03:27,380 --> 00:03:31,300
+How am I gonna make a mark on a piece
+of paper that's gonna communicate that
+
+65
+00:03:31,300 --> 00:03:31,900
+to an audience.
+
+66
+00:03:34,080 --> 00:03:36,250
+So here's our half an apple again.
+
+67
+00:03:36,250 --> 00:03:38,360
+And we still recognize it as an apple, but
+
+68
+00:03:38,360 --> 00:03:42,620
+now it's got a visual style to it because
+the image has been made by a designer
+
+69
+00:03:42,620 --> 00:03:44,679
+instead of photographed
+in a realistic way.
+
+70
+00:03:45,770 --> 00:03:49,437
+And here we can see just a part of
+the apple, the core of the apple,
+
+71
+00:03:49,437 --> 00:03:50,993
+standing in for the whole.
+
+72
+00:03:50,993 --> 00:03:53,618
+But we still understand
+that it's an apple, and
+
+73
+00:03:53,618 --> 00:03:56,571
+the designer is controlling
+the communication here.
+
+74
+00:03:56,571 --> 00:03:58,990
+And you can see what
+happens when it goes wrong.
+
+75
+00:04:00,280 --> 00:04:02,410
+Is this an apple or a cherry?
+
+76
+00:04:02,410 --> 00:04:05,390
+It's hard to tell,
+because the designer hasn't really
+
+77
+00:04:05,390 --> 00:04:10,730
+got the quintessential aspect of the apple
+and communicated them to the audience.
+
+78
+00:04:10,730 --> 00:04:13,800
+Instead there are some elements
+that can read as a cherry in there.
+
+79
+00:04:13,800 --> 00:04:18,790
+So we get confused, and what's making this
+image confusing might just be as simple
+
+80
+00:04:18,790 --> 00:04:23,000
+as the relationship in scale between
+the stalk and the body of the fruit.
+
+81
+00:04:24,410 --> 00:04:28,320
+And part of the designers job
+is to control those messages,
+
+82
+00:04:28,320 --> 00:04:32,030
+control those visual cues that
+might mean other things, and
+
+83
+00:04:32,030 --> 00:04:34,780
+make them mean the thing
+that you want them too.
+
+84
+00:04:34,780 --> 00:04:39,260
+And later on we're gonna look at how you
+can deliberately mix those messages and
+
+85
+00:04:39,260 --> 00:04:41,340
+use them to your advantage.
+
+86
+00:04:41,340 --> 00:04:43,960
+But for now let's stick to denotation.
+
+87
+00:04:43,960 --> 00:04:44,540
+And let's try and
+
+88
+00:04:44,540 --> 00:04:48,650
+unravel all the different ways that
+an image of a single object can be made.

@@ -1,0 +1,363 @@
+1
+00:00:01,460 --> 00:00:06,290
+In the last video, we looked at
+the spaces within a piece of set type.
+
+2
+00:00:06,290 --> 00:00:09,910
+In this video, we're going to zoom out
+a bit and look at the spaces between and
+
+3
+00:00:09,910 --> 00:00:12,710
+around pieces of set type
+within a composition.
+
+4
+00:00:14,490 --> 00:00:19,330
+A piece of typography is both form,
+a visual element with shape, texture,
+
+5
+00:00:19,330 --> 00:00:22,252
+figure and ground, and
+direction, and language,
+
+6
+00:00:22,252 --> 00:00:25,410
+an expression of thought with grammar,
+syntax, and rhythm.
+
+7
+00:00:26,776 --> 00:00:31,510
+As typographers arrange a type and space,
+we have to consider both the way that
+
+8
+00:00:31,510 --> 00:00:35,050
+space effects composition, and
+the way that it effects meaning.
+
+9
+00:00:35,050 --> 00:00:39,630
+We have to train our eyes both
+to see space and to read space.
+
+10
+00:00:41,110 --> 00:00:42,490
+Let's start with the reading part.
+
+11
+00:00:43,700 --> 00:00:47,610
+The spatial principle that most
+directly affects the meaning of text
+
+12
+00:00:47,610 --> 00:00:49,920
+is the principle of proximity.
+
+13
+00:00:49,920 --> 00:00:53,290
+We tend to read things that
+are closer together as related and
+
+14
+00:00:53,290 --> 00:00:55,660
+things that are further
+apart as less related.
+
+15
+00:00:56,970 --> 00:01:03,050
+Here it's unclear how we're supposed to
+read the second line of text, 1850-1900,
+
+16
+00:01:03,050 --> 00:01:08,060
+because it's positioned ambiguously
+halfway between the title and the text.
+
+17
+00:01:08,060 --> 00:01:13,360
+If we nudge it up a bit we now read it
+as related to the title, as a subtitle.
+
+18
+00:01:13,360 --> 00:01:19,050
+So we read that this article is about
+typography between the years 1850 and
+
+19
+00:01:19,050 --> 00:01:19,921
+1900.
+
+20
+00:01:19,921 --> 00:01:21,746
+If we move the same line down,
+
+21
+00:01:21,746 --> 00:01:26,670
+it now reads as related to the paragraph
+below it as a section header.
+
+22
+00:01:26,670 --> 00:01:30,958
+So now we read that this article is
+about typography in general, and
+
+23
+00:01:30,958 --> 00:01:36,012
+that this first section in the article
+is about the years 1850 to 1900.
+
+24
+00:01:36,012 --> 00:01:38,136
+When you're positioning type like this,
+
+25
+00:01:38,136 --> 00:01:41,270
+it's a good idea to use distances
+that relate to your leading.
+
+26
+00:01:42,280 --> 00:01:45,990
+For example, you might make this
+distance two times the leading, and
+
+27
+00:01:45,990 --> 00:01:47,820
+this distance five times the leading.
+
+28
+00:01:49,420 --> 00:01:52,230
+It's really difficult to
+overstate the importance of
+
+29
+00:01:52,230 --> 00:01:55,130
+this kind of close attention to spacing.
+
+30
+00:01:55,130 --> 00:01:59,390
+It's often the difference between clear
+typography and confusing typography.
+
+31
+00:02:00,520 --> 00:02:03,110
+This timeline of typefaces, for instance,
+
+32
+00:02:03,110 --> 00:02:07,340
+is really confusing because it's not clear
+what information is related to what.
+
+33
+00:02:08,460 --> 00:02:11,770
+By changing the vertical spacing,
+we can fix a lot of the problem.
+
+34
+00:02:13,360 --> 00:02:17,200
+Playing with the horizontal spacing,
+we can further improve it.
+
+35
+00:02:17,200 --> 00:02:19,940
+And now it's clear, for instance,
+that both Helvetica and
+
+36
+00:02:19,940 --> 00:02:23,430
+Univers were designed in the year 1957.
+
+37
+00:02:23,430 --> 00:02:26,790
+We also use space, either horizontal or
+
+38
+00:02:26,790 --> 00:02:31,940
+vertical, to signal syntactical divisions
+in text, like paragraph breaks.
+
+39
+00:02:31,940 --> 00:02:34,190
+And the traditional way to
+do this is with an indent.
+
+40
+00:02:35,550 --> 00:02:40,450
+The depth of an indent is often
+set to one the size of the type.
+
+41
+00:02:40,450 --> 00:02:41,590
+Or to the size of the leading.
+
+42
+00:02:43,000 --> 00:02:47,490
+Indents are used to mark the division
+between two paragraphs of text.
+
+43
+00:02:47,490 --> 00:02:51,270
+So the first paragraph of a body of
+text with nothing in front of it
+
+44
+00:02:51,270 --> 00:02:52,380
+should not be indented.
+
+45
+00:02:53,900 --> 00:02:57,300
+You can also signal paragraph
+breaks with a white line,
+
+46
+00:02:57,300 --> 00:03:00,140
+a vertical space the size of the letting.
+
+47
+00:03:00,140 --> 00:03:02,460
+But you should never use
+both a white line and
+
+48
+00:03:02,460 --> 00:03:04,920
+an indent because both
+mean the same thing.
+
+49
+00:03:07,140 --> 00:03:11,320
+Zooming out the same principles of
+proximity apply to the arrangement of
+
+50
+00:03:11,320 --> 00:03:14,790
+typographical elements in a composition,
+such as a page spread.
+
+51
+00:03:16,330 --> 00:03:20,400
+Here the small paragraph on the left
+reads as related to the larger one
+
+52
+00:03:20,400 --> 00:03:23,810
+as a note perhaps about something that's
+mentioned in the larger paragraph.
+
+53
+00:03:25,210 --> 00:03:28,270
+Here positioned further away
+it reads as less related.
+
+54
+00:03:29,950 --> 00:03:34,770
+In this arrangement the paragraphs of
+text read as a single connected narrative
+
+55
+00:03:34,770 --> 00:03:36,550
+because they're flowed one after the next.
+
+56
+00:03:37,560 --> 00:03:41,590
+Whereas here they look like there maybe
+for entries on four different topics.
+
+57
+00:03:43,980 --> 00:03:48,440
+In these examples, I'm representing
+type as a series of lines.
+
+58
+00:03:48,440 --> 00:03:51,142
+The old term for this is greeking.
+
+59
+00:03:51,142 --> 00:03:53,250
+It's used in sketching out layouts but
+
+60
+00:03:53,250 --> 00:03:59,360
+it also helps us switch modes from reading
+the type to seeing it as abstract form.
+
+61
+00:03:59,360 --> 00:04:03,140
+In this mode, we can apply some of
+the fundamental principles of formal
+
+62
+00:04:03,140 --> 00:04:04,550
+composition to our layout.
+
+63
+00:04:04,550 --> 00:04:08,170
+We can create contrast.
+
+64
+00:04:08,170 --> 00:04:10,590
+For instance, we can make some type small,
+
+65
+00:04:10,590 --> 00:04:15,280
+light, and tracked out and other type
+large, bold, and tightly tracked.
+
+66
+00:04:16,490 --> 00:04:19,310
+We can consider compositional direction.
+
+67
+00:04:19,310 --> 00:04:23,370
+This composition, for instance,
+has a horizontal emphasis.
+
+68
+00:04:23,370 --> 00:04:25,390
+Whereas this one feels more vertical.
+
+69
+00:04:27,200 --> 00:04:31,220
+And finally, we can consider the
+relationship between positive space and
+
+70
+00:04:31,220 --> 00:04:31,880
+negative space.
+
+71
+00:04:33,080 --> 00:04:37,470
+Here, the negative space is just
+a frame surrounding the typography,
+
+72
+00:04:37,470 --> 00:04:38,690
+which feels kind of static.
+
+73
+00:04:40,280 --> 00:04:42,280
+But here, I've moved things around so
+
+74
+00:04:42,280 --> 00:04:45,950
+that the negative space is a more
+interesting, more energetic shape.
+
+75
+00:04:47,770 --> 00:04:51,680
+As you can see, it's not easy to
+create a typographic composition
+
+76
+00:04:51,680 --> 00:04:54,780
+that both reads well and looks good.
+
+77
+00:04:54,780 --> 00:04:58,946
+But it's this challenge that makes
+composing type really rewarding and
+
+78
+00:04:58,946 --> 00:04:59,841
+interesting.

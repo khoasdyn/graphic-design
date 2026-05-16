@@ -1,0 +1,256 @@
+1
+00:00:01,480 --> 00:00:06,780
+In this case study we're going to look at
+a typeface designed 300 years after Bembo,
+
+2
+00:00:06,780 --> 00:00:09,240
+in the late 18th century, the late 1700s.
+
+3
+00:00:09,240 --> 00:00:13,250
+It's a design that today
+is known as Didot.
+
+4
+00:00:14,740 --> 00:00:19,620
+Typefaces like Didot are called Didones or
+modern serifs.
+
+5
+00:00:19,620 --> 00:00:23,820
+They're seen as the last stage in a long
+evolution of traditional Roman book
+
+6
+00:00:23,820 --> 00:00:25,150
+typography.
+
+7
+00:00:25,150 --> 00:00:29,370
+From humanist typefaces that closely
+imitated handwriting, like Bembo,
+
+8
+00:00:29,370 --> 00:00:34,190
+to rational typefaces that no longer
+showed any trace of the human hand.
+
+9
+00:00:35,470 --> 00:00:37,590
+So let's take a closer look
+at these letter forms.
+
+10
+00:00:38,860 --> 00:00:41,925
+Modern serif's have
+a perfectly vertical axes.
+
+11
+00:00:43,020 --> 00:00:46,600
+Very thin, entirely unbracketed serifs.
+
+12
+00:00:46,600 --> 00:00:49,950
+Serifs with no curved
+connection to the stem.
+
+13
+00:00:49,950 --> 00:00:54,300
+In strong modulation a stroke that
+is really thin in some places, and
+
+14
+00:00:54,300 --> 00:00:55,580
+much thicker in others.
+
+15
+00:00:57,120 --> 00:01:01,980
+The evolution from humanist Renaissance
+type to these very stark and mechanical
+
+16
+00:01:01,980 --> 00:01:07,700
+forms paralleled and reflected the ideas
+of the European Age of Enlightenment.
+
+17
+00:01:07,700 --> 00:01:10,890
+In 18th century philosophy,
+politics, and literature,
+
+18
+00:01:10,890 --> 00:01:16,520
+there was a new interest in empiricism,
+rationality, and scientific rigor.
+
+19
+00:01:16,520 --> 00:01:20,070
+And type designers were starting to
+reflect these values in their designs.
+
+20
+00:01:20,070 --> 00:01:27,300
+The first true rationalist typeface was
+the the Romain du Roi, the King's Roman.
+
+21
+00:01:27,300 --> 00:01:31,010
+It was commissioned by
+Louis XIV in 1692 to
+
+22
+00:01:31,010 --> 00:01:34,650
+be the official typeface of
+the Royal French Print Office.
+
+23
+00:01:34,650 --> 00:01:36,980
+And it was designed by
+a committee of designers and
+
+24
+00:01:36,980 --> 00:01:39,930
+engineers rather than by
+a traditional punch cutter.
+
+25
+00:01:41,220 --> 00:01:46,080
+As you can see, the letter forms were
+derived from a mathematically precise grid
+
+26
+00:01:46,080 --> 00:01:48,430
+rather than the organic
+forms of handwriting.
+
+27
+00:01:50,030 --> 00:01:53,910
+It's also significant that these
+illustrations of the type are engraved
+
+28
+00:01:53,910 --> 00:01:56,310
+rather than letter press printed.
+
+29
+00:01:56,310 --> 00:02:00,540
+Engraving and etching were illustration
+techniques popular at the time
+
+30
+00:02:00,540 --> 00:02:04,940
+that allowed for
+the printing of very precise fine lines.
+
+31
+00:02:04,940 --> 00:02:08,810
+And in the 18th century, type designers
+and printers pushed their craft
+
+32
+00:02:08,810 --> 00:02:12,400
+to try achieve this fine line
+aesthetic in letter press printing.
+
+33
+00:02:13,750 --> 00:02:17,869
+One particularly innovative printer
+was an Englishman, John Baskerville.
+
+34
+00:02:18,880 --> 00:02:23,540
+He developed innovations in paper and
+ink making that allowed him to design and
+
+35
+00:02:23,540 --> 00:02:28,940
+print typefaces with much
+more delicate strokes.
+
+36
+00:02:28,940 --> 00:02:31,970
+In 1757,
+he designed the typeface Baskerville.
+
+37
+00:02:31,970 --> 00:02:35,130
+Baskerville is known as
+a transitional serif.
+
+38
+00:02:35,130 --> 00:02:39,439
+It's roughly half way along the evolution
+from old style to modern serif.
+
+39
+00:02:40,890 --> 00:02:44,830
+Transitional serifs have a vertical axis,
+
+40
+00:02:44,830 --> 00:02:49,630
+more modulation than an old style serif,
+but still bracketed serifs.
+
+41
+00:02:49,630 --> 00:02:54,810
+40 years later,
+these trends towards rationality and
+
+42
+00:02:54,810 --> 00:02:59,640
+mechanicalness matured in the work of
+Firmin Didot, a Parisian punch cutter.
+
+43
+00:03:00,700 --> 00:03:05,440
+Today the most common digital version
+of Didot's work is a reinterpretation
+
+44
+00:03:05,440 --> 00:03:09,480
+by the 20th century French type
+designer Adrian Frutiger, and
+
+45
+00:03:09,480 --> 00:03:11,850
+this is the typeface we
+know today as Didot.
+
+46
+00:03:13,340 --> 00:03:15,980
+Didot is extremely similar to Bodoni,
+
+47
+00:03:15,980 --> 00:03:21,460
+a typeface designed around the same
+time by Giambattista Bodoni in italy.
+
+48
+00:03:21,460 --> 00:03:24,390
+Bodoni and
+Didot were influenced by each other and
+
+49
+00:03:24,390 --> 00:03:26,970
+both of them were influenced by
+the work of John Baskerville.
+
+50
+00:03:29,010 --> 00:03:34,600
+Because of their thin, elegant and minimal
+forms Didot and Bodoni were used a lot by
+
+51
+00:03:34,600 --> 00:03:40,660
+American and European fashion publications
+in the 1950's, sixties, and seventies.
+
+52
+00:03:40,660 --> 00:03:44,027
+And they're still really closely
+associated with the world and
+
+53
+00:03:44,027 --> 00:03:45,777
+with the aesthetics of fashion.

@@ -1,0 +1,265 @@
+1
+00:00:00,950 --> 00:00:03,760
+One of the most important things
+you need to know about type
+
+2
+00:00:03,760 --> 00:00:05,530
+is how type is measured.
+
+3
+00:00:05,530 --> 00:00:08,340
+Because type isn't measured
+in centimeters or inches.
+
+4
+00:00:08,340 --> 00:00:11,290
+That has its own separate
+measuring system.
+
+5
+00:00:11,290 --> 00:00:13,750
+So let's take a look at type size.
+
+6
+00:00:13,750 --> 00:00:18,260
+Now we already know that type
+has a cap height measurement.
+
+7
+00:00:18,260 --> 00:00:21,490
+And you think that might be
+a sensible way of measuring type.
+
+8
+00:00:21,490 --> 00:00:23,370
+But that isn't how type is measured.
+
+9
+00:00:23,370 --> 00:00:28,480
+The system for measuring type that we use
+is based on times when type was actually
+
+10
+00:00:28,480 --> 00:00:34,240
+set on metal and that metal was used on
+a printing press to print letter forms.
+
+11
+00:00:34,240 --> 00:00:38,940
+So each letter form was a raised piece
+of type and it had a body behind it,
+
+12
+00:00:38,940 --> 00:00:40,870
+had a solid piece of metal behind it.
+
+13
+00:00:40,870 --> 00:00:44,240
+And that block of lead behind the type,
+that body.
+
+14
+00:00:44,240 --> 00:00:45,990
+Would have a uniform size so
+
+15
+00:00:45,990 --> 00:00:50,180
+that the type could be lined up
+on a press in order to print it.
+
+16
+00:00:50,180 --> 00:00:52,610
+And it's this body that we measure
+when we're measuring type.
+
+17
+00:00:52,610 --> 00:00:56,170
+And that's known as
+the point size of the type.
+
+18
+00:00:56,170 --> 00:00:59,790
+Now what is a point, you might ask?,
+that's a very good question.
+
+19
+00:00:59,790 --> 00:01:02,980
+Basically there are 72 points in an inch.
+
+20
+00:01:02,980 --> 00:01:06,450
+So, a point is one 72nd of an inch, and
+
+21
+00:01:06,450 --> 00:01:10,760
+this might sound like a confusing system
+but it's actually very useful because it
+
+22
+00:01:10,760 --> 00:01:16,770
+can be mathematically divided Into
+a very harmonious proportional system.
+
+23
+00:01:16,770 --> 00:01:20,010
+So here we can see some
+different standard type sizes.
+
+24
+00:01:20,010 --> 00:01:23,490
+120, 96 points, 72 points,
+
+25
+00:01:23,490 --> 00:01:28,470
+all the way down to 6 or
+8 point type is quite small.
+
+26
+00:01:28,470 --> 00:01:33,260
+And these are the standard set of type
+sizes and they came about again from.
+
+27
+00:01:33,260 --> 00:01:34,720
+Metal typesetting.
+
+28
+00:01:34,720 --> 00:01:37,920
+And in metal typesetting you would
+actually have to cast the typeface
+
+29
+00:01:37,920 --> 00:01:39,850
+at a specific size.
+
+30
+00:01:39,850 --> 00:01:44,780
+So, right, you couldn't cast every single
+size, every single one point increment.
+
+31
+00:01:44,780 --> 00:01:48,140
+You'd have to select which
+sizes you were going to set.
+
+32
+00:01:48,140 --> 00:01:52,230
+So these harmonious mathematical
+relationships grew out of that.
+
+33
+00:01:52,230 --> 00:01:54,910
+So it's very different from
+the computer screen where you can
+
+34
+00:01:54,910 --> 00:01:57,160
+make type be any point size you like.
+
+35
+00:01:58,490 --> 00:02:01,510
+So these basic standard
+sizes are really useful,
+
+36
+00:02:01,510 --> 00:02:02,960
+especially when you are starting type.
+
+37
+00:02:02,960 --> 00:02:06,290
+They can be good guidelines and
+good starting points.
+
+38
+00:02:06,290 --> 00:02:08,870
+So let's look at what some of these
+different sizes are used for.
+
+39
+00:02:10,100 --> 00:02:13,830
+When you are first working with type
+these numbers can seem quite abstract.
+
+40
+00:02:13,830 --> 00:02:15,290
+They don't really make that much sense.
+
+41
+00:02:16,360 --> 00:02:19,950
+So it can help to categorize
+them into certain usages.
+
+42
+00:02:19,950 --> 00:02:25,580
+So the largest size type, 120, 96,
+72, that would be something more like
+
+43
+00:02:25,580 --> 00:02:30,496
+being used for headlines and
+medium size type will be for subheads 36,
+
+44
+00:02:30,496 --> 00:02:36,160
+24 and if you are setting text, you'd
+set it in something like 10 point type.
+
+45
+00:02:36,160 --> 00:02:39,390
+Although I prefer nine point or even
+eight and a half, a little bit smaller.
+
+46
+00:02:39,390 --> 00:02:44,150
+And then something as small as a six and
+seven point type might be for footnotes or
+
+47
+00:02:44,150 --> 00:02:44,990
+something like that.
+
+48
+00:02:46,150 --> 00:02:50,630
+So let's take a look and see how that
+actually looks as comparative sizes
+
+49
+00:02:50,630 --> 00:02:53,999
+in a format, say, for
+setting text in a book, for example.
+
+50
+00:02:55,550 --> 00:02:58,120
+So here's some type set
+at these different sizes.
+
+51
+00:02:58,120 --> 00:03:03,420
+You can see the headline set at around
+96 point, the subhead around 36,
+
+52
+00:03:03,420 --> 00:03:10,130
+the body text is probably around 9 point,
+and the footnotes around 7 point.
+
+53
+00:03:10,130 --> 00:03:13,330
+So you can see already
+how this kind of system,
+
+54
+00:03:13,330 --> 00:03:17,620
+this scale harmonious system works with
+these different preset point sizes.
+
+55
+00:03:17,620 --> 00:03:20,860
+And it can really help
+you get a rough idea of
+
+56
+00:03:20,860 --> 00:03:23,460
+what point size you should be using for
+what job.

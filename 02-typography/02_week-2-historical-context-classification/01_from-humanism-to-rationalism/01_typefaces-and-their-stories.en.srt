@@ -1,0 +1,163 @@
+1
+00:00:00,009 --> 00:00:08,528
+[MUSIC]
+
+2
+00:00:08,528 --> 00:00:09,621
+In the last lecture,
+
+3
+00:00:09,621 --> 00:00:13,590
+we looked at the pragmatic considerations
+involved in choosing a typeface.
+
+4
+00:00:14,760 --> 00:00:19,258
+But a typeface's suitability for
+a particular use is determined not only by
+
+5
+00:00:19,258 --> 00:00:22,730
+its functional characteristics, but
+also by its connotative meaning.
+
+6
+00:00:23,770 --> 00:00:27,090
+No typeface is a neutral
+transmitter of content.
+
+7
+00:00:27,090 --> 00:00:31,770
+All typefaces carry associations,
+whether explicit or implicit.
+
+8
+00:00:31,770 --> 00:00:37,056
+Typefaces tells stories, and those stories
+are often complex and multi-layered.
+
+9
+00:00:37,056 --> 00:00:40,263
+Take for example the typeface,
+Fette Fraktur.
+
+10
+00:00:40,263 --> 00:00:44,553
+It was designed by a German in the 19th
+century to reference a handwriting style
+
+11
+00:00:44,553 --> 00:00:45,822
+from the Renaissance.
+
+12
+00:00:45,822 --> 00:00:49,670
+But in the 20th century,
+it became associated with Nazism.
+
+13
+00:00:49,670 --> 00:00:52,130
+And after the war,
+it stopped being used for this reason.
+
+14
+00:00:53,140 --> 00:00:55,730
+Until it was readopted
+by Urban street artist
+
+15
+00:00:55,730 --> 00:00:57,790
+styles in Los Angeles in the 2000's.
+
+16
+00:00:59,350 --> 00:01:03,980
+Or take the typeface, Neuland,
+designed by another German in 1923.
+
+17
+00:01:03,980 --> 00:01:09,780
+Noyland was intended to reflect the ideas
+of the Art Deco style, but in America,
+
+18
+00:01:09,780 --> 00:01:14,680
+it came to be associated extremely
+problematically with stereotypical
+
+19
+00:01:14,680 --> 00:01:18,630
+depictions of so-called primitive
+African and African American aesthetics.
+
+20
+00:01:20,100 --> 00:01:24,720
+Or Helvetica, a typeface designed in
+the 1950's with the valid intention
+
+21
+00:01:24,720 --> 00:01:29,620
+of being completely neutral, but which
+ironically has become a loaded signifier
+
+22
+00:01:29,620 --> 00:01:33,910
+of American corporate culture and
+a flashpoint for debate amongst designers.
+
+23
+00:01:35,350 --> 00:01:38,560
+As typographers,
+it's our job to be aware of and
+
+24
+00:01:38,560 --> 00:01:42,070
+be able to sensitively leverage
+these stories when we choose and
+
+25
+00:01:42,070 --> 00:01:45,330
+use type to enhance our
+nuance meaning in our design.
+
+26
+00:01:46,840 --> 00:01:51,750
+To become truly fluent in typographic
+connotation takes time and experience, but
+
+27
+00:01:51,750 --> 00:01:54,540
+the best place to start is by
+looking at the history of type.
+
+28
+00:01:56,360 --> 00:01:58,110
+Type has been around since the 1450's,
+
+29
+00:01:58,110 --> 00:02:01,349
+and has a much longer history
+than we can cover here.
+
+30
+00:02:02,370 --> 00:02:03,000
+So in this unit,
+
+31
+00:02:03,000 --> 00:02:07,360
+we're going to focus on six short case
+studies of influential typefaces.
+
+32
+00:02:08,460 --> 00:02:12,890
+Through these case studies, you'll get
+a rough outline of the history of type and
+
+33
+00:02:12,890 --> 00:02:15,410
+a sense of how typefaces
+have been shaped by,
+
+34
+00:02:15,410 --> 00:02:18,780
+and have become expressive of,
+different cultural ideas.

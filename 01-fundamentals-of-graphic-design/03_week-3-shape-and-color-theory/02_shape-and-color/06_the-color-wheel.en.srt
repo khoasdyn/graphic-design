@@ -1,0 +1,327 @@
+1
+00:00:01,340 --> 00:00:03,815
+So far we've looked at
+the Color Spectrum but
+
+2
+00:00:03,815 --> 00:00:06,104
+now we're gonna look at the Color Wheel.
+
+3
+00:00:06,104 --> 00:00:08,905
+If you imagine that you
+took the color spectrum,
+
+4
+00:00:08,905 --> 00:00:12,060
+which is basically going from
+left to right in a strip.
+
+5
+00:00:12,060 --> 00:00:15,902
+If you took that and
+bent it around into a circle so
+
+6
+00:00:15,902 --> 00:00:19,745
+that your red,
+the start of the color spectrum,
+
+7
+00:00:19,745 --> 00:00:24,460
+matched up all the way around
+through the color spectrum.
+
+8
+00:00:24,460 --> 00:00:28,790
+Matched up at the end to the violet,
+the far end of the color spectrum.
+
+9
+00:00:28,790 --> 00:00:33,589
+You'd have, this is a color wheel
+instead of a single linear spectrum.
+
+10
+00:00:36,508 --> 00:00:41,080
+In the color wheel, colors that sit next
+to each other are called Analogous Colors.
+
+11
+00:00:41,080 --> 00:00:46,360
+And these are basically colors that if
+they were in the true spectrum they'd be
+
+12
+00:00:46,360 --> 00:00:49,830
+gradations from one pure
+color to another color.
+
+13
+00:00:49,830 --> 00:00:53,680
+But here we're dividing them
+up into more solids just to
+
+14
+00:00:53,680 --> 00:00:56,690
+limit the amount of information
+that we're looking at.
+
+15
+00:00:56,690 --> 00:00:59,540
+These Analogous Colors would be
+very similar to the colors they
+
+16
+00:00:59,540 --> 00:01:01,440
+are sitting next to.
+
+17
+00:01:01,440 --> 00:01:07,200
+And none of this is very different from
+looking at the color spectrum as a strip.
+
+18
+00:01:07,200 --> 00:01:11,320
+What makes the color wheel more
+interesting is when you start to
+
+19
+00:01:11,320 --> 00:01:13,836
+divide it up and
+rotate parts of the color wheel.
+
+20
+00:01:13,836 --> 00:01:19,590
+So, if you imagine you were to cut
+a central circular strip from the color
+
+21
+00:01:19,590 --> 00:01:25,040
+wheel And then you were to rotate that 180
+degrees, you'd get something like this.
+
+22
+00:01:26,330 --> 00:01:32,340
+So what we've done here is taken a segment
+of each piece of the color wheel and
+
+23
+00:01:32,340 --> 00:01:35,250
+paired it up with its exact opposite.
+
+24
+00:01:35,250 --> 00:01:39,790
+So if you look here we've taken a segment
+of the red, rotated it 180 degrees, and
+
+25
+00:01:39,790 --> 00:01:41,980
+now it's paired with the green down here.
+
+26
+00:01:41,980 --> 00:01:46,280
+Whereas the green has moved up
+180 degrees and is paired here.
+
+27
+00:01:46,280 --> 00:01:50,160
+And these pairings of opposite
+colors is quite confusing, but
+
+28
+00:01:50,160 --> 00:01:53,000
+they're actually called
+Complementary Colors.
+
+29
+00:01:53,000 --> 00:01:56,830
+And what that means is that
+these two colors combined
+
+30
+00:01:56,830 --> 00:01:59,540
+effectively would almost
+cancel each other out.
+
+31
+00:01:59,540 --> 00:02:02,850
+If you think about the colors
+being black and white,
+
+32
+00:02:02,850 --> 00:02:09,090
+they would form together to make
+a neutral 50% gray for instance.
+
+33
+00:02:09,090 --> 00:02:10,460
+But these complimentary colors,
+
+34
+00:02:10,460 --> 00:02:14,580
+they can be really useful as a starting
+point for thinking about color palettes.
+
+35
+00:02:16,380 --> 00:02:21,130
+And even a simple color wheel like
+this one I just made quite quickly
+
+36
+00:02:21,130 --> 00:02:25,580
+can be really useful in terms
+of just pairing up colors and
+
+37
+00:02:25,580 --> 00:02:30,460
+being able to quite quickly look at how
+sets of colors would work together.
+
+38
+00:02:30,460 --> 00:02:35,530
+Which colors might go well with other ones
+which might be contrasting, complementary.
+
+39
+00:02:35,530 --> 00:02:40,473
+And even by just changing this, you can
+see here keeping the cools with the cooler
+
+40
+00:02:40,473 --> 00:02:45,705
+colors, the warms with the warmer colors
+versus what we were talking about earlier,
+
+41
+00:02:45,705 --> 00:02:51,029
+which is having something like this, which
+is much more contrasting pairs of colors.
+
+42
+00:02:52,791 --> 00:02:57,108
+Another thing that I like to do with
+color wheels is to just set them up so
+
+43
+00:02:57,108 --> 00:03:01,090
+that they work as a series of
+tints with the same color.
+
+44
+00:03:01,090 --> 00:03:05,588
+And again, part of what's useful about
+this is just being able to mix and
+
+45
+00:03:05,588 --> 00:03:09,570
+match different tints,
+to kind of rotate them in this case, and
+
+46
+00:03:09,570 --> 00:03:12,766
+to see which colors match
+up with which other ones.
+
+47
+00:03:12,766 --> 00:03:17,023
+Where things might start being
+interesting, and start to help you begin
+
+48
+00:03:17,023 --> 00:03:21,276
+to think about color palettes that you
+might be able to use or to pair two or
+
+49
+00:03:21,276 --> 00:03:25,420
+three different colors together
+thinking about how they might work.
+
+50
+00:03:25,420 --> 00:03:29,760
+Not just in terms of hue as we saw
+in the earlier color wheel but
+
+51
+00:03:29,760 --> 00:03:32,240
+also now in terms of value as well.
+
+52
+00:03:33,570 --> 00:03:38,033
+And obviously there's plenty of programs
+on the computer that have color tools
+
+53
+00:03:38,033 --> 00:03:41,632
+where you can really control and
+manipulate the color wheels and
+
+54
+00:03:41,632 --> 00:03:45,710
+look at various different palettes and
+the creation of those palettes.
+
+55
+00:03:45,710 --> 00:03:50,194
+And also import pre-existing palettes or
+palettes that have been made
+
+56
+00:03:50,194 --> 00:03:54,090
+by other people for
+certain moods or for certain uses.
+
+57
+00:03:54,090 --> 00:03:57,790
+But for me there's something still
+quite nice about really just
+
+58
+00:03:57,790 --> 00:04:03,070
+playing with these really,
+basic aspects of value and of hue.
+
+59
+00:04:03,070 --> 00:04:07,170
+And just looking at the difference of,
+difference between them and building your
+
+60
+00:04:07,170 --> 00:04:12,130
+own palette rather than just kind of
+just accepting what already exists.
+
+61
+00:04:12,130 --> 00:04:15,847
+And if you have time, something that
+is also quite interesting to do,
+
+62
+00:04:15,847 --> 00:04:20,230
+is to make this color wheel by hand,
+not to make it on the computer as I did.
+
+63
+00:04:20,230 --> 00:04:24,630
+But actually to paint it
+as a physical cobble wheel.
+
+64
+00:04:24,630 --> 00:04:26,740
+And you learn a lot about pigment and
+
+65
+00:04:26,740 --> 00:04:30,060
+about paint just by purely mixing
+the paint and applying the paint.
+
+66
+00:04:30,060 --> 00:04:33,770
+And it forces you to really
+look at color quite closely.
+
+67
+00:04:33,770 --> 00:04:36,210
+And by looking at it closely,
+that's how you learn about it.

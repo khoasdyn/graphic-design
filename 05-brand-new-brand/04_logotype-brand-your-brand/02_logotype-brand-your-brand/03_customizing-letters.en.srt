@@ -1,0 +1,342 @@
+1
+00:00:00,540 --> 00:00:05,560
+Now that we've got a typographic skeleton
+to work with, we can start to begin to
+
+2
+00:00:05,560 --> 00:00:09,910
+customize the letter forms and
+move away a little bit from, perhaps,
+
+3
+00:00:09,910 --> 00:00:13,300
+the systematic rules of
+the typeface design and
+
+4
+00:00:13,300 --> 00:00:17,000
+start to look at a different kind
+of system that might apply more to
+
+5
+00:00:17,000 --> 00:00:22,520
+the relationship of the individual
+letters we have in our word.
+
+6
+00:00:22,520 --> 00:00:27,020
+So here is the version of
+S-CAR-GO that I chose to develop.
+
+7
+00:00:27,020 --> 00:00:30,380
+One of the first things I would
+probably ask myself is hmm,
+
+8
+00:00:30,380 --> 00:00:32,280
+why did I pick this one over the others?
+
+9
+00:00:32,280 --> 00:00:33,950
+So I would try and analyze it and
+
+10
+00:00:33,950 --> 00:00:38,480
+see what are the points of interest
+within this particular version?
+
+11
+00:00:38,480 --> 00:00:41,880
+So I would look at some
+repetition in the G,
+
+12
+00:00:41,880 --> 00:00:46,200
+the O, the C, and a little bit
+in the S that feels quite nice.
+
+13
+00:00:46,200 --> 00:00:51,024
+Again, I feel like the roudness is
+perhaps a reference to a snail shell, or
+
+14
+00:00:51,024 --> 00:00:53,795
+perhaps wheels, that's interesting.
+
+15
+00:00:53,795 --> 00:00:57,500
+I very much like the arm of
+this G pointing back in and
+
+16
+00:00:57,500 --> 00:01:01,930
+the way it almost lines up with
+a lot of the other horizontal lines.
+
+17
+00:01:01,930 --> 00:01:05,240
+And that feels like these
+could be areas of interest or
+
+18
+00:01:05,240 --> 00:01:09,690
+potential areas to make something
+happen typographically distinct.
+
+19
+00:01:09,690 --> 00:01:14,890
+I also feel like it's almost a sense
+of symmetry, where the only vertical
+
+20
+00:01:14,890 --> 00:01:19,947
+in this R is almost in the middle
+of the type itself, so that
+
+21
+00:01:19,947 --> 00:01:25,030
+there's quite a nice symmetry if you think
+of this folding over, the A goes to the R.
+
+22
+00:01:25,030 --> 00:01:29,030
+And there's counter spaces in both
+of those that feel quite similar,
+
+23
+00:01:29,030 --> 00:01:32,960
+the C to the G has a similarity,
+and even the S to the O.
+
+24
+00:01:34,110 --> 00:01:37,170
+So I feel like there's quite
+a lot of potential to work with.
+
+25
+00:01:37,170 --> 00:01:41,080
+And it overall, it's also very clean,
+very simple, and
+
+26
+00:01:41,080 --> 00:01:43,419
+I feel that was part of my goal as well.
+
+27
+00:01:44,710 --> 00:01:49,940
+So here are some variations where I'm
+trying to manipulate the typographic
+
+28
+00:01:49,940 --> 00:01:54,486
+form and to get it to move a little bit
+away from the typeface and perhaps start
+
+29
+00:01:54,486 --> 00:01:58,210
+to think about building relationships
+between these individual letters.
+
+30
+00:01:58,210 --> 00:02:01,410
+So let's very quickly look at these
+in detail and talk about them.
+
+31
+00:02:03,340 --> 00:02:08,870
+So here's my original version for
+comparison that I started out with.
+
+32
+00:02:08,870 --> 00:02:11,638
+And now here's a version where
+I'm starting to manipulate
+
+33
+00:02:11,638 --> 00:02:12,750
+the typographic form.
+
+34
+00:02:12,750 --> 00:02:17,276
+So you can see I've taken the cross bar
+from this A and dropped it down, and
+
+35
+00:02:17,276 --> 00:02:18,964
+dropped down the hyphens.
+
+36
+00:02:18,964 --> 00:02:24,766
+And the reason why I like this is because
+it perhaps indicates a sense of movement,
+
+37
+00:02:24,766 --> 00:02:27,610
+or the dotted lines on a road.
+
+38
+00:02:27,610 --> 00:02:32,120
+So I feel that has a good
+relationship to my company.
+
+39
+00:02:32,120 --> 00:02:35,605
+It might also be the trail
+that a snail had left behind.
+
+40
+00:02:39,368 --> 00:02:41,214
+So if we look at this next version,
+
+41
+00:02:41,214 --> 00:02:44,716
+you can see I'm trying to do
+something similar with the line, but
+
+42
+00:02:44,716 --> 00:02:48,810
+now I'm putting much more emphasis
+on this arm of the G connecting.
+
+43
+00:02:48,810 --> 00:02:52,606
+And instead of lowering the bars
+in the other letter forms,
+
+44
+00:02:52,606 --> 00:02:56,710
+I've actually raised them so
+I can try and align them all together.
+
+45
+00:02:56,710 --> 00:02:59,290
+So we can look at the two of
+these together and try and
+
+46
+00:02:59,290 --> 00:03:02,090
+judge which one we think is
+more successful than the other.
+
+47
+00:03:03,230 --> 00:03:06,194
+In this version, I'm adding some
+weight to the typeface, and
+
+48
+00:03:06,194 --> 00:03:10,950
+I'm also italicizing it, so it's getting
+a little heavier and a little blobbier.
+
+49
+00:03:10,950 --> 00:03:15,879
+And part of what I'm trying to do here is
+get a sense of movement and direction,
+
+50
+00:03:15,879 --> 00:03:19,780
+but also make the letter forms
+feel organic and snail-like.
+
+51
+00:03:21,804 --> 00:03:25,183
+In this version,
+I'm taking away the hyphens and instead,
+
+52
+00:03:25,183 --> 00:03:29,558
+I was using a change in weight to try and
+emphasize the differentiation between
+
+53
+00:03:29,558 --> 00:03:32,730
+the two words that
+are contained within scargo.
+
+54
+00:03:32,730 --> 00:03:36,580
+So the car is now standing out, not
+because it's isolated with the hyphens,
+
+55
+00:03:36,580 --> 00:03:39,830
+but because of it being
+in a lighter weight.
+
+56
+00:03:39,830 --> 00:03:43,674
+So again, I like a little bit of
+the echoing of the typographic form here.
+
+57
+00:03:43,674 --> 00:03:47,454
+And these are alternate characters that
+exist within this typeface, McBean, and
+
+58
+00:03:47,454 --> 00:03:49,507
+they're quite interesting in themselves.
+
+59
+00:03:49,507 --> 00:03:54,586
+So you can see where the r is truncated
+here and flattened is quite interesting.
+
+60
+00:03:56,351 --> 00:03:58,080
+And in the final one,
+
+61
+00:03:58,080 --> 00:04:04,690
+I'm really looking at adding slab
+serifs throughout these letter forms.
+
+62
+00:04:04,690 --> 00:04:06,920
+And this makes the forms
+quite interesting,
+
+63
+00:04:06,920 --> 00:04:09,220
+again trying to relate this line.
+
+64
+00:04:09,220 --> 00:04:12,660
+But as you can see,
+it's perhaps a little too much going on.
+
+65
+00:04:12,660 --> 00:04:17,372
+Its starts to be very overly active and it
+isolates a little bit some of the rounder
+
+66
+00:04:17,372 --> 00:04:19,954
+characters so
+it feels a little bit uneven.
+
+67
+00:04:19,954 --> 00:04:22,613
+Perhaps a little bit too
+much going on in here and
+
+68
+00:04:22,613 --> 00:04:25,720
+not enough going on at the outside edges.
+
+69
+00:04:25,720 --> 00:04:29,020
+But again,
+all of these things are tests and
+
+70
+00:04:29,020 --> 00:04:33,720
+we're not expecting to produce five or
+six great logo types.
+
+71
+00:04:33,720 --> 00:04:37,440
+We're really just trying them out and
+seeing whether they have potential.

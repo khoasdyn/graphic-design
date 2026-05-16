@@ -1,0 +1,607 @@
+1
+00:00:01,680 --> 00:00:04,100
+In this video,
+we're gonna take a quick look at
+
+2
+00:00:04,100 --> 00:00:07,770
+what happens when we take our shapes and
+we put them into an environment.
+
+3
+00:00:08,840 --> 00:00:11,750
+The shapes then have a relationship
+with that environment.
+
+4
+00:00:11,750 --> 00:00:14,310
+And we call this a figure
+ground relationship.
+
+5
+00:00:14,310 --> 00:00:19,449
+And what this really means is
+an object and background relationship.
+
+6
+00:00:21,740 --> 00:00:25,820
+So if we look here we can see three
+familiar shapes of the square,
+
+7
+00:00:25,820 --> 00:00:27,900
+triangle and circle.
+
+8
+00:00:27,900 --> 00:00:32,610
+And the figure here are the shapes
+themselves, the square, the triangle and
+
+9
+00:00:32,610 --> 00:00:33,540
+the circle.
+
+10
+00:00:33,540 --> 00:00:37,070
+And the ground, the background,
+is a white field.
+
+11
+00:00:38,540 --> 00:00:41,880
+Let's see what happens if we
+invert that relationship.
+
+12
+00:00:41,880 --> 00:00:45,010
+And we make the figures be white and
+the ground be black.
+
+13
+00:00:45,010 --> 00:00:48,890
+You can see that it has
+a very different feeling.
+
+14
+00:00:48,890 --> 00:00:51,430
+Because we're looking at this
+on a computer screen and
+
+15
+00:00:51,430 --> 00:00:54,340
+white light is shining through the screen.
+
+16
+00:00:54,340 --> 00:00:59,170
+Suddenly these shapes on the black
+background, they seem much more vibrant
+
+17
+00:00:59,170 --> 00:01:03,020
+and bright, and optically even
+perhaps seem a little larger.
+
+18
+00:01:06,940 --> 00:01:11,465
+These relationships start to become even
+more interesting as they get to be more
+
+19
+00:01:11,465 --> 00:01:12,080
+complex.
+
+20
+00:01:13,170 --> 00:01:18,030
+If we add some other black shapes
+here on top of the white shapes,
+
+21
+00:01:18,030 --> 00:01:21,490
+What they appear to be now
+are holes in the other shapes.
+
+22
+00:01:21,490 --> 00:01:24,230
+And sometimes these are gonna
+push to the foreground,
+
+23
+00:01:24,230 --> 00:01:26,950
+and sometimes they're gonna
+recede to the background.
+
+24
+00:01:28,860 --> 00:01:34,260
+In this case, the black shapes generally
+feel as if they are still the background.
+
+25
+00:01:34,260 --> 00:01:36,780
+They're holes that have been
+cut out of the other shapes.
+
+26
+00:01:38,260 --> 00:01:41,980
+But what starts to happen is that
+that figure-ground relationship has
+
+27
+00:01:41,980 --> 00:01:46,420
+become a little bit more complicated,
+an idea of depth is introduced.
+
+28
+00:01:47,610 --> 00:01:53,440
+And instead of the character, the object,
+standing flatly against a background,
+
+29
+00:01:53,440 --> 00:01:55,630
+suddenly there is a little
+bit more push and pull and
+
+30
+00:01:55,630 --> 00:02:00,560
+we are uncertain which of these objects is
+closest to us and which is furthest away?
+
+31
+00:02:02,510 --> 00:02:06,790
+And we can make the issue more
+complicated by using scale.
+
+32
+00:02:06,790 --> 00:02:11,430
+Objects that are larger are generally
+closer to us in our field of vision, and
+
+33
+00:02:11,430 --> 00:02:15,040
+objects that are further
+away are generally smaller.
+
+34
+00:02:15,040 --> 00:02:17,400
+So even though these
+elements might be flat,
+
+35
+00:02:17,400 --> 00:02:21,460
+because they graphic forms they
+all have the same qualities.
+
+36
+00:02:21,460 --> 00:02:24,720
+We're actually starting to look at
+them and think about perspective.
+
+37
+00:02:24,720 --> 00:02:29,760
+We look at the large circle, we perceive
+the large circle as being closer to us,
+
+38
+00:02:29,760 --> 00:02:33,920
+whereas the smaller circle we
+perceive it as being farther away.
+
+39
+00:02:33,920 --> 00:02:35,120
+But we don't actually know that.
+
+40
+00:02:35,120 --> 00:02:37,924
+All of these objects could
+just be different in scale and
+
+41
+00:02:37,924 --> 00:02:39,484
+all sitting on the same plane.
+
+42
+00:02:41,087 --> 00:02:45,681
+So what I'm doing here, as the designer,
+is creating the illusion of depth through
+
+43
+00:02:45,681 --> 00:02:49,060
+the use of figure-ground relationships and
+through scale.
+
+44
+00:02:50,720 --> 00:02:54,930
+How the viewer perceives depth in this
+simple figure-ground relationship
+
+45
+00:02:54,930 --> 00:02:57,180
+can also be effected by
+some other elements.
+
+46
+00:02:57,180 --> 00:03:02,320
+Here we can see our three simple objects
+of square, triangle and circle, but
+
+47
+00:03:02,320 --> 00:03:07,380
+with different tonal values, which
+means that they have a different amount
+
+48
+00:03:07,380 --> 00:03:12,463
+of contrast to the background,
+the black square having the most contrast.
+
+49
+00:03:12,463 --> 00:03:16,100
+And because of that,
+it appears to be the closest to us.
+
+50
+00:03:16,100 --> 00:03:20,030
+Whereas, the other elements seem
+to be receding into the background
+
+51
+00:03:20,030 --> 00:03:23,300
+because they're closer to
+that background tonally.
+
+52
+00:03:23,300 --> 00:03:27,410
+And one of the reasons that the viewer
+perceives this kind of depth,
+
+53
+00:03:27,410 --> 00:03:32,250
+these foreground-background relationships
+is really because of how we see.
+
+54
+00:03:32,250 --> 00:03:37,270
+In the real world, things that are up
+closer to us tend to be sharper, cleaner,
+
+55
+00:03:37,270 --> 00:03:39,190
+with more denser colors.
+
+56
+00:03:39,190 --> 00:03:44,210
+Where things that are further away, they
+tend to be slightly lighter and fuzzier.
+
+57
+00:03:45,800 --> 00:03:47,810
+And if we were to arrange
+these elements so
+
+58
+00:03:47,810 --> 00:03:51,780
+that they were overlapping, then we'd
+get an even greater idea of depth.
+
+59
+00:03:54,780 --> 00:03:58,750
+So the ability to create depth,
+to create some kind of push and
+
+60
+00:03:58,750 --> 00:04:04,570
+pull between the figure and the ground,
+this really relies a lot on tonality.
+
+61
+00:04:04,570 --> 00:04:06,920
+It relies a lot on contrast.
+
+62
+00:04:06,920 --> 00:04:11,660
+So depending what the background is,
+and depending what color the object is,
+
+63
+00:04:11,660 --> 00:04:15,170
+or what tone the object is,
+that can really have a lot of effect,
+
+64
+00:04:15,170 --> 00:04:19,050
+on the amount of contrast, on the amount
+of depth that we perceive as viewer.
+
+65
+00:04:19,050 --> 00:04:22,567
+So if we look at these
+examples on screen here,
+
+66
+00:04:22,567 --> 00:04:26,628
+we can see that with the white background,
+clearly,
+
+67
+00:04:26,628 --> 00:04:31,790
+the black solid shape has the most
+contrast and stands out the most.
+
+68
+00:04:31,790 --> 00:04:35,766
+Whereas, as soon as we move to
+the black background, obviously then,
+
+69
+00:04:35,766 --> 00:04:39,750
+the white shape has the most contrast and
+stands out the most.
+
+70
+00:04:39,750 --> 00:04:43,132
+What's interesting is to look at a 50%,
+
+71
+00:04:43,132 --> 00:04:47,640
+a halfway tint of black
+as the background and
+
+72
+00:04:47,640 --> 00:04:51,290
+to think about how that might
+benefit our reading of black and
+
+73
+00:04:51,290 --> 00:04:55,310
+our reading of white as
+objects on that ground.
+
+74
+00:04:55,310 --> 00:04:58,640
+And again, because we're looking at this
+on a computer screen, the white is going
+
+75
+00:04:58,640 --> 00:05:04,260
+to come through shining a little bit more
+brighter and a little bit more powerful.
+
+76
+00:05:04,260 --> 00:05:09,290
+So this tends to have the most contrast,
+even though in terms of pure percentage
+
+77
+00:05:09,290 --> 00:05:14,280
+value, the two are exactly the same
+distance from the background tone.
+
+78
+00:05:14,280 --> 00:05:19,160
+And it's quite interesting
+to look at how those
+
+79
+00:05:19,160 --> 00:05:23,420
+tonal figure-ground relationships
+interact with each other.
+
+80
+00:05:23,420 --> 00:05:29,110
+So if we, here, if we look at these
+four dots ranging from white to black
+
+81
+00:05:29,110 --> 00:05:34,850
+with a 33 and a 66% tint in between.
+
+82
+00:05:34,850 --> 00:05:38,410
+If we look at what happens,
+particularly to the dark grey circle,
+
+83
+00:05:38,410 --> 00:05:39,930
+when we change the background,
+
+84
+00:05:41,210 --> 00:05:46,100
+you can see that your perception of
+that grey circle is going to change.
+
+85
+00:05:46,100 --> 00:05:50,160
+Here it seems much lighter
+because it has less contrast, and
+
+86
+00:05:50,160 --> 00:05:53,409
+here it seems much darker because it
+has more contrast with the background.
+
+87
+00:05:55,340 --> 00:06:01,110
+Similarly, if we look at the same circles
+but then put them on a black background,
+
+88
+00:06:01,110 --> 00:06:06,310
+that dark grey circle is gonna appear to
+be darker against the white background
+
+89
+00:06:06,310 --> 00:06:10,870
+with more contrast, and lighter against
+the black background, with less contrast.
+
+90
+00:06:13,150 --> 00:06:18,000
+As we looked at previously,
+scale can affect our perception of depth
+
+91
+00:06:18,000 --> 00:06:22,790
+in a figure-ground relationship,
+but so can tonality as well.
+
+92
+00:06:22,790 --> 00:06:26,940
+And here we can see what happens when we
+start to put the two of them together.
+
+93
+00:06:26,940 --> 00:06:32,120
+Now suddenly the darkest dot or
+circle really does appear to be receding,
+
+94
+00:06:32,120 --> 00:06:35,770
+to be much closer to the black
+background than the large white dot,
+
+95
+00:06:35,770 --> 00:06:37,630
+which really feels like
+it's in the foreground.
+
+96
+00:06:38,880 --> 00:06:43,940
+If we then overlap those circles to
+further increase this idea of depth, we
+
+97
+00:06:43,940 --> 00:06:49,270
+begin to start to really feel like there's
+a three dimensional space in front of us.
+
+98
+00:06:49,270 --> 00:06:51,710
+And we're really tricking
+ourselves here because
+
+99
+00:06:51,710 --> 00:06:55,250
+deep down we know that this
+is just a flat graphic form.
+
+100
+00:06:55,250 --> 00:06:57,790
+It's really an illusion of
+depth that we're creating.
+
+101
+00:06:59,330 --> 00:07:03,110
+And it's interesting to see what
+happens when we do something as simple
+
+102
+00:07:03,110 --> 00:07:07,520
+as switch the order of
+the tonality in these shapes.
+
+103
+00:07:07,520 --> 00:07:13,300
+So for instance, here it really feels like
+the white shape is coming out towards us.
+
+104
+00:07:13,300 --> 00:07:17,250
+Whereby switching them, it really feels
+like the white shape is in the distance,
+
+105
+00:07:17,250 --> 00:07:18,860
+it's our focal point.
+
+106
+00:07:18,860 --> 00:07:24,330
+It almost feels as if it's a hole through
+the black plane that we're looking at.
+
+107
+00:07:24,330 --> 00:07:27,290
+So it really positions the viewer
+in a totally different way.
+
+108
+00:07:27,290 --> 00:07:30,790
+So just that simple shift can
+have a big difference in how we
+
+109
+00:07:30,790 --> 00:07:32,739
+feel about the figure-ground relationship.
+
+110
+00:07:33,820 --> 00:07:36,727
+And if we then take that overlap and
+invert that, and
+
+111
+00:07:36,727 --> 00:07:42,530
+deliberately kind of destroy
+the illusion of depth we've created,
+
+112
+00:07:42,530 --> 00:07:45,330
+it suddenly becomes a much
+more confusing image.
+
+113
+00:07:45,330 --> 00:07:49,710
+We're not quite sure what is coming
+towards us and what is receding and
+
+114
+00:07:49,710 --> 00:07:50,960
+further away.
+
+115
+00:07:50,960 --> 00:07:56,680
+So you can see how these simple moves can
+be used to both kind of reinforce these
+
+116
+00:07:56,680 --> 00:08:00,690
+dimensional figure-gram relationships,
+the push and pull of objects.
+
+117
+00:08:00,690 --> 00:08:05,066
+But they can also, if they go wrong,
+actually kind of confuse things, and
+
+118
+00:08:05,066 --> 00:08:07,160
+really not help you in your design.
+
+119
+00:08:08,600 --> 00:08:12,720
+Here's an optical illusion that
+illustrates how our eyes trick us
+
+120
+00:08:12,720 --> 00:08:15,100
+when we're trying to perceive tone.
+
+121
+00:08:15,100 --> 00:08:19,450
+We really do perceive it contextually,
+one thing against another.
+
+122
+00:08:19,450 --> 00:08:21,690
+If you look over at the letter A and
+
+123
+00:08:21,690 --> 00:08:26,940
+then look over at the letter B, it appears
+that that gray strip is a different color.
+
+124
+00:08:26,940 --> 00:08:31,400
+It appears to be darker over by
+letter A than it is over by letter B.
+
+125
+00:08:31,400 --> 00:08:34,240
+But in fact,
+it's exactly the same all the way through.

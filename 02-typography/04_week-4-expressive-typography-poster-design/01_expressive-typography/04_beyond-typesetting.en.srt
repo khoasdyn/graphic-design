@@ -1,0 +1,332 @@
+1
+00:00:01,600 --> 00:00:05,310
+In the last video we looked at the way
+that the conventions of type setting and
+
+2
+00:00:05,310 --> 00:00:09,500
+composition can be put to
+the service of expressing meaning.
+
+3
+00:00:09,500 --> 00:00:13,540
+But we can also go beyond conventional
+typesetting altogether and
+
+4
+00:00:13,540 --> 00:00:19,060
+approach type not as text to be typeset
+but as formal material to be composed,
+
+5
+00:00:19,060 --> 00:00:21,780
+manipulated or
+rendered in any number of ways.
+
+6
+00:00:22,790 --> 00:00:26,050
+In this video, I'm going to give
+you a taste of what's possible
+
+7
+00:00:26,050 --> 00:00:30,680
+by showing you a bunch of examples of
+atraditional and experimental typography.
+
+8
+00:00:32,500 --> 00:00:37,750
+Sometimes, breaking a rule of typesetting
+in a controlled way can be poetic.
+
+9
+00:00:37,750 --> 00:00:38,640
+In this book cover,
+
+10
+00:00:38,640 --> 00:00:43,650
+for instance, the designers have created
+uneven spaces in the title, arranging
+
+11
+00:00:43,650 --> 00:00:48,530
+the words in a way that draws attention to
+the symmetry between a man and a woman.
+
+12
+00:00:49,640 --> 00:00:54,060
+In this cover for a book on architecture,
+the title is broken up with stretched
+
+13
+00:00:54,060 --> 00:00:58,250
+dashes, turning it into a shape
+reminiscent of an architectural structure.
+
+14
+00:00:59,380 --> 00:01:03,380
+And in this cover, for a book on
+the British sculptor Antony Gormley,
+
+15
+00:01:03,380 --> 00:01:06,060
+the letters of the title
+are stacked vertically,
+
+16
+00:01:06,060 --> 00:01:10,370
+referencing the formal characteristics
+of Gormley's vertical steel sculptures.
+
+17
+00:01:12,370 --> 00:01:14,490
+Beyond breaking rules like this,
+
+18
+00:01:14,490 --> 00:01:18,080
+designers can also manipulate
+the forms of the letters themselves.
+
+19
+00:01:19,090 --> 00:01:21,240
+Armin Hofmann often manipulated or
+
+20
+00:01:21,240 --> 00:01:25,398
+arranged type to create compelling
+abstract forms in his posters.
+
+21
+00:01:25,398 --> 00:01:31,490
+In the 1960s designers like
+the Spanish American Victor Moscoso
+
+22
+00:01:31,490 --> 00:01:35,270
+used really abstracted type
+in their event posters,
+
+23
+00:01:35,270 --> 00:01:40,025
+demanding that readers spend time
+actively decoding their messages.
+
+24
+00:01:40,025 --> 00:01:42,570
+And this visual strategy
+mirrored the dense and
+
+25
+00:01:42,570 --> 00:01:46,479
+opaque style of the psychedelic music
+that these posters were advertising.
+
+26
+00:01:47,980 --> 00:01:52,590
+These days we can directly manipulate the
+vector lines of type in design software.
+
+27
+00:01:53,640 --> 00:01:57,950
+These posters by the Norwegian American
+design studio Non-Format
+
+28
+00:01:57,950 --> 00:02:01,610
+used type that has been manipulated
+to create a sense of energy and flux.
+
+29
+00:02:04,030 --> 00:02:09,600
+The technology of reproduction can also
+inspire typographic experimentation.
+
+30
+00:02:09,600 --> 00:02:14,300
+In the 1990s, the American art director
+David Carson created the distinctive
+
+31
+00:02:14,300 --> 00:02:18,360
+typographic style for
+Ray Gun Magazine by cutting up type and
+
+32
+00:02:18,360 --> 00:02:20,780
+layering it with a Xerox machine.
+
+33
+00:02:20,780 --> 00:02:24,720
+The rough, scrappy aesthetic captured
+the feel of the grunge music
+
+34
+00:02:24,720 --> 00:02:26,010
+documented in the magazine.
+
+35
+00:02:27,550 --> 00:02:31,640
+Modern screen based media can be
+a little rough around the edges, too.
+
+36
+00:02:31,640 --> 00:02:36,550
+And in contemporary art and design there's
+a fascination with digital glitches.
+
+37
+00:02:36,550 --> 00:02:38,630
+These are typographic illustrations for
+
+38
+00:02:38,630 --> 00:02:41,800
+Wired magazine by the British
+typographer Craig Ward.
+
+39
+00:02:43,250 --> 00:02:46,700
+But of course type has its
+origins in human handwriting.
+
+40
+00:02:46,700 --> 00:02:50,220
+And many typographers have returned
+to the hand as a way to infuse
+
+41
+00:02:50,220 --> 00:02:51,710
+type with human expression.
+
+42
+00:02:53,050 --> 00:02:56,950
+The Swiss designer Niklaus Troxler,
+for instance, is well known for
+
+43
+00:02:56,950 --> 00:03:01,260
+his posters for jazz music events,
+many of which used hand lettering to
+
+44
+00:03:01,260 --> 00:03:04,840
+capture the loose, improvisational
+character of the jazz music.
+
+45
+00:03:06,550 --> 00:03:11,250
+In contrast to Troxler, the typographic
+work of the Dutch artist and designer
+
+46
+00:03:11,250 --> 00:03:16,870
+Hansje van Halem is painstakingly detailed
+and ornate, while still feeling organic.
+
+47
+00:03:17,960 --> 00:03:22,310
+And here at Cal Arts the American artist
+and designer Ed Fella is known for
+
+48
+00:03:22,310 --> 00:03:27,010
+his eccentric hand drawn interpretations
+of American vernacular typography.
+
+49
+00:03:28,760 --> 00:03:32,490
+Today we designers have so
+many tools at hand, digital and
+
+50
+00:03:32,490 --> 00:03:35,484
+analog, that we can make type
+out of just about anything.
+
+51
+00:03:35,484 --> 00:03:38,880
+Paul Elliman, a British designer and
+
+52
+00:03:38,880 --> 00:03:41,620
+artists makes typefaces
+out of found objects.
+
+53
+00:03:43,080 --> 00:03:48,060
+Craig Ward uses a mixture of photography
+and digital software to create exotic
+
+54
+00:03:48,060 --> 00:03:50,730
+type treatments that dramatize
+their subject matter.
+
+55
+00:03:52,400 --> 00:03:55,210
+The Dutch poster designer Mihail Sherman
+
+56
+00:03:55,210 --> 00:03:59,600
+creates spectacular abstracted
+typography using digital software.
+
+57
+00:04:01,320 --> 00:04:05,890
+In a lot of this kind of work type moves
+from being a flat mark on the page
+
+58
+00:04:05,890 --> 00:04:07,830
+to being a tangible thing.
+
+59
+00:04:07,830 --> 00:04:10,670
+And some designers have
+pushed this to its limit,
+
+60
+00:04:10,670 --> 00:04:14,400
+taking type off the page all together and
+into three dimensional space.
+
+61
+00:04:15,580 --> 00:04:19,878
+This is a series of typographical
+experiments by the Austrian designer
+
+62
+00:04:19,878 --> 00:04:21,963
+Stefan Sagmeister.
+
+63
+00:04:21,963 --> 00:04:27,110
+The conceptual artist Jenny Holzer brings
+type into space in a different way,
+
+64
+00:04:27,110 --> 00:04:31,110
+by projecting it at large
+scale onto it's surroundings.
+
+65
+00:04:31,110 --> 00:04:35,172
+In her work there's often a fascinating
+dialog between the typography,
+
+66
+00:04:35,172 --> 00:04:36,950
+and its physical environment.
+
+67
+00:04:38,560 --> 00:04:41,810
+Not all of these examples will
+be relevant to your work.
+
+68
+00:04:41,810 --> 00:04:45,570
+But I hope that it will show you
+the breadth of what's possible with type.
+
+69
+00:04:45,570 --> 00:04:49,621
+And encourage you to think beyond
+the conventions of classical typography.

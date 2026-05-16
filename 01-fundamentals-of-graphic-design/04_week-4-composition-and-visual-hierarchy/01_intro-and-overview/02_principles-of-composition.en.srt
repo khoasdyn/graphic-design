@@ -1,0 +1,498 @@
+1
+00:00:01,100 --> 00:00:03,700
+Composition is basically
+the arrangement and
+
+2
+00:00:03,700 --> 00:00:08,380
+positioning of elements on a surface
+to form a piece of graphic design.
+
+3
+00:00:08,380 --> 00:00:12,420
+So this could be on screen,
+it could be in print, but
+
+4
+00:00:12,420 --> 00:00:15,220
+basically it's putting together
+any of those elements.
+
+5
+00:00:15,220 --> 00:00:20,090
+It could be typography,
+it could be shapes, it could be images.
+
+6
+00:00:20,090 --> 00:00:23,150
+And composition is a very powerful tool.
+
+7
+00:00:23,150 --> 00:00:25,890
+To begin with, it can really make
+the difference between things
+
+8
+00:00:25,890 --> 00:00:30,750
+not making any sense, and exactly the same
+elements coming together and making sense.
+
+9
+00:00:31,870 --> 00:00:35,740
+But it can also, quite subtly affect
+how a viewer reads things and
+
+10
+00:00:35,740 --> 00:00:38,460
+what kind of messages they're
+getting from design, so
+
+11
+00:00:38,460 --> 00:00:41,190
+it's not just about
+arranging all the elements.
+
+12
+00:00:41,190 --> 00:00:45,310
+It's about doing it with some kind of
+thoughtful intent as the designer and
+
+13
+00:00:45,310 --> 00:00:48,800
+using composition as a tool
+really to help you to create
+
+14
+00:00:48,800 --> 00:00:50,790
+messages as well as aesthetics.
+
+15
+00:00:52,570 --> 00:00:55,702
+So let's start out with
+a blank piece of paper.
+
+16
+00:00:55,702 --> 00:00:59,039
+Imagine we put an element,
+an object onto that piece of paper.
+
+17
+00:01:00,220 --> 00:01:01,380
+The chances are,
+
+18
+00:01:01,380 --> 00:01:05,250
+that we're gonna place that object
+pretty much in the middle of the paper.
+
+19
+00:01:05,250 --> 00:01:11,860
+And that's just our inclination, maybe
+it's a reaction to symmetry in geometry.
+
+20
+00:01:11,860 --> 00:01:16,250
+But that's kind of an even way to
+place an image on a piece of paper.
+
+21
+00:01:16,250 --> 00:01:18,280
+And probably the most obvious as well.
+
+22
+00:01:18,280 --> 00:01:20,490
+And this is called being centered.
+
+23
+00:01:20,490 --> 00:01:23,290
+And when you center an object
+in a composition, or
+
+24
+00:01:23,290 --> 00:01:27,480
+a series of objects in a composition,
+it nearly always works okay, but
+
+25
+00:01:27,480 --> 00:01:31,730
+it's also very, very familiar and
+can lose a lot of its power.
+
+26
+00:01:33,840 --> 00:01:37,710
+So let's imagine we have three
+different shapes to work with.
+
+27
+00:01:37,710 --> 00:01:41,060
+And we're gonna try and
+compose them in this page.
+
+28
+00:01:41,060 --> 00:01:46,270
+If we were to put them on a centered axis,
+it might get a little too clumsy and
+
+29
+00:01:46,270 --> 00:01:52,140
+too awkward, so you might have to think of
+a different way to arrange those elements.
+
+30
+00:01:52,140 --> 00:01:55,340
+So, there are a couple
+of very familiar and
+
+31
+00:01:55,340 --> 00:01:58,990
+very traditional ways
+of arranging elements.
+
+32
+00:01:58,990 --> 00:02:03,460
+So, one being centered, another being
+something called the rule of thirds.
+
+33
+00:02:03,460 --> 00:02:08,560
+And here you divide your page or
+your screen that you're working on
+
+34
+00:02:08,560 --> 00:02:13,100
+into a series of thirds, and
+where the thirds intersect
+
+35
+00:02:13,100 --> 00:02:18,150
+is actually points of visual interest,
+where you might choose to place elements.
+
+36
+00:02:19,330 --> 00:02:24,308
+So you can see here, if we get rid of the
+gridlines and we look at the placement of
+
+37
+00:02:24,308 --> 00:02:27,941
+shapes onto the intersection
+of the thirds one at a time.
+
+38
+00:02:27,941 --> 00:02:32,681
+You can really see how the place
+the points of visual interest where
+
+39
+00:02:32,681 --> 00:02:38,353
+the relationship between the object and
+the rectangle that it's sitting in and
+
+40
+00:02:38,353 --> 00:02:41,870
+the white space where the object isn't.
+
+41
+00:02:41,870 --> 00:02:44,710
+Those relationships are quite,
+kind of, pleasing to the eye.
+
+42
+00:02:45,930 --> 00:02:50,790
+So these two simple systems,
+vertical and horizontal symmetry, and
+
+43
+00:02:50,790 --> 00:02:57,460
+the rule of thirds, they are really based
+on a lot of how we see things in nature.
+
+44
+00:02:57,460 --> 00:02:59,700
+Quite often things are symmetrical or
+
+45
+00:02:59,700 --> 00:03:05,240
+things are divided up that they
+fall into these rule of thirds.
+
+46
+00:03:05,240 --> 00:03:08,389
+But there's another system
+that's also from nature,
+
+47
+00:03:08,389 --> 00:03:11,012
+that's perhaps more
+interesting to look at.
+
+48
+00:03:11,012 --> 00:03:13,160
+And that system is
+called golden rectangle.
+
+49
+00:03:13,160 --> 00:03:19,385
+And this is a system that has been
+very popular in architecture and
+
+50
+00:03:19,385 --> 00:03:23,358
+in design, really since the 1400s.
+
+51
+00:03:23,358 --> 00:03:28,543
+And like the other two systems,
+the golden rectangle is seen as creating
+
+52
+00:03:28,543 --> 00:03:33,800
+a guideline for composition that is
+really seen as being harmonious.
+
+53
+00:03:33,800 --> 00:03:37,940
+In particular, in this case,
+because the ratios
+
+54
+00:03:37,940 --> 00:03:42,069
+of the golden rectangle actually
+reflect the ratios of the human body.
+
+55
+00:03:43,510 --> 00:03:46,680
+So lets look at how you actually
+make a golden rectangle.
+
+56
+00:03:46,680 --> 00:03:51,962
+So if you take a square and you cut
+that square in half and you then look
+
+57
+00:03:51,962 --> 00:03:58,090
+at the center of the square to a corner
+of the square, it can be either of these.
+
+58
+00:03:58,090 --> 00:04:02,924
+If you think about that as the radius of
+a circle and then you were to actually
+
+59
+00:04:02,924 --> 00:04:07,700
+draw that circle equal, what that
+would give you is another length here.
+
+60
+00:04:09,140 --> 00:04:11,270
+And if you then took that length and
+
+61
+00:04:11,270 --> 00:04:14,860
+actually turned it into a rectangle,
+what you
+
+62
+00:04:14,860 --> 00:04:19,230
+would actually have is something that was
+the proportions of the golden rectangle.
+
+63
+00:04:20,620 --> 00:04:24,050
+So you can see that it's
+always made up of a square.
+
+64
+00:04:24,050 --> 00:04:29,367
+And then an additional segment, and the
+ratio between the height and the length.
+
+65
+00:04:29,367 --> 00:04:32,783
+And this obviously works horizontally
+as well as vertically, but
+
+66
+00:04:32,783 --> 00:04:37,720
+that ratio between the height and the
+length is always a consistent proportion.
+
+67
+00:04:37,720 --> 00:04:41,934
+And that proportion is roughly 1 to 1.6.
+
+68
+00:04:43,200 --> 00:04:48,570
+And if you wanted to do a little research
+about how the golden rectangle is used,
+
+69
+00:04:48,570 --> 00:04:53,380
+the golden section is used, in say book
+design for instance, is very interesting
+
+70
+00:04:53,380 --> 00:04:57,420
+to look at because it's a medium that's
+been around for such a long time.
+
+71
+00:04:57,420 --> 00:05:02,510
+You can look at book plates from the 15th,
+16th century that uses composition.
+
+72
+00:05:02,510 --> 00:05:04,630
+All the way up to books and
+
+73
+00:05:04,630 --> 00:05:08,560
+book designs today that
+are using this same composition.
+
+74
+00:05:08,560 --> 00:05:12,016
+And one of the interesting things
+about the golden rectangle,
+
+75
+00:05:12,016 --> 00:05:16,350
+is that once you have a square and
+you make a golden rectangle out of it,
+
+76
+00:05:16,350 --> 00:05:21,080
+the portion that's left,
+when that's divided up into a square,
+
+77
+00:05:21,080 --> 00:05:24,780
+the piece that's left after that
+is another golden rectangle.
+
+78
+00:05:24,780 --> 00:05:30,240
+So what this means is, you can kind of
+keep going forever, dividing each golden
+
+79
+00:05:30,240 --> 00:05:35,370
+rectangle up by adding a square to it and
+to get another smaller golden rectangle.
+
+80
+00:05:35,370 --> 00:05:36,340
+And if you kept going for
+
+81
+00:05:36,340 --> 00:05:41,090
+this what you'd actually end up with
+would be a perfect nautilus shape.
+
+82
+00:05:41,090 --> 00:05:46,210
+And again, this talks about
+the relationship of the golden ratio
+
+83
+00:05:46,210 --> 00:05:49,020
+to its form and its appearance in nature.
+
+84
+00:05:50,330 --> 00:05:55,220
+So we could place some objects within
+certain areas that are defined
+
+85
+00:05:55,220 --> 00:05:59,140
+by the golden ratio, for instance, and
+that might help us with the composition.
+
+86
+00:06:00,230 --> 00:06:05,060
+But we're also gonna need to make
+other moves in our composition.
+
+87
+00:06:05,060 --> 00:06:08,760
+So for instance here you can see just
+the scale by making some of the elements
+
+88
+00:06:08,760 --> 00:06:11,950
+larger, can have a really large effect.
+
+89
+00:06:11,950 --> 00:06:16,710
+Really change the hierarchy, suddenly the
+triangle obviously is much more important.
+
+90
+00:06:16,710 --> 00:06:20,185
+Or here, we're using direction and
+space a little bit more.
+
+91
+00:06:20,185 --> 00:06:24,060
+And you can see again, the scale, where
+the circle becomes much more important,
+
+92
+00:06:24,060 --> 00:06:26,780
+there's a lot of activity
+over on the left-hand side,
+
+93
+00:06:26,780 --> 00:06:30,750
+a lot more space over
+on the right-hand side.
+
+94
+00:06:30,750 --> 00:06:34,130
+And these kind of compositional ideas,
+
+95
+00:06:34,130 --> 00:06:40,080
+they can really be found out by just
+moving shapes around within rectangles.
+
+96
+00:06:40,080 --> 00:06:43,877
+But I think one of the easiest
+ways to really think about them,
+
+97
+00:06:43,877 --> 00:06:46,590
+is to actually talk about visual contrast.
+
+98
+00:06:46,590 --> 00:06:51,601
+And what this means is, taking some
+of these aspects of composition and
+
+99
+00:06:51,601 --> 00:06:54,962
+trying to look at them as
+a spectrum if you like.
+
+100
+00:06:54,962 --> 00:06:58,152
+From very little contrast,
+to a lot of contrast.
+
+101
+00:06:58,152 --> 00:07:02,480
+And the reason we try to do this
+is to really gain control of them.
+
+102
+00:07:02,480 --> 00:07:06,240
+So we're gonna look at this in a very
+abstract way, and we're just going to use
+
+103
+00:07:06,240 --> 00:07:10,390
+abstract geometric shapes to begin with,
+to think about composition.

@@ -1,0 +1,583 @@
+1
+00:00:00,700 --> 00:00:02,710
+When we read, we read words.
+
+2
+00:00:02,710 --> 00:00:07,080
+But at the same time we're reading words,
+we're also reading typographic form.
+
+3
+00:00:07,080 --> 00:00:09,530
+We're seeing letters and shapes.
+
+4
+00:00:09,530 --> 00:00:12,730
+And these things communicate
+something to us as a viewer.
+
+5
+00:00:12,730 --> 00:00:14,380
+So let's take a look at how that works.
+
+6
+00:00:15,760 --> 00:00:19,650
+There's mainly two different things
+that are being communicated.
+
+7
+00:00:19,650 --> 00:00:20,610
+There's on the one hand,
+
+8
+00:00:20,610 --> 00:00:24,500
+there's a level of pragmatic
+functionality with a typography.
+
+9
+00:00:24,500 --> 00:00:26,250
+Can we read it?
+
+10
+00:00:26,250 --> 00:00:29,030
+And on the other hand,
+there's an expressive,
+
+11
+00:00:29,030 --> 00:00:31,520
+connotative aspect to the typography.
+
+12
+00:00:31,520 --> 00:00:32,880
+What does it make us feel like?
+
+13
+00:00:33,940 --> 00:00:36,720
+Controlling both of these
+aspects of typography
+
+14
+00:00:36,720 --> 00:00:39,080
+is what makes a good typographer.
+
+15
+00:00:39,080 --> 00:00:42,830
+On the one hand, you control
+the pragmatic side of the type.
+
+16
+00:00:42,830 --> 00:00:46,190
+Which is really the nuts and bolts,
+getting things to work properly.
+
+17
+00:00:46,190 --> 00:00:48,480
+If you like, that's the technical side.
+
+18
+00:00:48,480 --> 00:00:52,610
+But on the other hand, you also
+control the expressive emotional side,
+
+19
+00:00:52,610 --> 00:00:55,790
+the connotation,
+the way that the type feels.
+
+20
+00:00:55,790 --> 00:00:58,950
+So good typographers can deal
+with both of these things.
+
+21
+00:00:58,950 --> 00:01:02,700
+Let's break them down and let's start by
+looking at functionality or denotation.
+
+22
+00:01:04,160 --> 00:01:08,210
+Let's work through an example, so
+you can see how functionality and
+
+23
+00:01:08,210 --> 00:01:12,000
+pragmatics effect type decisions and
+choices.
+
+24
+00:01:12,000 --> 00:01:16,350
+Let's imagine for instance that we're
+going to design a piece of type for
+
+25
+00:01:16,350 --> 00:01:16,889
+a museum.
+
+26
+00:01:18,250 --> 00:01:21,670
+We're not going to try and
+think about what kind of museum it is.
+
+27
+00:01:21,670 --> 00:01:25,870
+We're really just gonna try and think
+about the pragmatics of the typography.
+
+28
+00:01:25,870 --> 00:01:27,900
+So if we look to the serif and
+the san serif for
+
+29
+00:01:27,900 --> 00:01:30,550
+instance, that would give us connotation.
+
+30
+00:01:30,550 --> 00:01:34,820
+The serif might seem like a much more
+old fashioned or traditional museum.
+
+31
+00:01:34,820 --> 00:01:39,220
+Whereas the san serif might feel much
+more like a contemporary museum.
+
+32
+00:01:39,220 --> 00:01:44,080
+And what we're really interested in, is
+just the purely functional part of this.
+
+33
+00:01:44,080 --> 00:01:47,000
+So let's chose the sans serif,
+because that's gonna work a lot
+
+34
+00:01:47,000 --> 00:01:49,390
+of different sizes and
+be a little more neutral.
+
+35
+00:01:50,900 --> 00:01:55,480
+So let's make some typographic decisions
+based on functional considerations.
+
+36
+00:01:56,550 --> 00:01:59,830
+If we were going to use this typeface,
+the san serif for instance,
+
+37
+00:01:59,830 --> 00:02:04,600
+we might want to start out by thinking
+about a typeface that has a wide family.
+
+38
+00:02:04,600 --> 00:02:07,450
+A good range to it for
+a lot of different uses.
+
+39
+00:02:07,450 --> 00:02:10,820
+Let's say we are going to use this
+typeface for everything in the museum,
+
+40
+00:02:10,820 --> 00:02:15,370
+from the museums name to
+signage inside the museum.
+
+41
+00:02:15,370 --> 00:02:20,200
+To catalogs and publications,
+to posters and banners, pretty much
+
+42
+00:02:20,200 --> 00:02:24,860
+everything the museum does, that's going
+to be part of its typographic identity.
+
+43
+00:02:24,860 --> 00:02:27,370
+So we're probably gonna need
+something with a wide range, so
+
+44
+00:02:27,370 --> 00:02:30,600
+having an extended family
+is gonna be really useful.
+
+45
+00:02:30,600 --> 00:02:33,461
+So straight away,
+that's gonna limit our type choices, or
+
+46
+00:02:33,461 --> 00:02:35,860
+at least inform our type choices.
+
+47
+00:02:35,860 --> 00:02:40,710
+So here, I'm looking at Universe as my
+choice for museum's typographic identity.
+
+48
+00:02:40,710 --> 00:02:45,230
+And the next thing I'd probably
+want to look at in a pragmatic way,
+
+49
+00:02:45,230 --> 00:02:47,650
+is what the type looks
+like at different sizes.
+
+50
+00:02:47,650 --> 00:02:50,030
+Cuz we're gonna use it at
+a lot of different sizes,
+
+51
+00:02:50,030 --> 00:02:52,730
+I'm also gonna use it on screen and
+in print.
+
+52
+00:02:52,730 --> 00:02:55,120
+So let's look at that and
+see how it works.
+
+53
+00:02:55,120 --> 00:02:59,550
+See what the typeface looks like when
+it's very small and when it's very large.
+
+54
+00:02:59,550 --> 00:03:01,020
+Is it gonna work at every size?
+
+55
+00:03:01,020 --> 00:03:04,540
+Is it gonna have that kind of range and
+flexibility that I need?
+
+56
+00:03:04,540 --> 00:03:06,180
+Those are pragmatic considerations.
+
+57
+00:03:07,770 --> 00:03:10,250
+Once I found some typefaces
+that have the range and
+
+58
+00:03:10,250 --> 00:03:15,208
+functionality that I need, I can start
+to really narrow down my type decision,
+
+59
+00:03:15,208 --> 00:03:20,400
+and look in much more detail at the kind
+of typefaces I am going to choose.
+
+60
+00:03:20,400 --> 00:03:22,410
+I can start to narrow them down and
+really,
+
+61
+00:03:22,410 --> 00:03:24,490
+really examine them much more closely.
+
+62
+00:03:24,490 --> 00:03:27,600
+So let's look at two typefaces that
+I might have chosen for this project.
+
+63
+00:03:29,090 --> 00:03:33,460
+So both of these typefaces might have
+the range and functionality that I need.
+
+64
+00:03:33,460 --> 00:03:35,330
+So how am I going to choose
+between the two of them?
+
+65
+00:03:35,330 --> 00:03:38,770
+I'm actually going to have to
+just look a little bit closer.
+
+66
+00:03:38,770 --> 00:03:42,610
+When you first look at them, these two
+type faces don't look that different.
+
+67
+00:03:42,610 --> 00:03:45,670
+But on close inspection,
+there is quite a lot of difference.
+
+68
+00:03:45,670 --> 00:03:46,220
+Let's look at that.
+
+69
+00:03:47,520 --> 00:03:50,670
+One of the first things you might notice,
+is that these two typefaces, even
+
+70
+00:03:50,670 --> 00:03:54,950
+though they're the same size, one appears
+to be a little larger than the other.
+
+71
+00:03:54,950 --> 00:03:58,620
+And that's because you can see here
+they're sitting on the same baseline, but
+
+72
+00:03:58,620 --> 00:04:01,800
+actually the x height is a little
+bit larger on this typeface
+
+73
+00:04:01,800 --> 00:04:03,140
+than this typeface.
+
+74
+00:04:03,140 --> 00:04:05,840
+But also the cap height is
+a little bit larger as well.
+
+75
+00:04:07,130 --> 00:04:10,760
+The typeface on the right also seems to
+look a little bit heavier, a little bit
+
+76
+00:04:10,760 --> 00:04:16,230
+darker, and the letter forms look a little
+bit more condensed, or narrower, as well.
+
+77
+00:04:16,230 --> 00:04:18,700
+Let's look at why the reason for
+that might be.
+
+78
+00:04:18,700 --> 00:04:21,930
+If we look really closely at
+the construction of the letter forms,
+
+79
+00:04:21,930 --> 00:04:26,200
+we can see that the type face on the left
+actually has way more thick's and thin's.
+
+80
+00:04:26,200 --> 00:04:30,360
+So you can see the parts of the letter
+form here are getting a lot thinner.
+
+81
+00:04:30,360 --> 00:04:33,490
+There's a lot more
+differentiation in the line.
+
+82
+00:04:33,490 --> 00:04:37,200
+The stroke in this type
+face is much more even.
+
+83
+00:04:37,200 --> 00:04:40,470
+One thing that you can see a lot of
+difference in is actually the letter
+
+84
+00:04:40,470 --> 00:04:40,990
+S here.
+
+85
+00:04:40,990 --> 00:04:45,710
+If you look at the shape that the letter
+S makes, this feels very, very different.
+
+86
+00:04:45,710 --> 00:04:49,120
+It's really useful when you are trying to
+analyze a typeface like this it's really
+
+87
+00:04:49,120 --> 00:04:51,180
+useful to look very, very closely and
+
+88
+00:04:51,180 --> 00:04:54,010
+see what the differences
+are between the two typefaces.
+
+89
+00:04:55,490 --> 00:04:58,930
+One thing that can help you see those
+differences, is to take some of the letter
+
+90
+00:04:58,930 --> 00:05:03,010
+forms, blow them up really large, and
+lay them, one on top of the other.
+
+91
+00:05:05,090 --> 00:05:08,980
+So now the typeface on the left
+has the black outline, and
+
+92
+00:05:08,980 --> 00:05:11,730
+the typeface on the right
+has the red outline.
+
+93
+00:05:11,730 --> 00:05:14,890
+Where the two areas overlap
+is this darker gray, and
+
+94
+00:05:14,890 --> 00:05:18,020
+where the areas are different
+you can see the lighter gray.
+
+95
+00:05:18,020 --> 00:05:20,970
+So you can see that some characters,
+they're actually quite similar.
+
+96
+00:05:20,970 --> 00:05:22,780
+This E very, very similar.
+
+97
+00:05:22,780 --> 00:05:24,900
+You can see a little difference in weight,
+but
+
+98
+00:05:24,900 --> 00:05:28,080
+really the end of the stroke here
+is where the big difference is.
+
+99
+00:05:28,080 --> 00:05:31,980
+And then other letters like the M you
+can see, they have a lot of difference.
+
+100
+00:05:31,980 --> 00:05:34,650
+The thickness and
+the evenness of the stroke is different,
+
+101
+00:05:34,650 --> 00:05:36,990
+the width of the letter form is different,
+and
+
+102
+00:05:36,990 --> 00:05:39,580
+even with this S you can see
+the stress we were talking about.
+
+103
+00:05:39,580 --> 00:05:41,000
+How it's very different in here.
+
+104
+00:05:41,000 --> 00:05:44,140
+And also the terminals
+are very different as well.
+
+105
+00:05:44,140 --> 00:05:47,400
+Now these differences might seem very,
+very small but the reason
+
+106
+00:05:47,400 --> 00:05:52,590
+why we're looking at them is because, when
+we actually set the type and look at type.
+
+107
+00:05:52,590 --> 00:05:54,590
+And read it in these typefaces.
+
+108
+00:05:54,590 --> 00:05:56,560
+The difference is actually
+gonna be quite large.
+
+109
+00:05:58,300 --> 00:06:01,020
+So let's take a look at what
+these two typefaces actually look
+
+110
+00:06:01,020 --> 00:06:01,900
+like when they're set.
+
+111
+00:06:03,340 --> 00:06:05,520
+So here you can see how even
+those tiny differences,
+
+112
+00:06:05,520 --> 00:06:08,820
+they make a big difference when
+you're actually looking at the type.
+
+113
+00:06:08,820 --> 00:06:10,130
+So one might appear to be,
+
+114
+00:06:10,130 --> 00:06:13,220
+one typeface here appears to
+be much larger than the other.
+
+115
+00:06:13,220 --> 00:06:16,650
+This typeface appears to have
+more leading then this typeface.
+
+116
+00:06:16,650 --> 00:06:18,670
+All of these coming out and
+
+117
+00:06:18,670 --> 00:06:23,060
+being physical, just based on those tiny
+characteristics of the typeface, because
+
+118
+00:06:23,060 --> 00:06:27,000
+these two pieces of type are set with
+the same type size and the same leading.
+
+119
+00:06:28,000 --> 00:06:32,360
+So one of the reasons I'm making you look
+at all of these things in great detail,
+
+120
+00:06:32,360 --> 00:06:35,940
+is to try and get you to really
+be analytical about typography.
+
+121
+00:06:35,940 --> 00:06:38,510
+To really see all the differences, and
+
+122
+00:06:38,510 --> 00:06:40,860
+really understand how to control and
+use them.

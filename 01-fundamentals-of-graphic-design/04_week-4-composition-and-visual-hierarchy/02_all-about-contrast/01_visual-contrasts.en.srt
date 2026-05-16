@@ -1,0 +1,425 @@
+1
+00:00:01,880 --> 00:00:05,160
+So we're going to divide
+visual contrast up
+
+2
+00:00:05,160 --> 00:00:08,530
+into a list of six different categories.
+
+3
+00:00:08,530 --> 00:00:13,680
+Those categories are form or
+kind of shape, scale,
+
+4
+00:00:13,680 --> 00:00:18,530
+size relationships, weight,
+so a difference in tonality.
+
+5
+00:00:18,530 --> 00:00:23,187
+Space, how composition might use
+negative and positive space.
+
+6
+00:00:23,187 --> 00:00:28,066
+Direction, horizontal,
+vertical, diagonal, lines or
+
+7
+00:00:28,066 --> 00:00:32,463
+how objects point and
+help you traverse white space.
+
+8
+00:00:32,463 --> 00:00:37,092
+And then texture,
+the kind of flatness versus the texture or
+
+9
+00:00:37,092 --> 00:00:39,826
+the quality of a certain an object.
+
+10
+00:00:43,226 --> 00:00:44,344
+So to begin with,
+
+11
+00:00:44,344 --> 00:00:49,494
+we're going to break these down into
+single visual contrasts with single forms.
+
+12
+00:00:49,494 --> 00:00:53,926
+So what that means is, we're gonna take
+every single aspect of those six points,
+
+13
+00:00:53,926 --> 00:00:56,752
+and we are going to look at
+them with just one shape and
+
+14
+00:00:56,752 --> 00:00:59,918
+see what would make a lot of contrast or
+a little contrast.
+
+15
+00:01:03,075 --> 00:01:07,700
+So to begin with,
+if we think about form is a shape.
+
+16
+00:01:07,700 --> 00:01:09,460
+It's a single form.
+
+17
+00:01:09,460 --> 00:01:11,560
+There's no real contrast there and
+
+18
+00:01:11,560 --> 00:01:15,370
+all we're really looking at is
+the difference between that form.
+
+19
+00:01:15,370 --> 00:01:18,469
+And we're really just trying to
+accentuate just this one form.
+
+20
+00:01:19,730 --> 00:01:22,300
+There's no scale difference
+between the forms.
+
+21
+00:01:22,300 --> 00:01:25,620
+There's no tonal difference,
+there's no directional difference,
+
+22
+00:01:25,620 --> 00:01:28,210
+apart from what might be
+inherent in the form itself.
+
+23
+00:01:30,820 --> 00:01:32,130
+So we can look at form and
+
+24
+00:01:32,130 --> 00:01:35,910
+talk about differences in form
+with just single objects.
+
+25
+00:01:35,910 --> 00:01:40,940
+It doesn't necessarily have to
+be comparative side-by-side.
+
+26
+00:01:40,940 --> 00:01:45,540
+But if we look at the next contrast scale,
+we really need to see
+
+27
+00:01:45,540 --> 00:01:49,800
+large versus small next to each other,
+cuz they define one another.
+
+28
+00:01:52,410 --> 00:01:58,280
+So here you can see scale when it's even,
+so no difference between the two.
+
+29
+00:01:58,280 --> 00:02:03,410
+Objects versus obviously
+a much more exaggerated scale.
+
+30
+00:02:03,410 --> 00:02:06,370
+One object being larger,
+one object being smaller.
+
+31
+00:02:06,370 --> 00:02:11,690
+But again we're trying not to allow
+any other contrast to be visible here.
+
+32
+00:02:11,690 --> 00:02:14,450
+So, not a lot of direction,
+not a lot of spacial,
+
+33
+00:02:14,450 --> 00:02:16,800
+tonal difference or textural difference.
+
+34
+00:02:18,310 --> 00:02:22,300
+So let's look at weight now and
+try and isolate weight as a contrast.
+
+35
+00:02:22,300 --> 00:02:26,406
+So here you can see we have
+two shapes that are very even.
+
+36
+00:02:26,406 --> 00:02:27,601
+Exactly the same tone.
+
+37
+00:02:27,601 --> 00:02:32,130
+They have the same visual weight, which
+is obviously related to their scale and
+
+38
+00:02:32,130 --> 00:02:33,286
+their form as well.
+
+39
+00:02:33,286 --> 00:02:37,857
+But you can see just by turning one into
+an outline and leaving the other solid,
+
+40
+00:02:37,857 --> 00:02:41,330
+the dark shape suddenly has
+a lot more presence on the page.
+
+41
+00:02:41,330 --> 00:02:43,500
+A lot more contrast volume.
+
+42
+00:02:43,500 --> 00:02:45,647
+So it appears to have more weight.
+
+43
+00:02:45,647 --> 00:02:48,138
+And obviously we can do
+this tonally as well.
+
+44
+00:02:48,138 --> 00:02:53,640
+We can look at a 50% shape here, and look
+at the difference between that tonally.
+
+45
+00:02:53,640 --> 00:02:55,980
+And again, it's in terms of contrast.
+
+46
+00:02:55,980 --> 00:02:58,810
+So the shape on the right
+appears to be visually larger
+
+47
+00:02:58,810 --> 00:03:01,779
+than the shape on the left,
+and visually heavier as well.
+
+48
+00:03:04,080 --> 00:03:07,420
+So now let's look at space as a contrast.
+
+49
+00:03:07,420 --> 00:03:12,630
+And space isn't necessarily a contrast
+that can be held within a particular form,
+
+50
+00:03:12,630 --> 00:03:16,380
+so we're not really talking about
+the difference between each of these two
+
+51
+00:03:16,380 --> 00:03:20,870
+objects as implying a contrast in space.
+
+52
+00:03:20,870 --> 00:03:25,850
+What we're really talking about, is
+a compositional contrast where here, for
+
+53
+00:03:25,850 --> 00:03:29,220
+instance, by putting those
+two shapes into one corner
+
+54
+00:03:29,220 --> 00:03:31,880
+we're creating a lot of white space.
+
+55
+00:03:31,880 --> 00:03:36,510
+So we're really looking at
+creating a composition here that
+
+56
+00:03:36,510 --> 00:03:42,140
+puts an emphasis on that white space and
+makes that white space much more visual.
+
+57
+00:03:42,140 --> 00:03:46,350
+But at the same time,
+because the square shapes are echoing
+
+58
+00:03:46,350 --> 00:03:51,280
+the square of our page and are sitting
+fairly passively in the corner,
+
+59
+00:03:51,280 --> 00:03:53,900
+there's not a lot of
+direction happening either.
+
+60
+00:03:53,900 --> 00:03:59,040
+And again, there's no tonality, there's
+no difference in textural scale, so
+
+61
+00:03:59,040 --> 00:04:01,730
+what we're really trying to
+do is just to isolate and
+
+62
+00:04:01,730 --> 00:04:07,360
+emphasize one aspect of the visual
+contrast list in order to focus on it but
+
+63
+00:04:07,360 --> 00:04:11,170
+also in order to be able to really
+understand it and control it.
+
+64
+00:04:11,170 --> 00:04:13,455
+Direction works in a similar way.
+
+65
+00:04:13,455 --> 00:04:17,860
+We're not really looking at direction
+within an individual shape.
+
+66
+00:04:17,860 --> 00:04:23,200
+Obviously a square as an even geometric
+shape, pulls you into the center
+
+67
+00:04:23,200 --> 00:04:27,900
+of that shape, whereas a line might
+actually have a little bit more direction.
+
+68
+00:04:27,900 --> 00:04:32,000
+But we're thinking more about
+the relationship between the page and
+
+69
+00:04:32,000 --> 00:04:34,380
+the objects that are put on the page.
+
+70
+00:04:34,380 --> 00:04:38,763
+So here for instance you can see we're
+getting a much more diagonal relationship
+
+71
+00:04:38,763 --> 00:04:39,993
+out of these squares.
+
+72
+00:04:39,993 --> 00:04:43,242
+We're starting to get
+a diagonal direction so
+
+73
+00:04:43,242 --> 00:04:48,083
+our eyes being led from the center
+of the page out to the corners here.
+
+74
+00:04:48,083 --> 00:04:51,004
+And you can see,
+you can create that tension and
+
+75
+00:04:51,004 --> 00:04:55,984
+you can create direction that actually
+makes the viewers eye cross white space.
+
+76
+00:04:55,984 --> 00:05:00,375
+And this is the beginning of understanding
+how elements work in relationship to
+
+77
+00:05:00,375 --> 00:05:04,832
+backgrounds within compositions, how
+a viewers eye moves around a composition
+
+78
+00:05:04,832 --> 00:05:07,420
+in that relationship to hierarchy.
+
+79
+00:05:07,420 --> 00:05:10,250
+So for instance we might be drawn
+to one of these black shapes but
+
+80
+00:05:10,250 --> 00:05:13,080
+then our eye is pulled
+across to the other shape.
+
+81
+00:05:14,940 --> 00:05:19,823
+Texture works a little bit more like
+some of the other contrast that we were
+
+82
+00:05:19,823 --> 00:05:24,551
+looking at, where texture really
+relies on the object itself changing
+
+83
+00:05:24,551 --> 00:05:29,220
+rather than its relationship to
+the page and its position on the page.
+
+84
+00:05:29,220 --> 00:05:33,878
+So for instance here we can see
+just the very straightforward black
+
+85
+00:05:33,878 --> 00:05:38,618
+square whereas the shape to the left
+has a geometric texture to it and
+
+86
+00:05:38,618 --> 00:05:43,631
+you can exaggerate that even more by
+perhaps making it be more organic.
+
+87
+00:05:43,631 --> 00:05:48,166
+You could also have a less linear
+quality to define that shape, so
+
+88
+00:05:48,166 --> 00:05:53,277
+here you can see that we still read this
+as a square but the texture is really
+
+89
+00:05:53,277 --> 00:05:57,988
+forcing us to not think about it
+being quite so geometric as before.

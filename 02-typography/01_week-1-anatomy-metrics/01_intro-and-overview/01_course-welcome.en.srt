@@ -1,0 +1,204 @@
+1
+00:00:03,674 --> 00:00:08,623
+Typography is the practice that
+manipulating the visual form of language
+
+2
+00:00:08,623 --> 00:00:11,710
+type to enrich and to control its meaning.
+
+3
+00:00:11,710 --> 00:00:14,520
+It's a really essential area of skill and
+knowledge for
+
+4
+00:00:14,520 --> 00:00:19,220
+graphic designers and that's because
+typography is the visual manifestation of
+
+5
+00:00:19,220 --> 00:00:23,660
+language exist right at the intersection
+of form making and of communication.
+
+6
+00:00:24,860 --> 00:00:28,060
+Typography encompasses any kind
+of design that involves type.
+
+7
+00:00:29,240 --> 00:00:32,870
+It can be seen in book and
+magazine layouts, in posters and
+
+8
+00:00:32,870 --> 00:00:36,770
+flyers, in advertisements,
+on product packaging,
+
+9
+00:00:36,770 --> 00:00:41,220
+in signage, in motion graphics,
+such as film titles, on the web.
+
+10
+00:00:41,220 --> 00:00:44,320
+In fact, the web consists
+almost entirely of typography.
+
+11
+00:00:44,320 --> 00:00:47,300
+And in the user interfaces of apps and
+programs.
+
+12
+00:00:47,300 --> 00:00:50,850
+Typography predates modern graphic
+design by around 500 years.
+
+13
+00:00:51,890 --> 00:00:54,314
+It has enough history, conventions, and
+
+14
+00:00:54,314 --> 00:00:57,085
+esoteric terminology to
+fill several courses.
+
+15
+00:00:57,085 --> 00:01:01,490
+But at its heart is a relatively
+finite core of skills and knowledge.
+
+16
+00:01:01,490 --> 00:01:03,990
+It can actually be learned fairly easily.
+
+17
+00:01:03,990 --> 00:01:07,134
+And which can really go a long way
+toward improving your ability to
+
+18
+00:01:07,134 --> 00:01:09,700
+work effectively and creatively with type.
+
+19
+00:01:09,700 --> 00:01:11,190
+No matter the application.
+
+20
+00:01:11,190 --> 00:01:15,500
+So in this course, I'm going to introduce
+you to several dimensions of typography,
+
+21
+00:01:15,500 --> 00:01:18,990
+and also give you opportunities
+to put the skills you learn into
+
+22
+00:01:18,990 --> 00:01:20,890
+practice through hands on work with type.
+
+23
+00:01:22,020 --> 00:01:23,320
+Over the next four weeks,
+
+24
+00:01:23,320 --> 00:01:27,590
+we'll look at the qualities of typefaces
+that determine their character in print.
+
+25
+00:01:27,590 --> 00:01:31,530
+We'll zoom in, analyze the construction
+of type and look at how to describe and
+
+26
+00:01:31,530 --> 00:01:32,320
+to measure it.
+
+27
+00:01:32,320 --> 00:01:36,000
+We'll look at the stories behind some
+of the most influential typefaces, and
+
+28
+00:01:36,000 --> 00:01:39,000
+at the way that history in
+context imbued typefaces with
+
+29
+00:01:39,000 --> 00:01:41,400
+particular associative meanings.
+
+30
+00:01:41,400 --> 00:01:44,830
+We'll look at how to manipulate
+the spaces between letters, lines,
+
+31
+00:01:44,830 --> 00:01:49,200
+and blocks of type to create structure in
+a meaningful typographic compositions.
+
+32
+00:01:50,230 --> 00:01:54,050
+We'll look at grid systems and typographic
+hierarchy, and we'll survey the rules and
+
+33
+00:01:54,050 --> 00:01:58,590
+conventions of typesetting that can
+add professional polish to your work.
+
+34
+00:01:58,590 --> 00:02:02,490
+We'll push beyond conventional typesetting
+to explore the ways in which type can be
+
+35
+00:02:02,490 --> 00:02:07,290
+manipulated to reinforce nuance,
+question, or contradict meaning.
+
+36
+00:02:07,290 --> 00:02:10,450
+And we'll wrap up the course
+with a peer-assessed assignment,
+
+37
+00:02:10,450 --> 00:02:12,810
+in which you'll bring together
+all your new skills and
+
+38
+00:02:12,810 --> 00:02:16,200
+knowledge to design a fully
+realized typographic poster.
+
+39
+00:02:17,440 --> 00:02:21,070
+If you've taken Michael Worthington's
+course, Fundamentals of Graphic Design,
+
+40
+00:02:21,070 --> 00:02:25,140
+some of this may look familiar to
+you from his unit on typography.
+
+41
+00:02:25,140 --> 00:02:28,465
+There will be some review, but
+the course will dig a lot deeper.
+
+42
+00:02:28,465 --> 00:02:31,200
+And so, I'd really encourage you to
+not to skip any of the lectures.
+
+43
+00:02:32,550 --> 00:02:33,260
+Let's get started.

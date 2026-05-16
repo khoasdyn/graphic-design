@@ -1,0 +1,40 @@
+In order to work with type successfully,
+it's important to know how to measure it. And to get a sense of how
+different types sizes feel in use. You might think type size would be
+measured by one of the metrics, we looked at in the last video. But, in fact,
+it's measured by another metric, body. The body of a letter form is invisible box
+around it that alludes to the metal block that letters used to be attached
+to in the days of metal types. Because some type faces have bigger body
+sizes than others, two type faces set in the same point size, they appear quite
+different in size when set in text. The height of a typeface's body
+is called its point size, and it's measured in points. Points have a direct
+relationship to inches. There are 72 points in an inch. 12 points make a pica, so
+there are six picas in an inch. Points are abbreviated to pt,
+and picas to p. The notation for
+6 pica's and 3 points is 6p3. All of this may seem obscure but it's the
+standard method of measuring not only type but the spaces between and
+around type in a page layout. So, it's really important to
+get a feel for this system. In the days of metal type, letter
+forms couldn't be scaled dynamically. So, fonts were sold in certain
+standard sizes, chosen for their pleasing relationship
+to one another. Nowadays, you can set type at any size
+you like, but these standard sizes still persist as defaults in typesetting
+software like InDesign. Because, they're a really useful
+baseline reference point. To get a sense of how these different
+sizes feel in actual use, it's helpful to divide them up by what functions they
+often serve in a typographic layout. 120, 96, 72, and 48 point type is quite
+large and is often used for headlines. 36 and 24 point type is smaller and
+is often used for subheads. 12, 11, 10, and
+9 point type is generally used for text. And for reference, type in a paperback
+novel is usually set at around 9 points. 8 and 6 point type is small, but
+still legible and is often used for footnotes and
+other less important information. Besides the absolute measuring units
+of points and picas, typographers also use a few relative measuring units,
+mostly to describe horizontal spaces. An is a horizontal space as
+wide as the type sizes tall. So, if you're setting 16 point type, an
+space is a space that is 16 points wide. A horizontal space half as wide
+as an em space is an en space. And there are a bunch of other less common
+spaces that are some fraction of an em space. While it's not essential to have complete
+mastery of typographic measurements. It is important to have a rough sense
+of how different type sizes look and practice, especially, because most digital
+type setting environments don't have a one to one scale relationship to printed type.

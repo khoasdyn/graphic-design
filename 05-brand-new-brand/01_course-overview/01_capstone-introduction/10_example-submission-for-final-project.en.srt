@@ -1,0 +1,1579 @@
+1
+00:00:00,000 --> 00:00:03,295
+Hello everyone. In
+this short video,
+
+2
+00:00:03,295 --> 00:00:06,220
+we're going to look at a very
+good sample submission from
+
+3
+00:00:06,220 --> 00:00:07,570
+an actual learner for
+
+4
+00:00:07,570 --> 00:00:10,070
+the final project
+in brand new brand.
+
+5
+00:00:10,070 --> 00:00:13,330
+Hopefully, this submission
+will give you an idea of
+
+6
+00:00:13,330 --> 00:00:15,220
+what things work
+when you're putting
+
+7
+00:00:15,220 --> 00:00:17,470
+together your own brand
+development guide.
+
+8
+00:00:17,470 --> 00:00:19,615
+We'll also look at some areas
+
+9
+00:00:19,615 --> 00:00:22,220
+that might need a little
+bit more development.
+
+10
+00:00:22,220 --> 00:00:24,340
+On screen now, you can see
+
+11
+00:00:24,340 --> 00:00:25,510
+the full scope of
+
+12
+00:00:25,510 --> 00:00:28,235
+the brand development
+guide as thumbnail pages.
+
+13
+00:00:28,235 --> 00:00:31,620
+Straight away, I can tell this
+is a really good project.
+
+14
+00:00:31,620 --> 00:00:33,370
+The learner has completed all of
+
+15
+00:00:33,370 --> 00:00:35,200
+the necessary steps and all of
+
+16
+00:00:35,200 --> 00:00:37,105
+the different phases
+in the process
+
+17
+00:00:37,105 --> 00:00:39,440
+of developing their
+identity system.
+
+18
+00:00:39,440 --> 00:00:42,370
+You can see just from this
+overview of the pages,
+
+19
+00:00:42,370 --> 00:00:44,330
+there's a very good range and
+
+20
+00:00:44,330 --> 00:00:48,020
+a really visible visual
+development from ideation and
+
+21
+00:00:48,020 --> 00:00:49,850
+sketching all the way up to
+
+22
+00:00:49,850 --> 00:00:51,620
+the more finished projects and
+
+23
+00:00:51,620 --> 00:00:55,070
+more finished applications
+at the end of the guide.
+
+24
+00:00:55,070 --> 00:00:58,040
+Let's look at this
+guide more closely and
+
+25
+00:00:58,040 --> 00:01:01,240
+figure out some of the things
+that make it work so well.
+
+26
+00:01:01,240 --> 00:01:02,655
+Right at the start,
+
+27
+00:01:02,655 --> 00:01:04,785
+there's a clear
+table of contents.
+
+28
+00:01:04,785 --> 00:01:06,950
+This lets me know that
+the learner has followed
+
+29
+00:01:06,950 --> 00:01:09,740
+every required step
+of the project and
+
+30
+00:01:09,740 --> 00:01:12,035
+fulfilled all of the
+necessary stages
+
+31
+00:01:12,035 --> 00:01:15,265
+to show how their identity
+has been developed.
+
+32
+00:01:15,265 --> 00:01:18,410
+From the beginning, there's
+a sense of clarity to
+
+33
+00:01:18,410 --> 00:01:21,110
+this design and a good
+attention to detail.
+
+34
+00:01:21,110 --> 00:01:22,490
+The one-line description of
+
+35
+00:01:22,490 --> 00:01:24,970
+the company is clear and concise.
+
+36
+00:01:24,970 --> 00:01:28,070
+My startup is an
+architecture studio that
+
+37
+00:01:28,070 --> 00:01:29,720
+creates space and shapes it
+
+38
+00:01:29,720 --> 00:01:31,865
+in accordance with
+people's dreams.
+
+39
+00:01:31,865 --> 00:01:34,700
+It's quite a creative
+and fantastic idea.
+
+40
+00:01:34,700 --> 00:01:36,530
+There's a nice sense
+of imagination
+
+41
+00:01:36,530 --> 00:01:39,080
+there and the learner has
+been able to condense
+
+42
+00:01:39,080 --> 00:01:40,670
+the idea down into
+
+43
+00:01:40,670 --> 00:01:43,895
+a very easily understandable
+single sentence.
+
+44
+00:01:43,895 --> 00:01:47,135
+It's compact,
+creative, and clear.
+
+45
+00:01:47,135 --> 00:01:50,495
+The longer history is also
+very clearly written,
+
+46
+00:01:50,495 --> 00:01:52,940
+including facts,
+dates, and names,
+
+47
+00:01:52,940 --> 00:01:55,385
+which make the backstory
+seem believable.
+
+48
+00:01:55,385 --> 00:01:57,755
+There's also philosophy
+there as well.
+
+49
+00:01:57,755 --> 00:02:00,319
+Here it says that dreaming,
+
+50
+00:02:00,319 --> 00:02:04,640
+profound thinking, deep analysis,
+curiosity about people.
+
+51
+00:02:04,640 --> 00:02:07,430
+These are the tools that
+the Studio uses when
+
+52
+00:02:07,430 --> 00:02:08,690
+people come in and begin
+
+53
+00:02:08,690 --> 00:02:10,900
+their collaboration
+for their dream house.
+
+54
+00:02:10,900 --> 00:02:13,865
+It's very compact
+and it's very clear.
+
+55
+00:02:13,865 --> 00:02:15,875
+The next stage of the project
+
+56
+00:02:15,875 --> 00:02:17,690
+is to create some
+brainstorming and
+
+57
+00:02:17,690 --> 00:02:21,425
+ideation mapping to get ideas
+for names for your company.
+
+58
+00:02:21,425 --> 00:02:23,510
+This learner has
+created nodes for
+
+59
+00:02:23,510 --> 00:02:25,640
+main topics that they
+want to investigate
+
+60
+00:02:25,640 --> 00:02:27,740
+and they've broken
+down further into
+
+61
+00:02:27,740 --> 00:02:30,655
+subsections to get a
+little more specific.
+
+62
+00:02:30,655 --> 00:02:32,060
+This feels like it has
+
+63
+00:02:32,060 --> 00:02:34,280
+quite a good amount of
+difference in range in
+
+64
+00:02:34,280 --> 00:02:36,140
+the main topics and also a good
+
+65
+00:02:36,140 --> 00:02:38,495
+amount of investigation
+going deeper,
+
+66
+00:02:38,495 --> 00:02:41,240
+and you could keep going
+even further by taking
+
+67
+00:02:41,240 --> 00:02:43,130
+each current ending
+point and creating
+
+68
+00:02:43,130 --> 00:02:46,100
+another set of branches
+or variations.
+
+69
+00:02:46,100 --> 00:02:48,200
+The next phase is taking
+
+70
+00:02:48,200 --> 00:02:50,060
+that initial ideation and
+
+71
+00:02:50,060 --> 00:02:52,550
+refining it and focusing
+in a little bit more,
+
+72
+00:02:52,550 --> 00:02:54,410
+reducing it down and making
+
+73
+00:02:54,410 --> 00:02:57,605
+some decisions about where
+you want your company to go.
+
+74
+00:02:57,605 --> 00:02:59,330
+Here we can see the adjectives
+
+75
+00:02:59,330 --> 00:03:01,460
+describing the
+company's philosophy.
+
+76
+00:03:01,460 --> 00:03:04,430
+Contextual and sensorial,
+feel like that
+
+77
+00:03:04,430 --> 00:03:06,410
+quite good adjectives describing
+
+78
+00:03:06,410 --> 00:03:08,515
+how this company
+is going to work.
+
+79
+00:03:08,515 --> 00:03:11,730
+Particular, could do with a
+little bit more development.
+
+80
+00:03:11,730 --> 00:03:13,560
+It's still a bit vague for me.
+
+81
+00:03:13,560 --> 00:03:15,920
+I'm not sure what
+particular is referring
+
+82
+00:03:15,920 --> 00:03:19,345
+to and it might overlap
+too much with contextual.
+
+83
+00:03:19,345 --> 00:03:21,435
+When figuring out
+your adjectives,
+
+84
+00:03:21,435 --> 00:03:24,800
+try to be as specific and
+detailed as you can be.
+
+85
+00:03:24,800 --> 00:03:26,840
+It can help to use a thesaurus,
+
+86
+00:03:26,840 --> 00:03:28,040
+to look at synonyms,
+
+87
+00:03:28,040 --> 00:03:32,500
+to use, to find just the right
+words to fit your company.
+
+88
+00:03:32,500 --> 00:03:36,035
+On the right, are some
+initial naming ideas.
+
+89
+00:03:36,035 --> 00:03:38,520
+There's similarity
+between three of the,
+
+90
+00:03:38,520 --> 00:03:40,760
+so the learner has
+made some decisions
+
+91
+00:03:40,760 --> 00:03:43,480
+already about direction and tone.
+
+92
+00:03:43,480 --> 00:03:45,440
+But there's also a
+difference in terms of
+
+93
+00:03:45,440 --> 00:03:47,840
+length, strategy, and structure.
+
+94
+00:03:47,840 --> 00:03:49,925
+You could decide at this stage,
+
+95
+00:03:49,925 --> 00:03:51,110
+if you want to investigate
+
+96
+00:03:51,110 --> 00:03:52,850
+three names that
+are quite closely
+
+97
+00:03:52,850 --> 00:03:56,420
+connected as this learner
+does or if you're unsure,
+
+98
+00:03:56,420 --> 00:03:59,070
+you might want three very
+different names to try out
+
+99
+00:03:59,070 --> 00:04:02,755
+to help you make a decision
+as to which one is best.
+
+100
+00:04:02,755 --> 00:04:04,440
+For the mood boards,
+
+101
+00:04:04,440 --> 00:04:07,620
+we can see a range of influences
+and what's successful
+
+102
+00:04:07,620 --> 00:04:09,440
+here is that the images visually
+
+103
+00:04:09,440 --> 00:04:11,855
+connect to set a tone or a mood.
+
+104
+00:04:11,855 --> 00:04:14,660
+It's clearly architectural,
+contemporary,
+
+105
+00:04:14,660 --> 00:04:16,685
+and even slightly futuristic,
+
+106
+00:04:16,685 --> 00:04:18,650
+related to space and light,
+
+107
+00:04:18,650 --> 00:04:21,020
+and it's basically
+thinking about how
+
+108
+00:04:21,020 --> 00:04:24,065
+the built environment can
+feel fairly dreamlike.
+
+109
+00:04:24,065 --> 00:04:26,105
+It connects back
+to the adjectives,
+
+110
+00:04:26,105 --> 00:04:27,550
+the goals of the company,
+
+111
+00:04:27,550 --> 00:04:30,020
+so language and
+image are working in
+
+112
+00:04:30,020 --> 00:04:33,825
+collaboration here to
+set the same tone.
+
+113
+00:04:33,825 --> 00:04:37,165
+Here we can see some
+historical references.
+
+114
+00:04:37,165 --> 00:04:38,830
+This set of images is starting
+
+115
+00:04:38,830 --> 00:04:40,705
+to get a little bit more range.
+
+116
+00:04:40,705 --> 00:04:42,355
+There's sculpture and art,
+
+117
+00:04:42,355 --> 00:04:43,675
+as well as architecture.
+
+118
+00:04:43,675 --> 00:04:45,865
+Different time periods
+are represented,
+
+119
+00:04:45,865 --> 00:04:48,670
+but all the images are quite
+appropriate in terms of
+
+120
+00:04:48,670 --> 00:04:50,395
+how they connect to the ideas
+
+121
+00:04:50,395 --> 00:04:51,955
+and the goals of the company.
+
+122
+00:04:51,955 --> 00:04:54,880
+If anything, I'd say
+keep going deeper,
+
+123
+00:04:54,880 --> 00:04:58,300
+get as much range as possible
+with your visual research.
+
+124
+00:04:58,300 --> 00:05:02,290
+Different mediums, time periods,
+cultures, and locations.
+
+125
+00:05:02,290 --> 00:05:05,830
+Look at colors, typography,
+forms, objects.
+
+126
+00:05:05,830 --> 00:05:08,035
+Things that might connect
+to your company in
+
+127
+00:05:08,035 --> 00:05:11,229
+unpredictable and
+interesting ways.
+
+128
+00:05:11,229 --> 00:05:13,930
+In the next stage, the
+learner begins to look
+
+129
+00:05:13,930 --> 00:05:16,315
+at exploring
+typographic skeletons.
+
+130
+00:05:16,315 --> 00:05:18,565
+The company name
+has been decided.
+
+131
+00:05:18,565 --> 00:05:20,200
+Now we're looking
+at the form that
+
+132
+00:05:20,200 --> 00:05:22,915
+those particular set of
+letters is going to take.
+
+133
+00:05:22,915 --> 00:05:25,720
+You can see one of the
+starting points is to look at
+
+134
+00:05:25,720 --> 00:05:27,490
+the individual letters and see
+
+135
+00:05:27,490 --> 00:05:30,265
+what kind of different shapes
+those letters could take.
+
+136
+00:05:30,265 --> 00:05:32,230
+There's quite a good
+range looking at
+
+137
+00:05:32,230 --> 00:05:33,430
+different kinds of shapes that
+
+138
+00:05:33,430 --> 00:05:35,170
+make up the letters in this name.
+
+139
+00:05:35,170 --> 00:05:36,729
+You can see difference,
+
+140
+00:05:36,729 --> 00:05:38,830
+especially in the
+lowercase letters.
+
+141
+00:05:38,830 --> 00:05:40,780
+The a being a really good example
+
+142
+00:05:40,780 --> 00:05:42,640
+of exploring that difference.
+
+143
+00:05:42,640 --> 00:05:44,439
+As well as shape changes,
+
+144
+00:05:44,439 --> 00:05:47,770
+there's serif and sans-serif
+typefaces being tried out,
+
+145
+00:05:47,770 --> 00:05:50,830
+a mono-line, more grid-like
+geometric typeface.
+
+146
+00:05:50,830 --> 00:05:52,840
+There are shifts in
+weight as well as
+
+147
+00:05:52,840 --> 00:05:55,285
+testing out upper and
+lowercase letter forms.
+
+148
+00:05:55,285 --> 00:05:57,280
+There's quite a good range here.
+
+149
+00:05:57,280 --> 00:05:59,530
+The learner is
+getting ideas about
+
+150
+00:05:59,530 --> 00:06:02,830
+typographic shapes out of
+their head and onto a piece of
+
+151
+00:06:02,830 --> 00:06:06,010
+paper so they can see
+them and they can compare
+
+152
+00:06:06,010 --> 00:06:07,840
+the options and analyze
+
+153
+00:06:07,840 --> 00:06:10,510
+which ones are going
+to work the best.
+
+154
+00:06:10,510 --> 00:06:13,540
+In a similar way, the
+typographic skeletons
+
+155
+00:06:13,540 --> 00:06:16,315
+for the full name are explored
+quite thoroughly here.
+
+156
+00:06:16,315 --> 00:06:18,250
+There's a very good
+range going from
+
+157
+00:06:18,250 --> 00:06:20,905
+the bottom left, something
+fairly straightforward,
+
+158
+00:06:20,905 --> 00:06:23,230
+a geometric single wave sans,
+
+159
+00:06:23,230 --> 00:06:25,330
+to other typefaces that perhaps
+
+160
+00:06:25,330 --> 00:06:27,415
+have a little bit too
+much expression in them,
+
+161
+00:06:27,415 --> 00:06:29,665
+and that affects the legibility.
+
+162
+00:06:29,665 --> 00:06:31,855
+Up in the top left-hand corner,
+
+163
+00:06:31,855 --> 00:06:33,655
+the forms are very interesting,
+
+164
+00:06:33,655 --> 00:06:37,225
+but perhaps becomes a little
+bit too hard to read.
+
+165
+00:06:37,225 --> 00:06:39,340
+At this stage, what
+you're looking
+
+166
+00:06:39,340 --> 00:06:41,305
+for is a really good range.
+
+167
+00:06:41,305 --> 00:06:43,435
+By having ten different
+versions here,
+
+168
+00:06:43,435 --> 00:06:45,850
+we can compare and contrast and
+
+169
+00:06:45,850 --> 00:06:47,260
+figure out which letter shapes
+
+170
+00:06:47,260 --> 00:06:49,435
+are going to work the best.
+
+171
+00:06:49,435 --> 00:06:52,150
+Here you can see that
+this learner has
+
+172
+00:06:52,150 --> 00:06:54,340
+began to customize
+the letter forms.
+
+173
+00:06:54,340 --> 00:06:56,290
+This is a step on from choosing
+
+174
+00:06:56,290 --> 00:06:59,470
+a pre-existing base
+type skeleton and now
+
+175
+00:06:59,470 --> 00:07:01,450
+starting to look more closely at
+
+176
+00:07:01,450 --> 00:07:02,890
+which letter forms are sitting
+
+177
+00:07:02,890 --> 00:07:04,690
+next to which other letter forms,
+
+178
+00:07:04,690 --> 00:07:06,340
+and how these might be slightly
+
+179
+00:07:06,340 --> 00:07:08,730
+adjusted or altered in order to
+
+180
+00:07:08,730 --> 00:07:10,230
+create something
+that's interesting
+
+181
+00:07:10,230 --> 00:07:13,655
+visually and works together
+as a set of letters.
+
+182
+00:07:13,655 --> 00:07:16,390
+Gradually as you move
+through this process,
+
+183
+00:07:16,390 --> 00:07:18,820
+and we can see it quite
+clearly with this learner,
+
+184
+00:07:18,820 --> 00:07:21,760
+the changes that the
+designer is making becomes
+
+185
+00:07:21,760 --> 00:07:25,240
+smaller and smaller as the
+process moves forward.
+
+186
+00:07:25,240 --> 00:07:28,015
+You can see that the
+base skeleton here
+
+187
+00:07:28,015 --> 00:07:30,985
+feels pretty similar
+throughout all the versions.
+
+188
+00:07:30,985 --> 00:07:33,925
+But the shifts in
+weight, shape variation,
+
+189
+00:07:33,925 --> 00:07:37,030
+and how the letter forms
+interlock and overlap are
+
+190
+00:07:37,030 --> 00:07:40,465
+all ways that this learner is
+trying to test things out.
+
+191
+00:07:40,465 --> 00:07:42,640
+Again, that's to see
+
+192
+00:07:42,640 --> 00:07:44,410
+which design moves are going to
+
+193
+00:07:44,410 --> 00:07:46,930
+work the best for this logo type.
+
+194
+00:07:46,930 --> 00:07:48,940
+On this page, you can see that
+
+195
+00:07:48,940 --> 00:07:51,265
+the designer has made
+their final decision.
+
+196
+00:07:51,265 --> 00:07:53,080
+There's a good lamp
+that shows you
+
+197
+00:07:53,080 --> 00:07:55,360
+the logo at a range of sizes.
+
+198
+00:07:55,360 --> 00:07:57,430
+We can see how the
+contrast between
+
+199
+00:07:57,430 --> 00:07:58,960
+heavier and lighter areas will
+
+200
+00:07:58,960 --> 00:08:01,375
+work at these different scales.
+
+201
+00:08:01,375 --> 00:08:03,715
+When the logo type
+is much larger,
+
+202
+00:08:03,715 --> 00:08:07,120
+you can see that optically
+the spacing changes.
+
+203
+00:08:07,120 --> 00:08:08,860
+It looks much more open.
+
+204
+00:08:08,860 --> 00:08:11,455
+When it's smaller, it looks
+a little bit tighter,
+
+205
+00:08:11,455 --> 00:08:13,420
+but also lighter
+when it's smaller,
+
+206
+00:08:13,420 --> 00:08:15,970
+and you obviously lose
+visibility of some of
+
+207
+00:08:15,970 --> 00:08:19,405
+the finer details when
+it's at a smaller size.
+
+208
+00:08:19,405 --> 00:08:21,580
+It's a great idea to test out
+
+209
+00:08:21,580 --> 00:08:23,965
+your logo type at
+different sizes.
+
+210
+00:08:23,965 --> 00:08:26,260
+Some companies even have
+different versions of
+
+211
+00:08:26,260 --> 00:08:28,945
+their logo type to use
+at different scales,
+
+212
+00:08:28,945 --> 00:08:31,465
+to make them optically
+be the same.
+
+213
+00:08:31,465 --> 00:08:34,210
+This learner has done a
+great job in following
+
+214
+00:08:34,210 --> 00:08:37,030
+the project brief and
+completing every stage.
+
+215
+00:08:37,030 --> 00:08:39,370
+Here we can see them
+trying out a variety of
+
+216
+00:08:39,370 --> 00:08:41,740
+colors to use with
+their logo type,
+
+217
+00:08:41,740 --> 00:08:43,690
+both the type itself and color,
+
+218
+00:08:43,690 --> 00:08:45,430
+and also the color as a block
+
+219
+00:08:45,430 --> 00:08:48,070
+and the type reversed
+out of that block.
+
+220
+00:08:48,070 --> 00:08:50,050
+They've also included various
+
+221
+00:08:50,050 --> 00:08:51,490
+images from their mood board,
+
+222
+00:08:51,490 --> 00:08:52,960
+perhaps indicating where some of
+
+223
+00:08:52,960 --> 00:08:55,135
+those colors might
+be coming from.
+
+224
+00:08:55,135 --> 00:08:58,150
+One of the few times this
+learner deviates from
+
+225
+00:08:58,150 --> 00:09:01,625
+the prescribed process is
+in developing their mark.
+
+226
+00:09:01,625 --> 00:09:04,800
+There's not very much process
+shown here in terms of
+
+227
+00:09:04,800 --> 00:09:07,965
+ideas and explorations for
+what the mark could be.
+
+228
+00:09:07,965 --> 00:09:09,935
+But what they do
+really well though,
+
+229
+00:09:09,935 --> 00:09:13,930
+is look at how their mark
+works in color and think about
+
+230
+00:09:13,930 --> 00:09:15,695
+how the mark could
+be reversed out
+
+231
+00:09:15,695 --> 00:09:18,275
+with different colors
+and at different scales.
+
+232
+00:09:18,275 --> 00:09:21,235
+They're also beginning to
+build their secondary palate.
+
+233
+00:09:21,235 --> 00:09:22,900
+Again, there's a level of clarity
+
+234
+00:09:22,900 --> 00:09:24,640
+here that allows us to see
+
+235
+00:09:24,640 --> 00:09:26,950
+quite easily what this
+particular learner
+
+236
+00:09:26,950 --> 00:09:28,555
+is trying to convey to us.
+
+237
+00:09:28,555 --> 00:09:30,100
+One thing that is
+very strong about
+
+238
+00:09:30,100 --> 00:09:31,900
+this brand development
+guide is that
+
+239
+00:09:31,900 --> 00:09:33,340
+this learner has really thought
+
+240
+00:09:33,340 --> 00:09:35,495
+about the layout of every page.
+
+241
+00:09:35,495 --> 00:09:37,180
+Everything isn't just put on
+
+242
+00:09:37,180 --> 00:09:39,145
+the page with no consideration.
+
+243
+00:09:39,145 --> 00:09:42,055
+There's a sense of design
+to this whole guide.
+
+244
+00:09:42,055 --> 00:09:43,450
+It's quite a quiet,
+
+245
+00:09:43,450 --> 00:09:46,960
+refined design so it doesn't
+overshadow or stop us
+
+246
+00:09:46,960 --> 00:09:48,725
+from seeing the brand develop
+
+247
+00:09:48,725 --> 00:09:50,830
+throughout the
+pages of the guide.
+
+248
+00:09:50,830 --> 00:09:53,410
+But it gives the whole
+brand development
+
+249
+00:09:53,410 --> 00:09:55,240
+guide an air of authority and
+
+250
+00:09:55,240 --> 00:09:57,510
+professionalism
+and helps showcase
+
+251
+00:09:57,510 --> 00:10:00,375
+the logo type in the
+best way possible.
+
+252
+00:10:00,375 --> 00:10:03,765
+Here we can start to see
+some of the applications.
+
+253
+00:10:03,765 --> 00:10:07,040
+Neither the logo type and
+the mark had been finalized.
+
+254
+00:10:07,040 --> 00:10:09,415
+There's some more
+traditional applications,
+
+255
+00:10:09,415 --> 00:10:12,055
+such as the business card
+and letterhead elements,
+
+256
+00:10:12,055 --> 00:10:14,215
+but also some
+digital applications
+
+257
+00:10:14,215 --> 00:10:16,255
+and product packaging as well.
+
+258
+00:10:16,255 --> 00:10:19,015
+If we look at some of
+these a little bit closer,
+
+259
+00:10:19,015 --> 00:10:21,055
+we can see the learner developing
+
+260
+00:10:21,055 --> 00:10:23,080
+a more interesting strategy to
+
+261
+00:10:23,080 --> 00:10:25,945
+use the components within
+the brand identity.
+
+262
+00:10:25,945 --> 00:10:28,780
+Here you can see the
+mark used very small on
+
+263
+00:10:28,780 --> 00:10:30,400
+the left-hand letterhead at
+
+264
+00:10:30,400 --> 00:10:33,925
+a medium size and cropped on
+the upper right-hand side,
+
+265
+00:10:33,925 --> 00:10:36,160
+and then also very faintly in
+
+266
+00:10:36,160 --> 00:10:39,490
+the background of the
+letterhead as a subtle tint.
+
+267
+00:10:39,490 --> 00:10:41,485
+At this point in the process,
+
+268
+00:10:41,485 --> 00:10:43,780
+it feels as if the
+learner is stepping
+
+269
+00:10:43,780 --> 00:10:46,060
+sideways from being
+the person who is
+
+270
+00:10:46,060 --> 00:10:48,905
+developing the mark and
+the logo type to being
+
+271
+00:10:48,905 --> 00:10:50,980
+the designer who actually uses
+
+272
+00:10:50,980 --> 00:10:54,145
+those elements to make
+awesome pieces of design.
+
+273
+00:10:54,145 --> 00:10:56,110
+Here, there's a lovely sense of
+
+274
+00:10:56,110 --> 00:10:58,180
+a kind of cleanliness and space.
+
+275
+00:10:58,180 --> 00:10:59,410
+Even if I didn't know what
+
+276
+00:10:59,410 --> 00:11:01,765
+this company did and
+I saw this website,
+
+277
+00:11:01,765 --> 00:11:03,340
+I'd think they were
+probably something to
+
+278
+00:11:03,340 --> 00:11:05,320
+do with architectural space,
+
+279
+00:11:05,320 --> 00:11:07,660
+very up market, very classy.
+
+280
+00:11:07,660 --> 00:11:10,505
+A lot of that is coming
+from the mood and tone of
+
+281
+00:11:10,505 --> 00:11:14,230
+the imagery and also the
+design of the website itself.
+
+282
+00:11:14,230 --> 00:11:17,410
+This learner has also done a
+really great job in creating
+
+283
+00:11:17,410 --> 00:11:18,760
+their mockups of the different
+
+284
+00:11:18,760 --> 00:11:20,905
+applications for their identity.
+
+285
+00:11:20,905 --> 00:11:25,015
+Here's some packaging bags
+and also a publication.
+
+286
+00:11:25,015 --> 00:11:27,595
+They make them look
+physically quite real.
+
+287
+00:11:27,595 --> 00:11:29,800
+Having a little bit of
+texture, and lighting,
+
+288
+00:11:29,800 --> 00:11:31,570
+and shadows can really help
+
+289
+00:11:31,570 --> 00:11:34,120
+your identity feel like
+it's an identity that
+
+290
+00:11:34,120 --> 00:11:36,220
+could exist in real life and not
+
+291
+00:11:36,220 --> 00:11:39,055
+something that's just being
+produced as a project.
+
+292
+00:11:39,055 --> 00:11:40,930
+If you can reach that stage
+
+293
+00:11:40,930 --> 00:11:43,040
+where the identity
+looks believable,
+
+294
+00:11:43,040 --> 00:11:44,755
+then that's really great.
+
+295
+00:11:44,755 --> 00:11:47,305
+If we look at all the
+pages together now,
+
+296
+00:11:47,305 --> 00:11:50,710
+we can recap some of the
+positives about this project.
+
+297
+00:11:50,710 --> 00:11:53,005
+There's a sense of
+overall clarity
+
+298
+00:11:53,005 --> 00:11:54,249
+coming from a controlled,
+
+299
+00:11:54,249 --> 00:11:57,805
+clean layout using
+space and composition.
+
+300
+00:11:57,805 --> 00:11:59,710
+The brief has been followed and
+
+301
+00:11:59,710 --> 00:12:01,510
+all the required pages and
+
+302
+00:12:01,510 --> 00:12:04,565
+therefore steps in the
+development process are there.
+
+303
+00:12:04,565 --> 00:12:08,480
+There's exploration and
+variation along the way,
+
+304
+00:12:08,480 --> 00:12:10,540
+but also decision-making and
+
+305
+00:12:10,540 --> 00:12:13,870
+critical assessment of what
+works and what doesn't.
+
+306
+00:12:13,870 --> 00:12:16,505
+One thing that can
+really help you is to
+
+307
+00:12:16,505 --> 00:12:19,825
+stop at each stage
+and analyze the work.
+
+308
+00:12:19,825 --> 00:12:23,470
+Take time to really see
+and assess your own work.
+
+309
+00:12:23,470 --> 00:12:24,910
+Sometimes that can lead to
+
+310
+00:12:24,910 --> 00:12:26,650
+better formal results than
+
+311
+00:12:26,650 --> 00:12:28,930
+rushing through
+every stage without
+
+312
+00:12:28,930 --> 00:12:31,600
+taking the time to think
+about which elements are
+
+313
+00:12:31,600 --> 00:12:34,825
+really working and
+which need more work.
+
+314
+00:12:34,825 --> 00:12:36,910
+It's a good thing if you can see
+
+315
+00:12:36,910 --> 00:12:39,550
+visible progress
+in the process as
+
+316
+00:12:39,550 --> 00:12:40,900
+it works its way towards
+
+317
+00:12:40,900 --> 00:12:43,945
+clear and believable
+applications of the identity.
+
+318
+00:12:43,945 --> 00:12:46,415
+Remember, putting this
+brand development guide
+
+319
+00:12:46,415 --> 00:12:48,065
+together isn't just showing
+
+320
+00:12:48,065 --> 00:12:50,125
+how you work to
+develop an identity,
+
+321
+00:12:50,125 --> 00:12:51,550
+it's also showing a lot of
+
+322
+00:12:51,550 --> 00:12:53,995
+other skills that you
+have as a designer.
+
+323
+00:12:53,995 --> 00:12:56,080
+You're showing some
+editorial skills
+
+324
+00:12:56,080 --> 00:12:58,030
+in how you lay out and
+structure the development
+
+325
+00:12:58,030 --> 00:13:00,850
+guide itself and
+you're also showing
+
+326
+00:13:00,850 --> 00:13:02,800
+some general graphic
+design skills in
+
+327
+00:13:02,800 --> 00:13:05,425
+the applications that
+you go on to make.
+
+328
+00:13:05,425 --> 00:13:07,180
+Whether those are business cards,
+
+329
+00:13:07,180 --> 00:13:09,490
+and letterhead, or
+uniforms, or signage,
+
+330
+00:13:09,490 --> 00:13:11,155
+or websites, or whatever,
+
+331
+00:13:11,155 --> 00:13:14,620
+the more you can make them
+believable, the better.
+
+332
+00:13:14,620 --> 00:13:16,420
+If you can end up with a brand
+
+333
+00:13:16,420 --> 00:13:18,100
+development guide that clearly
+
+334
+00:13:18,100 --> 00:13:21,250
+shows your process from
+sketches and ideation,
+
+335
+00:13:21,250 --> 00:13:23,545
+all the way through
+to a highly finished,
+
+336
+00:13:23,545 --> 00:13:25,810
+applied product,
+then I think you'll
+
+337
+00:13:25,810 --> 00:13:28,195
+have made something
+that's really successful.
+
+338
+00:13:28,195 --> 00:13:29,680
+Something that when
+you show it to
+
+339
+00:13:29,680 --> 00:13:31,720
+a client or an employee,
+
+340
+00:13:31,720 --> 00:13:33,430
+they can see how you work,
+
+341
+00:13:33,430 --> 00:13:37,160
+and they can also see the
+high quality of your work.

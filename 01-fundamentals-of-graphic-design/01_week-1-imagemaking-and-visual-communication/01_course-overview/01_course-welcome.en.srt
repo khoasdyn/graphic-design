@@ -1,0 +1,248 @@
+1
+00:00:03,523 --> 00:00:08,090
+Right now more than ever,
+graphic design is all around us.
+
+2
+00:00:08,090 --> 00:00:10,447
+Words and pictures,
+the building blocks of graphic design,
+
+3
+00:00:10,447 --> 00:00:11,771
+are quite literally everywhere.
+
+4
+00:00:11,771 --> 00:00:15,833
+They're the elements that make up our
+interface to both the digital world and
+
+5
+00:00:15,833 --> 00:00:17,030
+to the printed world.
+
+6
+00:00:18,260 --> 00:00:21,202
+And as graphic design elements
+become more prevalent in our lives,
+
+7
+00:00:21,202 --> 00:00:24,207
+graphic design as a practice becomes
+more important in our culture.
+
+8
+00:00:24,207 --> 00:00:27,270
+And there's an increased need for
+more graphic designers.
+
+9
+00:00:28,810 --> 00:00:32,670
+Graphic design is a really broad field,
+it can take many forms.
+
+10
+00:00:32,670 --> 00:00:35,245
+You can be a graphic designer and
+just make books or logos.
+
+11
+00:00:35,245 --> 00:00:39,266
+You could design web interfaces,
+or t-shirts, chocolate boxes, or
+
+12
+00:00:39,266 --> 00:00:41,200
+political posters.
+
+13
+00:00:41,200 --> 00:00:45,110
+But what all of these specialized
+areas of graphic design have in common
+
+14
+00:00:45,110 --> 00:00:49,420
+is the design is being used to
+represent a product, or an idea, or
+
+15
+00:00:49,420 --> 00:00:52,860
+a message, and convey that to an audience.
+
+16
+00:00:52,860 --> 00:00:56,937
+Design is a way of communicating something
+to someone else through visual means.
+
+17
+00:00:56,937 --> 00:01:01,090
+There are many different
+types of graphic designer.
+
+18
+00:01:01,090 --> 00:01:03,750
+Some are very technical,
+some are very formal.
+
+19
+00:01:03,750 --> 00:01:08,023
+Some have a practice derived by research
+or concept and some are driven purely by
+
+20
+00:01:08,023 --> 00:01:11,720
+style or aesthetics,
+others by the desire to experiment.
+
+21
+00:01:11,720 --> 00:01:16,510
+But they all deal with controlled
+communication through text and image.
+
+22
+00:01:16,510 --> 00:01:19,682
+Sometimes designers just use image,
+illustration, and
+
+23
+00:01:19,682 --> 00:01:22,660
+sometimes they just use text, typography.
+
+24
+00:01:22,660 --> 00:01:25,380
+But mostly designers use
+a combination of the two
+
+25
+00:01:25,380 --> 00:01:27,940
+tied together by the use of color and
+composition.
+
+26
+00:01:28,950 --> 00:01:31,440
+In this course, I'd like to try and
+reduce this vast and
+
+27
+00:01:31,440 --> 00:01:35,280
+varied practice down to
+some fundamental skills.
+
+28
+00:01:35,280 --> 00:01:37,548
+These are the building
+blocks you need to master,
+
+29
+00:01:37,548 --> 00:01:41,007
+in order to be able to eventually build
+something more complex and refined.
+
+30
+00:01:41,007 --> 00:01:44,323
+And they're going to be relevant to
+pretty much every specialized area of
+
+31
+00:01:44,323 --> 00:01:45,130
+graphic design.
+
+32
+00:01:46,900 --> 00:01:51,315
+We're going to break graphic design down
+into its basic components, image, type,
+
+33
+00:01:51,315 --> 00:01:52,750
+shape and color.
+
+34
+00:01:52,750 --> 00:01:54,000
+And then we'll look at composition,
+
+35
+00:01:54,000 --> 00:01:58,880
+where we put all of the elements together
+into a composed piece of graphic design.
+
+36
+00:01:58,880 --> 00:02:02,802
+By breaking the larger practice of graphic
+design down into the smaller areas,
+
+37
+00:02:02,802 --> 00:02:06,505
+we can examine how each of them works and
+learn about them in greater depth.
+
+38
+00:02:06,505 --> 00:02:10,645
+I don't just want you to watch a video
+of someone talking about design,
+
+39
+00:02:10,645 --> 00:02:15,910
+I want you to make design, to get your
+hands dirty, to get excited about making.
+
+40
+00:02:15,910 --> 00:02:19,480
+So this fundamentals course is
+going to be a practical one.
+
+41
+00:02:19,480 --> 00:02:22,980
+I'm gonna show you visual examples
+of the things I'm talking about and
+
+42
+00:02:22,980 --> 00:02:26,260
+I'm going to have you make
+some of those same things.
+
+43
+00:02:26,260 --> 00:02:28,420
+After all, if you want to be a designer,
+
+44
+00:02:28,420 --> 00:02:31,670
+you have to be a visual person,
+you have to be a maker.
+
+45
+00:02:31,670 --> 00:02:36,090
+Either a maker of meaning or
+a maker of form, or preferably both.
+
+46
+00:02:36,090 --> 00:02:37,195
+By the end of this course,
+
+47
+00:02:37,195 --> 00:02:40,677
+you will have tasted the core aspects that
+make up the practice of graphic design.
+
+48
+00:02:40,677 --> 00:02:45,351
+You will have experimented with image
+making, tried your hand at typography, and
+
+49
+00:02:45,351 --> 00:02:48,980
+learned about color,
+shape, and composition.
+
+50
+00:02:48,980 --> 00:02:52,840
+Hopefully, you will have acquired
+an appetite to develop those skills.
+
+51
+00:02:52,840 --> 00:02:56,385
+A desire to continue to build you skills
+with the ultimate goal of becoming
+
+52
+00:02:56,385 --> 00:02:57,994
+a successful graphic designer.

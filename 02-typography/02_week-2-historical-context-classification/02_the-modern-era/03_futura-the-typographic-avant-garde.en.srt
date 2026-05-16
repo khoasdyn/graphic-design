@@ -1,0 +1,271 @@
+1
+00:00:01,350 --> 00:00:03,350
+At the beginning of the 20th century,
+
+2
+00:00:03,350 --> 00:00:06,270
+the western world was changing
+at a disorienting pace.
+
+3
+00:00:07,270 --> 00:00:11,084
+Cities were continuing to expand,
+railways, airplanes, and
+
+4
+00:00:11,084 --> 00:00:16,103
+automobiles connected people everywhere,
+telegraphs and telephones allowed for
+
+5
+00:00:16,103 --> 00:00:20,697
+instant communication, economies boomed,
+and wealthy western countries
+
+6
+00:00:20,697 --> 00:00:25,379
+aggressively projected their might
+abroad with newly high tech militaries.
+
+7
+00:00:25,379 --> 00:00:26,391
+And in 1914,
+
+8
+00:00:26,391 --> 00:00:30,720
+all of this came to a catastrophic head
+in the outbreak of the 1st World War.
+
+9
+00:00:32,150 --> 00:00:37,180
+In the world of fine art, movements
+like cubism, expressionism and later
+
+10
+00:00:37,180 --> 00:00:42,040
+futurism and constructivism, responded
+to these changes by rejecting and
+
+11
+00:00:42,040 --> 00:00:45,410
+deconstructing traditional
+modes of representation.
+
+12
+00:00:45,410 --> 00:00:49,222
+And reconfiguring the building
+blocks of color and
+
+13
+00:00:49,222 --> 00:00:53,040
+form to try to express
+the spirit of the modern age.
+
+14
+00:00:53,040 --> 00:00:58,000
+In the 1920s, designers applied
+this new approach to type design.
+
+15
+00:00:58,000 --> 00:01:01,750
+And the result where typefaces
+that made a really radical break
+
+16
+00:01:01,750 --> 00:01:06,140
+from the 400 year evolution
+of typographic form so far.
+
+17
+00:01:06,140 --> 00:01:10,580
+The most successful of these typefaces
+was Futura, designed in 1927,
+
+18
+00:01:10,580 --> 00:01:13,270
+by the German type designer Paul Renner.
+
+19
+00:01:14,690 --> 00:01:21,480
+In the 1920s, the practice we know today
+as graphic design was in its early nascency.
+
+20
+00:01:21,480 --> 00:01:25,250
+Early practitioners of graphic design,
+like the Hungarian painter and
+
+21
+00:01:25,250 --> 00:01:29,240
+photographer, Moholy-Nagy,
+were constructivists.
+
+22
+00:01:29,240 --> 00:01:34,330
+They advocated a rational functionalist
+approach to design, which aimed to strip
+
+23
+00:01:34,330 --> 00:01:39,240
+typography of its historical mannerisms
+and decorative elements, and to use
+
+24
+00:01:39,240 --> 00:01:44,200
+the fundamental properties of form, color
+and structure to effectively communicate.
+
+25
+00:01:45,610 --> 00:01:50,610
+This is a page from Painting Photography
+and Film, a book Moholy-Nagy wrote and
+
+26
+00:01:50,610 --> 00:01:52,780
+designed in 1923.
+
+27
+00:01:52,780 --> 00:01:57,000
+And this lay out demonstrates
+Moholy-Nagy's vision for graphic design.
+
+28
+00:01:58,950 --> 00:02:02,380
+In 1928,
+another influential German designer,
+
+29
+00:02:02,380 --> 00:02:07,320
+Jan Tschichold, summarize the principles
+of constructivist design as applied to
+
+30
+00:02:07,320 --> 00:02:11,500
+typography in this book,
+The New Typography.
+
+31
+00:02:11,500 --> 00:02:14,116
+Amongst other things,
+Tschichold advocated for
+
+32
+00:02:14,116 --> 00:02:18,510
+the use of sans-serif type rather
+than traditional serif type.
+
+33
+00:02:18,510 --> 00:02:23,280
+He argued that sans-serifs were more
+functional and less decorative than serifs
+
+34
+00:02:23,280 --> 00:02:25,670
+and were therefore more
+appropriate to the modern age.
+
+35
+00:02:27,550 --> 00:02:31,670
+Working at the same time as Moholy-Nagy
+and Tschichold, the type designer
+
+36
+00:02:31,670 --> 00:02:36,830
+Paul Renner sought to apply the ideas
+of constructivism to type design.
+
+37
+00:02:36,830 --> 00:02:41,820
+He deconstructed traditional
+letter forms into simple geometric
+
+38
+00:02:41,820 --> 00:02:44,470
+shapes and the result in 1927 was Futura.
+
+39
+00:02:45,930 --> 00:02:49,740
+Futura developed out of
+a process of experimentation.
+
+40
+00:02:49,740 --> 00:02:53,570
+Renner began with really radical and
+strictly geometric forms.
+
+41
+00:02:54,700 --> 00:02:56,430
+But as he developed the typeface,
+
+42
+00:02:56,430 --> 00:03:00,850
+he made compromises with the visual
+conventions of traditional type.
+
+43
+00:03:00,850 --> 00:03:05,460
+For instance, he pinched curved strokes
+where they intersected vertical strokes,
+
+44
+00:03:05,460 --> 00:03:08,200
+to avoid creating dark
+areas at the intersections.
+
+45
+00:03:09,770 --> 00:03:13,740
+Typefaces like Futura that
+use minimal geometric forms
+
+46
+00:03:13,740 --> 00:03:17,110
+are called geometric san-serifs.
+
+47
+00:03:17,110 --> 00:03:22,020
+These typefaces generally have
+an apparently circular O,
+
+48
+00:03:22,020 --> 00:03:26,640
+an almost entirely unmodulated stroke,
+and letter forms
+
+49
+00:03:26,640 --> 00:03:30,870
+that have been simplified to dispense
+with many of the traditional features.
+
+50
+00:03:30,870 --> 00:03:35,290
+Such as the tail of the t or the hooked
+top part of the traditional lowercase a.
+
+51
+00:03:37,520 --> 00:03:40,712
+Because of its minimal
+almost childish forms,
+
+52
+00:03:40,712 --> 00:03:46,546
+we today associate Futura with simplicity,
+transparency, and sometimes naivety.
+
+53
+00:03:46,546 --> 00:03:50,203
+But also, with the particular
+context from which it emerged,
+
+54
+00:03:50,203 --> 00:03:52,570
+early European modernism.
+
+55
+00:03:52,570 --> 00:03:56,189
+This is the Bauhaus School is
+Dessau where Moholy-Nagy taught and
+
+56
+00:03:56,189 --> 00:03:59,296
+which is often seen as the cradle
+of European modernism.

@@ -1,0 +1,37 @@
+The next component that we're going
+to add is a secondary typeface, and this is something that just
+helps us build out our palette. And it means that whenever we're going to
+have any large amounts of text or even small amounts of text, we're going to try
+to and give that a distinct voice as well. Quite often, the secondary type
+face is something that works together with the logo type. It doesn't necessarily have to
+be the same kind of typeface. But it could be used to signify or
+add another kind of message that might have been one of your
+adjectives or might have been something very important in your company, that
+isn't being communicated by the logotype. So here are three typefaces
+that I chose to look at. Antique Olive which we saw before the
+Roger Excoffon typeface which I feel is very friendly, very French, and has some nice rounded forms to
+it in this particular cut of it. And then I have Ashley Script, which is
+a handwritten typeface, and I particularly like the capitals because I feel like
+they're written with a paintbrush. And those I'm choosing because they really
+relate to the student protest graphic. And then my last typeface
+choice is Apercu. And this is a modern typeface,
+very recent typeface. But it's geometric and very clean. So this is a way for me to try and get
+a little bit of a modern contemporary feel into my identity and
+also to keep it looking clean and classy. So once I've started to pick my typefaces,
+I really need to take them for a test drive. So one of the best things to do is to
+see how they work as body text and also see how they work as headlines, and also see how they work as a medium size,
+like a sub-heading. What I find useful to do is to put them
+next to some of the other components that I've already made. So here, I'm adding in my mark and
+my logo type so I can see the three different typefaces
+all together with those elements. And I can start to judge which
+ones I think are working better. So when I look at these,
+I quite like the bottom one, the Apercu because it feels very clean,
+it's very legible, and it feels like if I was going to eat food,
+I would trust that kind of typeface. But I feel like the middle one, the Ashley script, is probably
+the most interesting, formally. And it adds this elements
+of student protest and a little bit of a hand made nature or perhaps a little bit of nostalgia that I
+think is missing from my other elements. So I think I' m going to choose that to
+use probably just for headlines since it's hard to read as a text face, and then
+maybe I'll use Apercu as my text face. So again,
+I'm building a suite of components. And I may not use them all the time but
+they're there if I need them.

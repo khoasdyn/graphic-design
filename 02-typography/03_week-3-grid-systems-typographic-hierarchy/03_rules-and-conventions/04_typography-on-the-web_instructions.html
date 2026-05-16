@@ -1,0 +1,105 @@
+<meta charset="utf-8"/>
+<co-content>
+ <p variant="body1">
+  The internet consists mostly of text. So it’s not surprising that the way websites are constructed, and the coding languages used to build them, take a lot of their DNA from the logic of typography.
+ </p>
+ <p variant="body1">
+  <strong>
+   HTML, CSS and Typography
+  </strong>
+ </p>
+ <p variant="body1">
+  As we’ve discussed, typography functions both semantically (to clarify the meaning and structure of text) and visually (to convey an extra layer of meaning through tone and association). The structure of code formalizes this dual function: HTML annotates text with instructions about how it should be structured and read, while CSS determines how it’s visually styled.
+ </p>
+ <p variant="body1">
+  There are CSS attributes for most of the typographic variables we’ve discussed across the last few lectures—from type size (“font-size”), to leading (“line-height”), to line length (“width”). There is also HTML code for almost all of the special characters we’ve looked at, from ligatures to all kinds of dashes and horizontal spaces. All of these attributes and names can be found at
+  <a href="https://www.w3schools.com" title="">
+   W3 Schools
+  </a>
+  and many other places online.
+ </p>
+ <p variant="body1">
+  <strong>
+   Typographic Space on the Web
+  </strong>
+ </p>
+ <p variant="body1">
+  Type size and leading on the web are measured in pixels, and there is no absolute relationship between pixel size and printed size. The conventions regarding text size on screen are also much looser than they are for print. Text on the web can range from around 15px to well over 24px. The best way to get a sense of type size on the web is to compare typography on some of your favorite websites (you can see typography attributes using your browser’s code inspector).
+ </p>
+ <p variant="body1">
+  Because screens vary in size and orientation across devices, type size and width must flex to fit its context. This concept is known as responsive design. Designing responsively takes away some typographic control, but careful use of percentages, max and min widths, and hyphenation rules can ensure that your typography looks good across screen sizes.
+ </p>
+ <p variant="body1">
+  <strong>
+   Fonts on the Web
+  </strong>
+ </p>
+ <p variant="body1">
+  The assets associated with a website are, in principle, public. If you upload fonts to your website’s server—as you would images or other assets that appear on your site—those font files can be ‘stolen’ by anyone with a browser. For this reason, the best practice when using type on the web is to link to font files that are securely hosted elsewhere, either by a free service like
+  <a href="https://fonts.google.com" title="">
+   Google Fonts
+  </a>
+  , or by a paid service like
+  <a href="https://fonts.adobe.com" title="">
+   Adobe Fonts
+  </a>
+  or
+  <a href="https://fontstand.com" title="">
+   Fontstand
+  </a>
+  .
+ </p>
+ <p variant="body1">
+  There are a host of great tools and resources for learning about, and creating, typography for the web; we’ll give you some recommendations in the next reading.
+ </p>
+ <p>
+ </p>
+</co-content>
+<style>
+ body {
+    padding: 50px 85px 50px 85px;
+}
+
+table th, table td {
+    border: 1px solid #e0e0e0;
+    padding: 5px 20px;
+    text-align: left;
+}
+input {
+    margin: 10px;
+}
+}
+th {
+    font-weight: bold;
+}
+td, th {
+    display: table-cell;
+    vertical-align: inherit;
+}
+img {
+    height: auto;
+    max-width: 100%;
+}
+pre {
+    display: block;
+    margin: 20px;
+    background: #424242;
+    color: #fff;
+    font-size: 13px;
+    white-space: pre-wrap;
+    padding: 9.5px;
+    margin: 0 0 10px;
+    border: 1px solid #ccc;
+}
+</style>
+<script async="" src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript">
+</script>
+<script type="text/x-mathjax-config">
+ MathJax.Hub.Config({
+    tex2jax: {
+      inlineMath: [ ['$$','$$'], ['$','$'] ],
+      displayMath: [ ["\\[","\\]"] ],
+      processEscapes: true
+    }
+  });
+</script>

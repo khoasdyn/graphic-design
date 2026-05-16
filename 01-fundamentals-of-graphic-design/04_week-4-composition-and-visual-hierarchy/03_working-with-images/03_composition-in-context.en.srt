@@ -1,0 +1,1165 @@
+1
+00:00:00,760 --> 00:00:04,900
+So far we've looked at composition
+in a fairly abstract way.
+
+2
+00:00:04,900 --> 00:00:08,400
+We've really isolated it and
+looked at it in exercises,
+
+3
+00:00:08,400 --> 00:00:13,100
+whether that's with objects or
+lettering or abstract shapes.
+
+4
+00:00:13,100 --> 00:00:15,950
+We've done this in order
+to learn about composition.
+
+5
+00:00:15,950 --> 00:00:16,860
+And now we're gonna try and
+
+6
+00:00:16,860 --> 00:00:22,000
+put what we've learned back into the
+context of a real piece of graphic design.
+
+7
+00:00:22,000 --> 00:00:25,510
+So we're really going to try and put it
+all together using elements that we've
+
+8
+00:00:25,510 --> 00:00:30,130
+worked on, and knowledge that we've
+gained during the last few classes.
+
+9
+00:00:31,590 --> 00:00:36,290
+So I'm going to take some of the images
+from the first image making classes that
+
+10
+00:00:36,290 --> 00:00:38,560
+we did, and I'm going to take some.
+
+11
+00:00:38,560 --> 00:00:41,140
+I'm gonna for range of images here.
+
+12
+00:00:41,140 --> 00:00:44,110
+I may or may not use all of these,
+but I'm just gonna pick six.
+
+13
+00:00:44,110 --> 00:00:48,200
+So I'm gonna pick some that
+are purely just line work.
+
+14
+00:00:48,200 --> 00:00:52,150
+Some with volume vector based,
+photographic, or
+
+15
+00:00:52,150 --> 00:00:56,900
+textural print making techniques,
+black and white, some with backgrounds,
+
+16
+00:00:56,900 --> 00:01:00,530
+some that are cut out shapes
+that I can easily float.
+
+17
+00:01:00,530 --> 00:01:03,810
+I'm not, I really don't have an idea
+of what I'm gonna do with these yet.
+
+18
+00:01:03,810 --> 00:01:07,488
+I'm just making a selection of
+images that I think are interesting.
+
+19
+00:01:07,488 --> 00:01:13,280
+And I'm gonna be using these to make
+a poster for an imaginary band.
+
+20
+00:01:13,280 --> 00:01:17,188
+The band, I'm gonna make up a name for
+the band as well.
+
+21
+00:01:17,188 --> 00:01:23,300
+So, I'm gonna use my object from
+the first week, and so the apple.
+
+22
+00:01:23,300 --> 00:01:24,995
+And I'm gonna add an adjective to that.
+
+23
+00:01:24,995 --> 00:01:27,991
+So my band is gonna be
+called the Rotten Apples.
+
+24
+00:01:27,991 --> 00:01:30,570
+And I'm just gonna make up a name for
+
+25
+00:01:30,570 --> 00:01:33,860
+the title of their album that
+we're gonna be promoting.
+
+26
+00:01:33,860 --> 00:01:36,991
+My album's going to be called, Bite Me!
+
+27
+00:01:36,991 --> 00:01:42,050
+And I'm also going to use some of
+the shapes that I had made and
+
+28
+00:01:42,050 --> 00:01:46,150
+had used in my composition
+exercises earlier as well.
+
+29
+00:01:47,370 --> 00:01:51,450
+So now I've got all the pieces to begin
+thinking about making a real piece of
+
+30
+00:01:51,450 --> 00:01:52,890
+graphic design.
+
+31
+00:01:52,890 --> 00:01:56,630
+I've got images to use for image making.
+
+32
+00:01:56,630 --> 00:02:00,710
+Shapes to use as part of my composition,
+ancillary elements, and
+
+33
+00:02:00,710 --> 00:02:05,180
+also vehicles for
+working with color and tonality.
+
+34
+00:02:05,180 --> 00:02:09,238
+And I've got some texts, so
+I can be able to play with my typography.
+
+35
+00:02:09,238 --> 00:02:12,920
+And I'm gonna put all of these
+things together in the context
+
+36
+00:02:12,920 --> 00:02:18,270
+of an 11 x 17 poster, that's gonna
+be promoting the band's album.
+
+37
+00:02:18,270 --> 00:02:21,460
+So it's gonna be a poster for Bite Me!
+
+38
+00:02:21,460 --> 00:02:22,600
+By The Rotten Apples.
+
+39
+00:02:24,120 --> 00:02:29,780
+So I've very quickly made a series of
+compositions, all 11 by 17 posters.
+
+40
+00:02:29,780 --> 00:02:33,300
+So we can look at some of the issues
+of composition we've looked at.
+
+41
+00:02:33,300 --> 00:02:38,560
+And also look at composition's
+relationship to aesthetic's and style.
+
+42
+00:02:38,560 --> 00:02:44,370
+So this might be the first poster that
+I might make, very easy, fast, simple.
+
+43
+00:02:44,370 --> 00:02:45,740
+And I'm really working very quickly.
+
+44
+00:02:45,740 --> 00:02:47,570
+Not over thinking these things.
+
+45
+00:02:47,570 --> 00:02:49,440
+So a very simple type face,
+
+46
+00:02:49,440 --> 00:02:54,010
+no background color,
+not a lot of scale change in the type.
+
+47
+00:02:54,010 --> 00:02:56,830
+A nice, kind of, bright, vibrant,
+
+48
+00:02:56,830 --> 00:03:01,680
+contrasting image, and
+a very centered composition.
+
+49
+00:03:01,680 --> 00:03:04,474
+So quite, quite simple poster,
+and gradually we're gonna try and
+
+50
+00:03:04,474 --> 00:03:07,140
+work with these things and
+make them more and more complex.
+
+51
+00:03:07,140 --> 00:03:11,990
+So imagine now we're gonna
+introduce a second element.
+
+52
+00:03:11,990 --> 00:03:15,460
+We're gonna crop one of those elements
+here, have it bleed off the side of
+
+53
+00:03:15,460 --> 00:03:21,420
+the page, add a little color to the type,
+some scale changes to the typography.
+
+54
+00:03:21,420 --> 00:03:23,870
+And then we're also going
+to make the viewer now
+
+55
+00:03:23,870 --> 00:03:27,050
+much more aware of the white
+space that's happening here.
+
+56
+00:03:27,050 --> 00:03:31,310
+We're gonna force their eye to travel
+through the composition like this, and
+
+57
+00:03:31,310 --> 00:03:33,440
+to traverse the white space.
+
+58
+00:03:33,440 --> 00:03:37,880
+And if you remember, in our composition
+segment, we looked at how the intersection
+
+59
+00:03:37,880 --> 00:03:40,850
+of thirds can create visual interest for
+a viewer.
+
+60
+00:03:40,850 --> 00:03:45,050
+And you can see that this Apple here
+is actually falling at one of those
+
+61
+00:03:45,050 --> 00:03:50,310
+intersections, and again being accentuated
+by having the white space around it.
+
+62
+00:03:50,310 --> 00:03:54,220
+So let's look at some other
+simple compositional variations.
+
+63
+00:03:54,220 --> 00:03:58,080
+Here you can see we're using
+much more diagonal lines.
+
+64
+00:03:58,080 --> 00:03:59,920
+We're also using the weight of this image,
+
+65
+00:03:59,920 --> 00:04:05,000
+by sitting it at the bottom of the picture
+plane, right on the edge of this frame.
+
+66
+00:04:05,000 --> 00:04:06,610
+It's definitely weighted.
+
+67
+00:04:06,610 --> 00:04:08,940
+It's kind of grounded at the bottom here.
+
+68
+00:04:08,940 --> 00:04:11,070
+So these elements then,
+can float up in space.
+
+69
+00:04:11,070 --> 00:04:15,140
+You can also see that
+the type has a relationship
+
+70
+00:04:15,140 --> 00:04:17,360
+to this little bit of
+direction in the image.
+
+71
+00:04:20,410 --> 00:04:23,870
+So let's switch it up a little bit,
+and look at one of our other images.
+
+72
+00:04:23,870 --> 00:04:26,240
+We're still keeping it very simple.
+
+73
+00:04:26,240 --> 00:04:28,630
+We've still got a centered composition,
+but
+
+74
+00:04:28,630 --> 00:04:31,510
+now we're relying much
+more on the image itself.
+
+75
+00:04:31,510 --> 00:04:35,130
+The texture of the image,
+the quality of the image.
+
+76
+00:04:35,130 --> 00:04:39,290
+And we've now introduced a little bit
+of scale change in the typography
+
+77
+00:04:39,290 --> 00:04:40,340
+you can see.
+
+78
+00:04:40,340 --> 00:04:43,440
+We've also introduced a difference
+in color in the typography,
+
+79
+00:04:43,440 --> 00:04:46,029
+and also a difference in
+the typeface as well.
+
+80
+00:04:47,900 --> 00:04:50,780
+And one of the things I think is
+interesting about this image is really
+
+81
+00:04:50,780 --> 00:04:55,720
+the color and the texture in here,
+the qualities of the image itself.
+
+82
+00:04:55,720 --> 00:05:00,370
+So, let's see what happens if we change
+the scale and increase that dramatically,
+
+83
+00:05:00,370 --> 00:05:03,190
+so we can see a little
+bit more of the image.
+
+84
+00:05:03,190 --> 00:05:05,600
+So much in fact that
+we're gonna let it bleed,
+
+85
+00:05:05,600 --> 00:05:08,740
+let it run off the sides of the page here.
+
+86
+00:05:08,740 --> 00:05:11,910
+There's also kind of a nice relationship
+if you think back to when we
+
+87
+00:05:11,910 --> 00:05:13,020
+were looking at color.
+
+88
+00:05:13,020 --> 00:05:18,160
+So you can see here those greens that are
+relating to the color of this typography,
+
+89
+00:05:18,160 --> 00:05:21,060
+reds relating to the color
+of this typography.
+
+90
+00:05:21,060 --> 00:05:23,850
+So it feels like there are three elements
+even though they're very simple and
+
+91
+00:05:23,850 --> 00:05:27,520
+in a simple composition,
+they all have a relationship together.
+
+92
+00:05:29,240 --> 00:05:31,850
+So one thing we haven't
+really talked about in
+
+93
+00:05:31,850 --> 00:05:36,530
+this Fundamentals of Graphic Design class,
+but that we can bring up a little bit now,
+
+94
+00:05:36,530 --> 00:05:40,970
+is just the relationship
+between aesthetics and content.
+
+95
+00:05:40,970 --> 00:05:46,860
+You can see here we're making a poster for
+a band, and here's
+
+96
+00:05:46,860 --> 00:05:51,970
+another one where we're using the same
+content, but a much more simpler approach.
+
+97
+00:05:51,970 --> 00:05:56,433
+So that might have some effect on what
+kind of music you think this band might be
+
+98
+00:05:56,433 --> 00:05:56,998
+making.
+
+99
+00:05:56,998 --> 00:06:01,720
+So part of that is just understanding
+that we're making form here, but
+
+100
+00:06:01,720 --> 00:06:07,590
+we are not really considering the context
+or the idea, the concept of that as much.
+
+101
+00:06:07,590 --> 00:06:10,430
+We really are just looking
+at form here for forms sake.
+
+102
+00:06:11,750 --> 00:06:14,520
+So if we take a much more
+simple approach here,
+
+103
+00:06:14,520 --> 00:06:17,470
+we've reduced the image
+to just an outline.
+
+104
+00:06:17,470 --> 00:06:18,790
+There's very few elements.
+
+105
+00:06:18,790 --> 00:06:21,550
+It feels much sparser.
+
+106
+00:06:21,550 --> 00:06:25,350
+Maybe again, a different kind of music
+that's being produced by this group.
+
+107
+00:06:26,910 --> 00:06:30,120
+So let's take that same
+image that was sparse, and
+
+108
+00:06:30,120 --> 00:06:32,480
+now start to add some volume to it.
+
+109
+00:06:32,480 --> 00:06:35,810
+And here we were trying to make
+the color be a much more important and
+
+110
+00:06:35,810 --> 00:06:38,290
+powerful aspect of the design.
+
+111
+00:06:38,290 --> 00:06:43,500
+So you can see we're still really
+working with fairly simple composition,
+
+112
+00:06:43,500 --> 00:06:45,340
+but now we've got a background color,
+
+113
+00:06:45,340 --> 00:06:49,360
+we're trying to get the color to be a more
+important part of the composition here.
+
+114
+00:06:51,460 --> 00:06:52,910
+So as I'm looking at this image,
+
+115
+00:06:52,910 --> 00:06:57,370
+there's something quite
+interesting about the circle here.
+
+116
+00:06:57,370 --> 00:07:02,580
+And this little bit of type makes me
+think of a label on a piece of fruit.
+
+117
+00:07:02,580 --> 00:07:07,990
+So we could try actually adding that as
+a little bit of an idea, back into this.
+
+118
+00:07:07,990 --> 00:07:13,760
+Still keeping this very minimal style,
+very few elements happening.
+
+119
+00:07:13,760 --> 00:07:17,210
+So now let's see what happens if we change
+that a little bit more dramatically.
+
+120
+00:07:17,210 --> 00:07:21,510
+So for this one, for instance,
+we've put a lot more emphasis on the type.
+
+121
+00:07:21,510 --> 00:07:22,880
+The type has a lot of scale.
+
+122
+00:07:22,880 --> 00:07:25,510
+The type has volume and
+weight with this color.
+
+123
+00:07:25,510 --> 00:07:28,400
+It's very solid, blobby typeface.
+
+124
+00:07:28,400 --> 00:07:32,010
+And then the apple itself very,
+very light.
+
+125
+00:07:32,010 --> 00:07:35,780
+Just a line drawing, and
+we've still got this element as a sticker.
+
+126
+00:07:35,780 --> 00:07:39,900
+And these become kind of counter points
+to the likeness of this to the heaviness
+
+127
+00:07:39,900 --> 00:07:40,510
+of the type.
+
+128
+00:07:42,550 --> 00:07:46,420
+So far we've really been working
+with fairly simple composition, and
+
+129
+00:07:46,420 --> 00:07:53,450
+we've been shifting the focus between
+typography, color, image and texture.
+
+130
+00:07:53,450 --> 00:07:55,670
+Let's see what happens now if we try and
+
+131
+00:07:55,670 --> 00:07:59,050
+make our composition a little
+bit more complicated.
+
+132
+00:07:59,050 --> 00:08:02,920
+Add more elements and try and deal with
+all of those things at the same time.
+
+133
+00:08:04,850 --> 00:08:09,460
+So here's a totally different poster,
+and now we've got a lot more going on.
+
+134
+00:08:09,460 --> 00:08:13,410
+We've got a,
+two differences in the typography.
+
+135
+00:08:13,410 --> 00:08:14,520
+Color in the typography.
+
+136
+00:08:14,520 --> 00:08:16,550
+Scale in the typography.
+
+137
+00:08:16,550 --> 00:08:18,700
+We got a background color, and
+
+138
+00:08:18,700 --> 00:08:22,680
+we got three or four different
+kinds of image all colliding here.
+
+139
+00:08:22,680 --> 00:08:27,515
+We've got line work, a print with color,
+photographic image, some texture.
+
+140
+00:08:27,515 --> 00:08:31,570
+We've also got some of our
+vector based graphic elements.
+
+141
+00:08:31,570 --> 00:08:35,060
+And we're trying to put these together
+into an interesting composition,
+
+142
+00:08:35,060 --> 00:08:40,040
+so you can see how the type up here is
+getting a little bit of space around it,
+
+143
+00:08:40,040 --> 00:08:41,530
+a little bit of emphasis.
+
+144
+00:08:41,530 --> 00:08:45,120
+All of the images are basically
+melding a little bit into one,
+
+145
+00:08:45,120 --> 00:08:49,170
+but there's still some direction in here,
+in our composition.
+
+146
+00:08:49,170 --> 00:08:50,880
+These little linear aspects.
+
+147
+00:08:50,880 --> 00:08:53,970
+The circles,
+the lines happening around here.
+
+148
+00:08:53,970 --> 00:08:58,590
+So this is definitely a little bit more
+complicated then what we looked at before.
+
+149
+00:09:00,765 --> 00:09:03,620
+And here's another version, a variation.
+
+150
+00:09:03,620 --> 00:09:06,940
+So you can see we've got
+a different background color here.
+
+151
+00:09:06,940 --> 00:09:08,190
+Some different typography.
+
+152
+00:09:08,190 --> 00:09:12,150
+We're still really looking at
+the relationships between the linear,
+
+153
+00:09:12,150 --> 00:09:13,570
+the textual.
+
+154
+00:09:13,570 --> 00:09:14,760
+We've got again,
+
+155
+00:09:14,760 --> 00:09:19,060
+different elements happening here but
+way more graphic elements happening.
+
+156
+00:09:19,060 --> 00:09:22,630
+You can see this is starting to
+have a slightly different aesthetic
+
+157
+00:09:22,630 --> 00:09:25,190
+to it than the previous image as well.
+
+158
+00:09:25,190 --> 00:09:28,520
+If we keep going with this one,
+and add more elements.
+
+159
+00:09:28,520 --> 00:09:33,250
+you can see it begins to get a little bit
+crazy, a little bit more complicated.
+
+160
+00:09:33,250 --> 00:09:36,640
+To the point where we've
+really got a lot going on, and
+
+161
+00:09:36,640 --> 00:09:38,840
+there's kind of a lot of visual noise.
+
+162
+00:09:38,840 --> 00:09:41,610
+A lot of direction happening
+with the typography,
+
+163
+00:09:41,610 --> 00:09:44,800
+with the shape, framing the type here.
+
+164
+00:09:44,800 --> 00:09:46,660
+Again, different kinds of imagery.
+
+165
+00:09:46,660 --> 00:09:49,630
+Having things overlap in different ways.
+
+166
+00:09:49,630 --> 00:09:55,330
+So our problems of composition
+are kind of becoming more complicated.
+
+167
+00:09:55,330 --> 00:09:58,910
+And as you work on some of these,
+just as exercises,
+
+168
+00:09:58,910 --> 00:10:02,200
+they're really useful because
+the more elements you put in there,
+
+169
+00:10:02,200 --> 00:10:05,030
+the more you have to really think
+about them and consider them.
+
+170
+00:10:06,490 --> 00:10:11,200
+If we go back to our earliest poster
+that we made, there's not that much to
+
+171
+00:10:11,200 --> 00:10:15,070
+consider here, because we haven't
+actually put that many pieces,
+
+172
+00:10:15,070 --> 00:10:18,450
+that many aspects of
+design into our poster.
+
+173
+00:10:18,450 --> 00:10:22,670
+We don't have many bricks to work
+with to make an interesting building.
+
+174
+00:10:23,820 --> 00:10:27,370
+Back with this poster you can see
+we've got a lot to work with, and
+
+175
+00:10:27,370 --> 00:10:29,920
+a lot of considerations to make.
+
+176
+00:10:29,920 --> 00:10:33,590
+So it can become much
+more time consuming and
+
+177
+00:10:33,590 --> 00:10:36,340
+a little bit more difficult
+the more elements that you have.
+
+178
+00:10:38,670 --> 00:10:41,400
+So let's try and make sense of
+some of those elements now and
+
+179
+00:10:41,400 --> 00:10:44,545
+try and put them into a little
+bit more of an orderly fashion.
+
+180
+00:10:44,545 --> 00:10:48,726
+So you can see here, we've given some of
+the elements a little bit more space.
+
+181
+00:10:48,726 --> 00:10:52,580
+We're trying to work a little
+bit more with hierarchy.
+
+182
+00:10:52,580 --> 00:10:57,830
+And we're also making more clear
+the directional lines of the composition.
+
+183
+00:10:57,830 --> 00:11:01,543
+So you can see here,
+we're using things like the worm,
+
+184
+00:11:01,543 --> 00:11:06,916
+the line into the negative space here,
+the line of images clustering together,
+
+185
+00:11:06,916 --> 00:11:10,489
+or even this graphic element
+contrasting type here.
+
+186
+00:11:11,680 --> 00:11:16,400
+In terms of scale, but also actually
+echoing the same angle, as well.
+
+187
+00:11:16,400 --> 00:11:20,650
+So we're generally trying to make
+this design feel partly chaotic, but
+
+188
+00:11:20,650 --> 00:11:23,120
+also a little bit more controlled.
+
+189
+00:11:24,440 --> 00:11:27,340
+So if we keep reducing this design down,
+
+190
+00:11:27,340 --> 00:11:32,920
+you can see that the individual
+elements now a little bit more visible.
+
+191
+00:11:32,920 --> 00:11:34,330
+They're also more harmonious.
+
+192
+00:11:34,330 --> 00:11:36,920
+Our color palette is reduced.
+
+193
+00:11:36,920 --> 00:11:40,590
+Each of the elements is starting to
+have a little bit of space around it, so
+
+194
+00:11:40,590 --> 00:11:44,210
+they become their own distinct elements.
+
+195
+00:11:44,210 --> 00:11:46,470
+So is starting to feel
+a little more controlled.
+
+196
+00:11:46,470 --> 00:11:49,020
+A little more designed perhaps.
+
+197
+00:11:49,020 --> 00:11:51,230
+And again these are really
+aesthetic decisions.
+
+198
+00:11:51,230 --> 00:11:55,660
+You might decide that for a certain
+kind of music or a certain project,
+
+199
+00:11:55,660 --> 00:12:00,100
+you might need a lot of elements and
+a lot of visual noise, a lot going on.
+
+200
+00:12:00,100 --> 00:12:04,860
+And for other projects you might need
+a much more reduced and minimal approach.
+
+201
+00:12:04,860 --> 00:12:09,740
+So you can see here as we continue
+to make this quieter and quieter.
+
+202
+00:12:09,740 --> 00:12:13,190
+There's fewer and fewer elements, but
+what that does is it puts more and
+
+203
+00:12:13,190 --> 00:12:15,820
+more emphasis on those few elements.
+
+204
+00:12:15,820 --> 00:12:18,370
+So we're really aware
+of the relationship and
+
+205
+00:12:18,370 --> 00:12:20,510
+the angles between these pieces of type.
+
+206
+00:12:20,510 --> 00:12:26,510
+We're really aware of this image
+just as a very light line drawing.
+
+207
+00:12:26,510 --> 00:12:29,940
+And we're starting to look down here and
+really wonder what this kind of
+
+208
+00:12:29,940 --> 00:12:34,060
+shape means, because there's only
+really five things going on, so
+
+209
+00:12:34,060 --> 00:12:36,710
+we're gonna look quite
+closely at all five of those.
+
+210
+00:12:38,155 --> 00:12:41,990
+So we can keep removing
+elements of our composition.
+
+211
+00:12:41,990 --> 00:12:46,590
+So here we've literally just got
+the two pieces of typography, and
+
+212
+00:12:46,590 --> 00:12:51,620
+the most simple apple image that we could
+get, in a very limited color palette.
+
+213
+00:12:51,620 --> 00:12:55,100
+We've got two blues and a black,
+and those are quite harmonious.
+
+214
+00:12:55,100 --> 00:12:59,420
+The light blue could easily be
+a tint of this darker blue.
+
+215
+00:12:59,420 --> 00:13:02,506
+And these last few images, just very,
+
+216
+00:13:02,506 --> 00:13:05,040
+very back to our very
+simple compositions again.
+
+217
+00:13:05,040 --> 00:13:09,240
+So we've kind of built up the complexity
+in this series of posters and
+
+218
+00:13:09,240 --> 00:13:12,200
+then reduced it back down again.
+
+219
+00:13:12,200 --> 00:13:15,060
+And here you can see we've got
+rid of the color background, but
+
+220
+00:13:15,060 --> 00:13:17,060
+we've added another image.
+
+221
+00:13:17,060 --> 00:13:19,810
+So we're really trying to
+build a relationship between
+
+222
+00:13:19,810 --> 00:13:22,840
+these two images that might
+have some kind of meaning.
+
+223
+00:13:24,330 --> 00:13:26,830
+And here's the last one that I made,
+
+224
+00:13:26,830 --> 00:13:30,630
+where it's really again
+quite simple composition.
+
+225
+00:13:30,630 --> 00:13:33,540
+We're looking at a very
+centered composition.
+
+226
+00:13:33,540 --> 00:13:36,590
+But now we're looking at
+a relationship between the color and
+
+227
+00:13:36,590 --> 00:13:38,820
+the typography in the image.
+
+228
+00:13:38,820 --> 00:13:43,370
+I quite like this relationship
+between the linear apple and
+
+229
+00:13:43,370 --> 00:13:47,180
+the solid apple, and a little bit
+of humor, putting an emphasis and
+
+230
+00:13:47,180 --> 00:13:49,810
+a focus on the worm
+coming out of the apple.
+
+231
+00:13:51,320 --> 00:13:56,780
+So whenever I do an exercise like this
+in composition, I tend to generate a lot
+
+232
+00:13:56,780 --> 00:14:01,100
+of things quite quickly, and not really
+care that much about finessing them.
+
+233
+00:14:01,100 --> 00:14:04,070
+You can always make a decision
+which ones are appropriate,
+
+234
+00:14:04,070 --> 00:14:07,190
+which ones are working and
+finesse them later.
+
+235
+00:14:07,190 --> 00:14:11,360
+But what that does give
+you is a range of works,
+
+236
+00:14:11,360 --> 00:14:14,350
+a range of ideas,
+a range of aesthetics to look at.
+
+237
+00:14:14,350 --> 00:14:16,680
+So if we look back through
+some of these things,
+
+238
+00:14:16,680 --> 00:14:19,630
+some of these posters that
+we've made quite quickly.
+
+239
+00:14:19,630 --> 00:14:22,510
+Even though none of them are that great.
+
+240
+00:14:22,510 --> 00:14:27,480
+You can see that they're really giving
+you a range to decide from, and
+
+241
+00:14:27,480 --> 00:14:30,540
+to figure out what kind of
+designer you want to be.
+
+242
+00:14:30,540 --> 00:14:33,660
+And what kind of work you want to make.
+
+243
+00:14:33,660 --> 00:14:35,470
+I'm really getting a range of tools.
+
+244
+00:14:35,470 --> 00:14:41,870
+So you can decide when you do have
+a project that requires a poster or
+
+245
+00:14:41,870 --> 00:14:46,320
+a piece of graphic design looking
+a certain way, you can really figure out
+
+246
+00:14:46,320 --> 00:14:49,580
+how you want to approach it and
+what kind of design you want to make.

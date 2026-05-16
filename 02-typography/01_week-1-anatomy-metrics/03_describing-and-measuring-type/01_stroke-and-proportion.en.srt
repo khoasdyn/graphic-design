@@ -1,0 +1,290 @@
+1
+00:00:01,630 --> 00:00:05,760
+It can be instructive to look closely
+at the details of letterforms.
+
+2
+00:00:05,760 --> 00:00:11,040
+But type is usually used at such small
+scale that these details become invisible.
+
+3
+00:00:11,040 --> 00:00:14,310
+And what really defines the character,
+the look and feel,
+
+4
+00:00:14,310 --> 00:00:18,730
+the texture of a typeface in actual
+use is not it's details, but
+
+5
+00:00:18,730 --> 00:00:22,420
+some overall qualities of stroke and
+of proportion.
+
+6
+00:00:22,420 --> 00:00:25,790
+And these qualities are what
+typographers pay most attention to
+
+7
+00:00:25,790 --> 00:00:27,530
+when they're looking at type.
+
+8
+00:00:27,530 --> 00:00:30,280
+So in this video, we're going to take
+a look at some of these qualities.
+
+9
+00:00:32,310 --> 00:00:36,160
+The forms of the typographic alphabet
+emerged from scribes' handwriting in
+
+10
+00:00:36,160 --> 00:00:37,640
+the 15th century.
+
+11
+00:00:37,640 --> 00:00:40,310
+So the lines that form letters
+are called strokes and
+
+12
+00:00:40,310 --> 00:00:41,860
+are based on calligraphic marks.
+
+13
+00:00:42,930 --> 00:00:46,984
+In some type faces you can see
+this lineage quite clearly.
+
+14
+00:00:46,984 --> 00:00:51,090
+In others, the stroke has been abstracted
+and rationalized to the point where there
+
+15
+00:00:51,090 --> 00:00:53,600
+is no longer any visible
+evidence of the human hand.
+
+16
+00:00:55,310 --> 00:00:57,850
+Weight is the thickness of a stroke, and
+
+17
+00:00:57,850 --> 00:01:01,180
+this varies between typefaces and
+also within type families.
+
+18
+00:01:02,660 --> 00:01:05,930
+Stroke weight contributes to
+the type's color, how dark or
+
+19
+00:01:05,930 --> 00:01:07,550
+light it appears when set in text.
+
+20
+00:01:09,390 --> 00:01:13,060
+Stroke modulation is how much
+the thickness of the stroke changes in
+
+21
+00:01:13,060 --> 00:01:14,150
+different parts of the letter.
+
+22
+00:01:15,190 --> 00:01:18,950
+In traditional calligraphy, the brusher
+pen is held at a constant angle as
+
+23
+00:01:18,950 --> 00:01:22,420
+the letters are drawn, creating
+a stroke with a lot of modulation.
+
+24
+00:01:23,880 --> 00:01:25,530
+In more mechanical typefaces,
+
+25
+00:01:25,530 --> 00:01:30,330
+modulation is often really low but
+our eyes are so accustomed to it, that
+
+26
+00:01:30,330 --> 00:01:35,920
+even typefaces with little perceptible
+modulation are actually subtly modulated.
+
+27
+00:01:35,920 --> 00:01:39,990
+For instance, if we rotate
+the letter O in the typeface Futura
+
+28
+00:01:39,990 --> 00:01:42,810
+we see that the stroke is in fact
+thinner at the top and bottom.
+
+29
+00:01:44,120 --> 00:01:48,800
+In text, typefaces with a more modulated
+stroke like the one on the left
+
+30
+00:01:48,800 --> 00:01:51,480
+appear kind of sparkly on the page.
+
+31
+00:01:51,480 --> 00:01:54,030
+And unmodulated typeface's
+appear much more even.
+
+32
+00:01:56,120 --> 00:02:00,940
+The modulation of a stroke implies
+a tilt or axis to the letterform.
+
+33
+00:02:00,940 --> 00:02:05,210
+In more calligraphic typefaces,
+this axis is usually angled and
+
+34
+00:02:05,210 --> 00:02:07,890
+in more mechanical typefaces
+it tends to be vertical.
+
+35
+00:02:09,890 --> 00:02:14,030
+In humanistic typefaces, strokes
+often end with a little wedge-shaped
+
+36
+00:02:14,030 --> 00:02:18,460
+form called a seraph The presence or
+absence of serifs divide
+
+37
+00:02:18,460 --> 00:02:22,460
+all typefaces into the categories
+of serif and sans serif.
+
+38
+00:02:22,460 --> 00:02:23,960
+Sans from the French, meaning without.
+
+39
+00:02:23,960 --> 00:02:28,360
+And these two styles have quite
+different textures on the page.
+
+40
+00:02:29,840 --> 00:02:35,030
+Some designers argue that serifs make type
+easier to read by creating an imaginary
+
+41
+00:02:35,030 --> 00:02:40,480
+line that the type sits on, and that
+guides our eyes along each line of text.
+
+42
+00:02:40,480 --> 00:02:43,930
+And for this reason, serif type faces
+are conventionally seen as more
+
+43
+00:02:43,930 --> 00:02:45,930
+appropriate for long bodies of text.
+
+44
+00:02:47,780 --> 00:02:49,400
+Besides qualities of stroke,
+
+45
+00:02:49,400 --> 00:02:53,270
+the overall appearance of a typeface
+is also determined by its proportions.
+
+46
+00:02:54,470 --> 00:02:58,500
+Some typefaces have narrow and
+tall condensed letter forms,
+
+47
+00:02:58,500 --> 00:03:01,430
+while others have squat and
+wide extended forms.
+
+48
+00:03:02,580 --> 00:03:06,180
+That small scale condensed type
+on the left looks blocky and
+
+49
+00:03:06,180 --> 00:03:09,130
+dense, extended type looks kind of airy.
+
+50
+00:03:10,850 --> 00:03:14,710
+Another important proportion is what
+might roughly be described as the size
+
+51
+00:03:14,710 --> 00:03:18,320
+relationship between lowercase and
+uppercase letters.
+
+52
+00:03:18,320 --> 00:03:21,520
+And this is called
+the x-height of the typeface.
+
+53
+00:03:21,520 --> 00:03:24,590
+The x-height is the imaginary
+line that defines the height of
+
+54
+00:03:24,590 --> 00:03:26,030
+many of the lowercase letters.
+
+55
+00:03:27,200 --> 00:03:31,680
+Typefaces with a large x-height with
+a proportionally larger lowercase letters,
+
+56
+00:03:31,680 --> 00:03:35,930
+like this typeface, look bigger and
+more even on the page.
+
+57
+00:03:35,930 --> 00:03:40,004
+Typefaces with a small x-height with
+proportionally smaller lowercase letters
+
+58
+00:03:40,004 --> 00:03:41,750
+look smaller and more delicate.
+
+59
+00:03:42,890 --> 00:03:46,150
+The typeface with the large x-height
+is on the left in this example.
+
+60
+00:03:47,780 --> 00:03:51,471
+Taken all together,
+these over all qualities of proportion and
+
+61
+00:03:51,471 --> 00:03:56,342
+of stroke are what really give a typeface
+it's particular appearance at type size.

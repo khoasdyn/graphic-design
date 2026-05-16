@@ -1,0 +1,382 @@
+1
+00:00:00,860 --> 00:00:04,860
+Sarif typefaces can be broken
+down to four main categories.
+
+2
+00:00:04,860 --> 00:00:09,924
+Let's look at them chronologically, old
+style, transitional, modern, and Egyptian.
+
+3
+00:00:09,924 --> 00:00:12,133
+As you can see, they look quite different,
+
+4
+00:00:12,133 --> 00:00:14,771
+the letter forms have
+different characteristics.
+
+5
+00:00:14,771 --> 00:00:17,300
+So let's start to look
+at those more closely.
+
+6
+00:00:17,300 --> 00:00:19,283
+Let's start with old style.
+
+7
+00:00:19,283 --> 00:00:24,480
+Old style serifs have limited contrast
+between the thick and the thin strokes.
+
+8
+00:00:24,480 --> 00:00:28,280
+They appear quite heavy and quite chunky,
+so if you look at the letter forms,
+
+9
+00:00:28,280 --> 00:00:31,810
+the thick strokes are not really that
+different from the thin strokes.
+
+10
+00:00:31,810 --> 00:00:35,610
+They also have a diagonal stress
+between the thick areas and
+
+11
+00:00:35,610 --> 00:00:37,510
+where the thinner areas are.
+
+12
+00:00:37,510 --> 00:00:40,445
+A typeface like Plantin
+that you can see here,
+
+13
+00:00:40,445 --> 00:00:43,537
+would be a good example
+of an old style typeface.
+
+14
+00:00:43,537 --> 00:00:45,929
+Transitional typefaces come
+a little bit later and
+
+15
+00:00:45,929 --> 00:00:48,640
+you can see that they look
+a little bit different.
+
+16
+00:00:48,640 --> 00:00:52,060
+They have slightly more contrast
+between the thicks and the thins.
+
+17
+00:00:52,060 --> 00:00:54,440
+The thins look a lot thinner than Plantin.
+
+18
+00:00:54,440 --> 00:00:58,650
+So the type feels a little bit lighter,
+a little more airy and delicate.
+
+19
+00:00:58,650 --> 00:01:01,820
+This also they have a slightly
+less diagonally stress and
+
+20
+00:01:01,820 --> 00:01:03,650
+slightly more vertical stress.
+
+21
+00:01:03,650 --> 00:01:07,080
+So they start to look a little
+bit more contemporary.
+
+22
+00:01:07,080 --> 00:01:09,690
+Modern serifs aren't really
+aren't that modern at all.
+
+23
+00:01:09,690 --> 00:01:14,532
+They date from the late 1700s and
+early 1800s and you can see they're quite
+
+24
+00:01:14,532 --> 00:01:18,000
+a radical departure in letter
+forms from previous serifs.
+
+25
+00:01:18,000 --> 00:01:21,141
+If you look closely, you can see that
+they have a much straighter serif.
+
+26
+00:01:21,141 --> 00:01:22,738
+There's very little angle to it.
+
+27
+00:01:22,738 --> 00:01:24,396
+But also, it's very, very thin.
+
+28
+00:01:24,396 --> 00:01:26,453
+It's almost a hairline serif.
+
+29
+00:01:26,453 --> 00:01:29,839
+You can see there's a lot of contrast
+between the thick parts of the letter
+
+30
+00:01:29,839 --> 00:01:32,400
+forms and
+the thin parts of the letter forms.
+
+31
+00:01:32,400 --> 00:01:34,590
+In terms of stress,
+they're pretty much symmetrical.
+
+32
+00:01:35,780 --> 00:01:39,370
+The last category of serifs that
+we're gonna look at are Egyptians.
+
+33
+00:01:39,370 --> 00:01:42,650
+Egyptians have virtually no
+contrast between the thick and
+
+34
+00:01:42,650 --> 00:01:44,940
+the think strokes of the letter form.
+
+35
+00:01:44,940 --> 00:01:48,583
+But also no contrast in weight
+between the strokes and the serifs.
+
+36
+00:01:48,583 --> 00:01:51,999
+This makes them very,
+very sturdy and very even.
+
+37
+00:01:51,999 --> 00:01:55,652
+They're also often symmetrical so
+there's no stress to the letter form.
+
+38
+00:01:55,652 --> 00:01:58,830
+And they're really a precursor
+to modern sans serif types.
+
+39
+00:02:01,590 --> 00:02:05,800
+We can break san serif typefaces
+down into three major categories.
+
+40
+00:02:05,800 --> 00:02:07,620
+Let's look at them chronologically.
+
+41
+00:02:07,620 --> 00:02:10,670
+Grotesque, geometric and humanist.
+
+42
+00:02:10,670 --> 00:02:14,420
+If we look at grotesque letter forms,
+these are quite simple letter forms that
+
+43
+00:02:14,420 --> 00:02:17,890
+are built out of slightly irregular
+forms with an even stroke.
+
+44
+00:02:17,890 --> 00:02:20,610
+And what this means is,
+the typeface looks very clean and
+
+45
+00:02:20,610 --> 00:02:24,900
+modern like a san serif, but it still
+has a little bit of the funkiness and
+
+46
+00:02:24,900 --> 00:02:27,530
+unevenness that we've
+seen in serif typefaces.
+
+47
+00:02:29,550 --> 00:02:34,200
+Geometric san serifs are much cleaner and
+more modern looking than grotesques.
+
+48
+00:02:34,200 --> 00:02:35,730
+You can see here with Futura,
+
+49
+00:02:35,730 --> 00:02:41,590
+with its round O, and its geometric letter
+forms, how clean and modern it looks.
+
+50
+00:02:41,590 --> 00:02:45,870
+The letter forms are built from modular
+systems and this leads to repetition and
+
+51
+00:02:45,870 --> 00:02:50,840
+evenness in the forms, but there's also a
+sense of no decoration to the letter form.
+
+52
+00:02:50,840 --> 00:02:53,010
+So they'll have a very clean and
+modern feeling.
+
+53
+00:02:54,540 --> 00:02:58,630
+That minimal feeling of the geometric
+san serif is somewhat in contrast
+
+54
+00:02:58,630 --> 00:03:00,430
+to the humanist sans.
+
+55
+00:03:00,430 --> 00:03:04,000
+And a humanist sans really feels like it's
+bringing back some of the characteristics
+
+56
+00:03:04,000 --> 00:03:05,360
+of the serif.
+
+57
+00:03:05,360 --> 00:03:09,086
+And that the term humanist comes
+from showing signs of handwriting or
+
+58
+00:03:09,086 --> 00:03:11,923
+human being in the construction
+of the letter form.
+
+59
+00:03:11,923 --> 00:03:15,522
+In this case, that quite often refers
+to either handwriting or pen strokes.
+
+60
+00:03:15,522 --> 00:03:20,160
+So there's a reintroduction of the idea
+of thicks and thins in the letter forms.
+
+61
+00:03:20,160 --> 00:03:23,470
+But also a little more character and
+a few more flourishes.
+
+62
+00:03:23,470 --> 00:03:26,990
+And this often lends humanist
+forms to be a little less cold and
+
+63
+00:03:26,990 --> 00:03:28,590
+a little warmer as a sans serif.
+
+64
+00:03:30,710 --> 00:03:34,470
+The uncluttered and modular nature 
+of sans serif letter forms,
+
+65
+00:03:34,470 --> 00:03:37,740
+often lends themselves to having
+a much more extended family than we've
+
+66
+00:03:37,740 --> 00:03:40,450
+seen with the serif
+typefaces we're looking at.
+
+67
+00:03:40,450 --> 00:03:43,770
+And this often expresses itself
+through weight and width.
+
+68
+00:03:45,280 --> 00:03:49,150
+So if we look at an extended
+family like universe for instance,
+
+69
+00:03:49,150 --> 00:03:53,790
+we can see that you as the typographer,
+suddenly have even more choices to make.
+
+70
+00:03:53,790 --> 00:03:56,677
+You've got a range in weight and
+a range in widths.
+
+71
+00:03:56,677 --> 00:04:01,482
+That go from ultra-black at one end of
+the scale, all the way through to light at
+
+72
+00:04:01,482 --> 00:04:05,517
+the other end of the scale, or
+from condensed to extended as well.
+
+73
+00:04:05,517 --> 00:04:10,161
+And this gives you a really wide range of
+typefaces, even within this one family,
+
+74
+00:04:10,161 --> 00:04:11,790
+yet they're all Universe.
+
+75
+00:04:12,790 --> 00:04:14,580
+So as a typographer,
+you're getting more and
+
+76
+00:04:14,580 --> 00:04:18,020
+more choices about the kind of
+typeface that you're gonna use.
+
+77
+00:04:18,020 --> 00:04:20,090
+And this can be a little overwhelming but
+
+78
+00:04:20,090 --> 00:04:24,290
+perhaps a better way to look at it,
+is if all these different type faces and
+
+79
+00:04:24,290 --> 00:04:27,270
+different weights,
+they're all just like toys.
+
+80
+00:04:27,270 --> 00:04:29,660
+And the more toys you have,
+the more fun you can have with them.

@@ -1,0 +1,210 @@
+1
+00:00:01,500 --> 00:00:05,830
+In order to work with type successfully,
+it's important to know how to measure it.
+
+2
+00:00:05,830 --> 00:00:08,930
+And to get a sense of how
+different types sizes feel in use.
+
+3
+00:00:10,620 --> 00:00:13,610
+You might think type size would be
+measured by one of the metrics,
+
+4
+00:00:13,610 --> 00:00:15,710
+we looked at in the last video.
+
+5
+00:00:15,710 --> 00:00:19,320
+But, in fact,
+it's measured by another metric, body.
+
+6
+00:00:19,320 --> 00:00:24,300
+The body of a letter form is invisible box
+around it that alludes to the metal block
+
+7
+00:00:24,300 --> 00:00:27,180
+that letters used to be attached
+to in the days of metal types.
+
+8
+00:00:28,400 --> 00:00:33,260
+Because some type faces have bigger body
+sizes than others, two type faces set in
+
+9
+00:00:33,260 --> 00:00:37,180
+the same point size, they appear quite
+different in size when set in text.
+
+10
+00:00:39,150 --> 00:00:42,720
+The height of a typeface's body
+is called its point size, and
+
+11
+00:00:42,720 --> 00:00:43,980
+it's measured in points.
+
+12
+00:00:45,040 --> 00:00:47,650
+Points have a direct
+relationship to inches.
+
+13
+00:00:47,650 --> 00:00:49,750
+There are 72 points in an inch.
+
+14
+00:00:49,750 --> 00:00:54,780
+12 points make a pica, so
+there are six picas in an inch.
+
+15
+00:00:55,910 --> 00:00:59,850
+Points are abbreviated to pt,
+and picas to p.
+
+16
+00:00:59,850 --> 00:01:03,580
+The notation for
+6 pica's and 3 points is 6p3.
+
+17
+00:01:05,370 --> 00:01:09,930
+All of this may seem obscure but it's the
+standard method of measuring not only type
+
+18
+00:01:09,930 --> 00:01:13,490
+but the spaces between and
+around type in a page layout.
+
+19
+00:01:13,490 --> 00:01:16,120
+So, it's really important to
+get a feel for this system.
+
+20
+00:01:18,130 --> 00:01:22,330
+In the days of metal type, letter
+forms couldn't be scaled dynamically.
+
+21
+00:01:22,330 --> 00:01:25,880
+So, fonts were sold in certain
+standard sizes, chosen for
+
+22
+00:01:25,880 --> 00:01:27,770
+their pleasing relationship
+to one another.
+
+23
+00:01:29,150 --> 00:01:33,550
+Nowadays, you can set type at any size
+you like, but these standard sizes still
+
+24
+00:01:33,550 --> 00:01:37,520
+persist as defaults in typesetting
+software like InDesign.
+
+25
+00:01:37,520 --> 00:01:40,240
+Because, they're a really useful
+baseline reference point.
+
+26
+00:01:41,750 --> 00:01:45,790
+To get a sense of how these different
+sizes feel in actual use, it's helpful to
+
+27
+00:01:45,790 --> 00:01:52,130
+divide them up by what functions they
+often serve in a typographic layout.
+
+28
+00:01:52,130 --> 00:01:58,320
+120, 96, 72, and 48 point type is quite
+large and is often used for headlines.
+
+29
+00:01:58,320 --> 00:02:03,800
+36 and 24 point type is smaller and
+is often used for subheads.
+
+30
+00:02:03,800 --> 00:02:09,800
+12, 11, 10, and
+9 point type is generally used for text.
+
+31
+00:02:09,800 --> 00:02:15,870
+And for reference, type in a paperback
+novel is usually set at around 9 points.
+
+32
+00:02:15,870 --> 00:02:19,670
+8 and 6 point type is small, but
+still legible and is often used for
+
+33
+00:02:19,670 --> 00:02:22,100
+footnotes and
+other less important information.
+
+34
+00:02:24,020 --> 00:02:28,950
+Besides the absolute measuring units
+of points and picas, typographers also
+
+35
+00:02:28,950 --> 00:02:33,540
+use a few relative measuring units,
+mostly to describe horizontal spaces.
+
+36
+00:02:35,230 --> 00:02:39,220
+An is a horizontal space as
+wide as the type sizes tall.
+
+37
+00:02:39,220 --> 00:02:44,930
+So, if you're setting 16 point type, an
+space is a space that is 16 points wide.
+
+38
+00:02:46,050 --> 00:02:50,970
+A horizontal space half as wide
+as an em space is an en space.
+
+39
+00:02:50,970 --> 00:02:55,440
+And there are a bunch of other less common
+spaces that are some fraction of an em space.
+
+40
+00:02:57,520 --> 00:03:01,990
+While it's not essential to have complete
+mastery of typographic measurements.
+
+41
+00:03:01,990 --> 00:03:05,849
+It is important to have a rough sense
+of how different type sizes look and
+
+42
+00:03:05,849 --> 00:03:10,804
+practice, especially, because most digital
+type setting environments don't have a one
+
+43
+00:03:10,804 --> 00:03:13,204
+to one scale relationship to printed type.

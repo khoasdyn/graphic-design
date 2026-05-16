@@ -1,0 +1,211 @@
+1
+00:00:00,000 --> 00:00:06,320
+Today, there are hundreds and thousands of available typefaces, so the choice of what
+
+2
+00:00:06,320 --> 00:00:10,359
+typeface to use for a project can be overwhelming.
+
+3
+00:00:10,359 --> 00:00:14,720
+There's no magic recipe for choosing type, but in this lecture we'll look at some of
+
+4
+00:00:14,720 --> 00:00:19,120
+the pragmatic considerations that may inform your choice.
+
+5
+00:00:19,120 --> 00:00:23,799
+Next week, we'll move on to some more nuanced considerations.
+
+6
+00:00:23,799 --> 00:00:28,959
+If you're choosing a typeface to set in text, you may want to start by considering legibility
+
+7
+00:00:29,559 --> 00:00:34,240
+how easy it is to distinguish one letter or word from the next.
+
+8
+00:00:34,240 --> 00:00:39,520
+As I mentioned before, serif typefaces are conventionally seen as easier to read in text
+
+9
+00:00:39,520 --> 00:00:45,580
+than sans serifs, because the serifs help visually define each baseline.
+
+10
+00:00:45,580 --> 00:00:50,400
+If you're setting type at small sizes, say 8 points or below, you may want to look for
+
+11
+00:00:50,400 --> 00:00:55,619
+a typeface with a large x-height, like the one on the left here, so that the distinguishing
+
+12
+00:00:55,619 --> 00:01:01,500
+features of the letterforms remain relatively big even when the type is set small.
+
+13
+00:01:01,500 --> 00:01:05,900
+If you're choosing a typeface for the screen, x-height is even more important, because at
+
+14
+00:01:05,900 --> 00:01:10,819
+small sizes, pixels can blur the details of the type.
+
+15
+00:01:10,819 --> 00:01:15,660
+Typefaces designed especially for the screen, like Georgia, have extra large x-heights for
+
+16
+00:01:15,660 --> 00:01:17,779
+this reason.
+
+17
+00:01:17,779 --> 00:01:21,959
+When working for the screen, it's also a good idea to look for a typeface with an open
+
+18
+00:01:22,080 --> 00:01:25,760
+aperture, like the one on the top here.
+
+19
+00:01:25,760 --> 00:01:31,760
+This typeface has a wider opening in letters like the lowercase a, c, and e than the typeface
+
+20
+00:01:31,760 --> 00:01:37,160
+on the bottom, so it avoids situations where parts of the letters can start to blur together
+
+21
+00:01:37,160 --> 00:01:40,400
+at small sizes.
+
+22
+00:01:40,400 --> 00:01:45,879
+But when considering legibility, it's also important to keep things in perspective.
+
+23
+00:01:45,879 --> 00:01:50,879
+Legibility is subjective, and the fact is that typefaces with familiar forms are easier
+
+24
+00:01:50,879 --> 00:01:56,919
+to read, and those with less familiar forms are harder work.
+
+25
+00:01:56,919 --> 00:02:02,440
+Another practical consideration in choosing type is always availability.
+
+26
+00:02:02,440 --> 00:02:07,300
+Typefaces cost money, some several thousand dollars, and as a designer, you'll probably
+
+27
+00:02:07,300 --> 00:02:10,000
+be working within a budget.
+
+28
+00:02:10,000 --> 00:02:15,320
+If you're designing for the web, availability is even more of a complicated issue.
+
+29
+00:02:15,320 --> 00:02:21,199
+By default, web browsers display type by calling up fonts from the user's computer,
+
+30
+00:02:21,199 --> 00:02:27,759
+and most users are only likely to have a handful of so-called web-safe fonts on their computer.
+
+31
+00:02:27,759 --> 00:02:33,419
+A workaround for designers is to use typefaces hosted externally, either by a free service
+
+32
+00:02:33,419 --> 00:02:38,979
+like Google Fonts, or from a subscription service like Typekit.
+
+33
+00:02:38,979 --> 00:02:44,320
+A final option is to buy a full-blown web license for a typeface, but this can often
+
+34
+00:02:44,320 --> 00:02:47,720
+be really expensive.
+
+35
+00:02:47,720 --> 00:02:52,320
+If you're choosing more than one typeface for a project, you'll want to choose typefaces
+
+36
+00:02:52,320 --> 00:02:58,919
+that go together well, and the trick to combining typefaces successfully is to balance contrast
+
+37
+00:02:58,919 --> 00:03:01,520
+with consistency.
+
+38
+00:03:01,520 --> 00:03:06,960
+Establish contrast by choosing typefaces that are stylistically distinct from one another,
+
+39
+00:03:06,960 --> 00:03:08,919
+like these.
+
+40
+00:03:08,919 --> 00:03:14,240
+Avoid choosing typefaces that are stylistically similar, like these, and remember that even
+
+41
+00:03:14,240 --> 00:03:19,039
+though two typefaces may look quite different at large size, those differences may become
+
+42
+00:03:19,039 --> 00:03:21,880
+invisible in text.
+
+43
+00:03:21,880 --> 00:03:28,399
+To establish a through line of consistency, look for typefaces with similar proportions.
+
+44
+00:03:28,399 --> 00:03:31,839
+Start by comparing the x-height of the typefaces.
+
+45
+00:03:31,839 --> 00:03:38,020
+Then compare the shapes of the letters, like the shapes of the O's and of the A's and G's.
+
+46
+00:03:38,020 --> 00:03:42,500
+For a perfect match, consider choosing two typefaces that were designed specifically
+
+47
+00:03:42,500 --> 00:03:44,199
+to go together.
+
+48
+00:03:44,199 --> 00:03:50,360
+This is Scala and Scala Sans, which we'll look at in more detail next week.
+
+49
+00:03:50,360 --> 00:03:54,880
+The pragmatic issues we've looked at here are only some of the considerations involved
+
+50
+00:03:54,880 --> 00:03:57,160
+in choosing a typeface.
+
+51
+00:03:57,160 --> 00:04:02,080
+The rest has to do with the subjective feel of the typeface, as it's often shaped by
+
+52
+00:04:02,080 --> 00:04:05,440
+its history, uses, and associations.
+
+53
+00:04:05,440 --> 00:04:07,240
+And that's what we're going to look at next week.

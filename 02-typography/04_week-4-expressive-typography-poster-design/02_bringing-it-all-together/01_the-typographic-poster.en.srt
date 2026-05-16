@@ -1,0 +1,306 @@
+1
+00:00:01,590 --> 00:00:04,390
+In the final peer-assessed
+assignment in this course,
+
+2
+00:00:04,390 --> 00:00:08,740
+you'll be asked to design a fully
+fledged typographic poster.
+
+3
+00:00:08,740 --> 00:00:12,310
+So in this final video, we're going to
+look at some examples of typographic
+
+4
+00:00:12,310 --> 00:00:16,310
+posters and
+talk about how the concerns of typography,
+
+5
+00:00:16,310 --> 00:00:20,820
+from typeface selection, to composition,
+to hierarchy, to typesetting,
+
+6
+00:00:20,820 --> 00:00:24,430
+can be creatively resolved to produce
+a compelling piece of design.
+
+7
+00:00:25,850 --> 00:00:29,730
+These examples are all hand screened
+printed student posters taken from
+
+8
+00:00:29,730 --> 00:00:31,980
+the CalArts poster archive.
+
+9
+00:00:31,980 --> 00:00:34,820
+So they'll also give you
+a taste of CalArts' tradition
+
+10
+00:00:34,820 --> 00:00:36,440
+of experimental typography.
+
+11
+00:00:38,910 --> 00:00:39,950
+This poster, for
+
+12
+00:00:39,950 --> 00:00:45,840
+a performance of Māori Polynesian music,
+has a very straightforward composition.
+
+13
+00:00:45,840 --> 00:00:50,760
+But the type treatment outlined in colored
+letters from the typeface Organda,
+
+14
+00:00:50,760 --> 00:00:52,640
+gives the poster interest, and
+
+15
+00:00:52,640 --> 00:00:56,100
+also subtly references traditional
+Polynesian visual art.
+
+16
+00:00:57,820 --> 00:01:01,590
+This poster for
+a lecture by the Korean artist Beom Kim
+
+17
+00:01:01,590 --> 00:01:05,220
+is dominated by the large hangul
+characters of the artist's name.
+
+18
+00:01:06,250 --> 00:01:10,450
+The designer has used these characters
+to divide up and define the space of
+
+19
+00:01:10,450 --> 00:01:16,380
+the poster, creating a four-square grid
+that the rest of the type can live inside.
+
+20
+00:01:16,380 --> 00:01:20,490
+And this use of large display type
+to define an overall composition
+
+21
+00:01:20,490 --> 00:01:23,140
+can be a really useful trick
+when designing a poster.
+
+22
+00:01:25,030 --> 00:01:29,800
+In this example, the title type,
+made of custom-drawn dimensional letters,
+
+23
+00:01:29,800 --> 00:01:33,590
+makes a diagonal staircase-like
+gesture across the composition.
+
+24
+00:01:35,200 --> 00:01:39,730
+One challenge you may encounter is how to
+create secondary type like the date and
+
+25
+00:01:39,730 --> 00:01:41,244
+time information here,
+
+26
+00:01:41,244 --> 00:01:45,680
+that go well with the title type, without
+just duplicating the title treatment.
+
+27
+00:01:46,690 --> 00:01:50,955
+Here the designer has tracked out
+the secondary type, creating a subtle
+
+28
+00:01:50,955 --> 00:01:55,410
+staircase-like effect amongst the letters
+that relates neatly to the title.
+
+29
+00:01:56,990 --> 00:02:02,550
+This poster for a visiting dance company
+has a really strong spiraling gesture.
+
+30
+00:02:02,550 --> 00:02:06,680
+Again, the title type establishes
+the overall structure of the composition.
+
+31
+00:02:08,140 --> 00:02:13,720
+Pay attention here to how the smaller type
+works with and reinforces the gesture.
+
+32
+00:02:13,720 --> 00:02:17,440
+Company and
+A History are set on a curved baseline.
+
+33
+00:02:17,440 --> 00:02:20,330
+The date and time are set on an angle.
+
+34
+00:02:20,330 --> 00:02:24,820
+And the subsidiary information is arranged
+in a paragraph whose overall shape
+
+35
+00:02:24,820 --> 00:02:25,759
+suggests movement.
+
+36
+00:02:26,890 --> 00:02:28,840
+Each of these treatments is unique but
+
+37
+00:02:28,840 --> 00:02:31,440
+all of them reinforce
+the compositional gesture.
+
+38
+00:02:32,610 --> 00:02:36,810
+Also notice how clearly the typographic
+hierarchy is defined here,
+
+39
+00:02:36,810 --> 00:02:39,060
+proceeding from the most
+important information,
+
+40
+00:02:39,060 --> 00:02:42,330
+the title, down to the least important,
+the ticket pricing.
+
+41
+00:02:43,800 --> 00:02:47,250
+In contrast to the fluid
+gesture of the last poster,
+
+42
+00:02:47,250 --> 00:02:52,410
+this poster has a rigid gridded structure
+that's echoed by the title type treatment,
+
+43
+00:02:52,410 --> 00:02:56,370
+another custom typeface that's very
+rectilinear and mechanical looking.
+
+44
+00:02:57,670 --> 00:03:01,940
+Here again, the secondary type is
+set in a pretty conventional way but
+
+45
+00:03:01,940 --> 00:03:05,800
+its arrangement reinforces
+the compositional gesture of the poster.
+
+46
+00:03:07,150 --> 00:03:11,470
+Here the title typography pushes
+into the realm of abstraction.
+
+47
+00:03:11,470 --> 00:03:16,300
+The letters are fragmented, duplicated and
+off-set, outlined and scattered around.
+
+48
+00:03:16,300 --> 00:03:19,210
+To aid with legibility, the title and
+
+49
+00:03:19,210 --> 00:03:24,430
+subtitle reappear in a more conventional
+setting in the lower left of the poster.
+
+50
+00:03:24,430 --> 00:03:27,650
+Duplicating the title like this
+is a perfectly acceptable move
+
+51
+00:03:27,650 --> 00:03:29,110
+when legibility is a concern.
+
+52
+00:03:30,660 --> 00:03:35,010
+In this final example, a poster for
+a lecture on political theory,
+
+53
+00:03:35,010 --> 00:03:38,890
+the designers have created
+an organic handmade aesthetic,
+
+54
+00:03:38,890 --> 00:03:42,110
+the compositional gesture is scattered and
+chaotic.
+
+55
+00:03:42,110 --> 00:03:45,040
+The title type is made of
+linoleum cut letters and
+
+56
+00:03:45,040 --> 00:03:47,490
+the secondary type is handwritten.
+
+57
+00:03:47,490 --> 00:03:50,650
+But even within this chaotic aesthetic,
+hierarchy is
+
+58
+00:03:50,650 --> 00:03:54,680
+clearly established by the varying size
+and handwriting style of the text.
+
+59
+00:03:56,960 --> 00:03:58,460
+When you design your poster,
+
+60
+00:03:58,460 --> 00:04:02,330
+your particular subject matter and
+the constraints of the brief
+
+61
+00:04:02,330 --> 00:04:05,360
+will shape what design decisions
+are appropriate in your case.
+
+62
+00:04:05,360 --> 00:04:09,270
+But these examples will hopefully
+give you a sense of what to
+
+63
+00:04:09,270 --> 00:04:11,210
+think about as you start to get to work.
+
+64
+00:04:12,260 --> 00:04:16,421
+Most importantly, have fun and
+don't be afraid to experiment.

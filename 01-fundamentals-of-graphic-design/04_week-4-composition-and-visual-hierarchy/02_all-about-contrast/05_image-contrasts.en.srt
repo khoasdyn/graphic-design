@@ -1,0 +1,490 @@
+1
+00:00:01,230 --> 00:00:05,670
+So, we've looked at how multiple
+visual contrasts work with type.
+
+2
+00:00:05,670 --> 00:00:08,590
+So now, let's have a look at how
+some of these multiple visual
+
+3
+00:00:08,590 --> 00:00:11,130
+contrasts work with images.
+
+4
+00:00:11,130 --> 00:00:14,830
+I'm gonna use some of the images
+that I just have lying around from
+
+5
+00:00:14,830 --> 00:00:17,550
+the very first image making class.
+
+6
+00:00:18,620 --> 00:00:21,110
+So if we looked at something
+like scale and form, for
+
+7
+00:00:21,110 --> 00:00:25,560
+instance, and before, we looked at
+a large circle and a small square.
+
+8
+00:00:25,560 --> 00:00:29,950
+If we just transpose those for
+black and white images,
+
+9
+00:00:29,950 --> 00:00:34,830
+we could put a large picture of an apple
+and a small picture of a corkscrew there.
+
+10
+00:00:34,830 --> 00:00:39,510
+And one of the things that you'll notice
+about suddenly having objects and
+
+11
+00:00:39,510 --> 00:00:43,950
+having images that can be read
+rather than more abstract forms,
+
+12
+00:00:43,950 --> 00:00:48,570
+is that we immediately build relationships
+between these objects and what they mean.
+
+13
+00:00:48,570 --> 00:00:51,400
+So it's not just a formal
+compositional relationship.
+
+14
+00:00:51,400 --> 00:00:56,210
+It also becomes about
+a relationship of meaning.
+
+15
+00:00:56,210 --> 00:01:00,460
+We think that perhaps the corkscrew
+is going to stick into the apple, or
+
+16
+00:01:00,460 --> 00:01:03,470
+we look at scale relationships
+in a certain way.
+
+17
+00:01:03,470 --> 00:01:07,220
+So we can't help but
+read the objects as objects and
+
+18
+00:01:07,220 --> 00:01:09,430
+not just compositional elements anymore.
+
+19
+00:01:10,920 --> 00:01:13,910
+So if we try and add a little bit
+of direction to this composition,
+
+20
+00:01:13,910 --> 00:01:15,450
+for instance,
+
+21
+00:01:15,450 --> 00:01:20,050
+we can see now we've got a couple of
+different objects floating in space.
+
+22
+00:01:20,050 --> 00:01:24,080
+And what you can see is much like
+the shapes, certain shapes will have
+
+23
+00:01:24,080 --> 00:01:29,120
+a little more dynamic attribute
+to them in terms of composition.
+
+24
+00:01:29,120 --> 00:01:32,840
+So you can see the scissors have
+quite a lot of direction to them.
+
+25
+00:01:32,840 --> 00:01:35,310
+They're quite pointy,
+they're quite diagonal.
+
+26
+00:01:35,310 --> 00:01:35,860
+The apple,
+
+27
+00:01:35,860 --> 00:01:40,520
+which is a circle, remains a concentric
+shape that pulls you into the center.
+
+28
+00:01:40,520 --> 00:01:43,860
+So already, you can understand that
+there's a lot of connections when we're
+
+29
+00:01:43,860 --> 00:01:45,760
+using images.
+
+30
+00:01:45,760 --> 00:01:49,830
+We're revisiting a lot of areas that
+we've seen when we were using shapes.
+
+31
+00:01:49,830 --> 00:01:54,660
+So we're gonna try and add a little
+bit more exaggerated scale now.
+
+32
+00:01:54,660 --> 00:01:58,760
+And we're also going to add a human form.
+
+33
+00:01:58,760 --> 00:02:04,250
+And part of why I want to do this is
+to look at how we read images and
+
+34
+00:02:04,250 --> 00:02:09,470
+particularly, how we read faces and
+how we read direction within an image.
+
+35
+00:02:09,470 --> 00:02:13,840
+So, for instance, we can look at the cork
+screw, and we can clearly see how it's
+
+36
+00:02:13,840 --> 00:02:19,250
+pointing, where it's pointing, what its
+kind of attributes are compositionally.
+
+37
+00:02:19,250 --> 00:02:22,770
+The same with the scissors, we can see
+that even though there's a crush shape
+
+38
+00:02:22,770 --> 00:02:26,850
+being formed,
+it's generally pointing right at the face.
+
+39
+00:02:26,850 --> 00:02:30,730
+But with a human figure, we actually
+view it a little bit differently,
+
+40
+00:02:30,730 --> 00:02:32,460
+in compositional terms.
+
+41
+00:02:32,460 --> 00:02:36,080
+We tend to engage with the face,
+we tend to look at the eyes.
+
+42
+00:02:36,080 --> 00:02:38,630
+And if the eyes happen
+to be looking anywhere,
+
+43
+00:02:38,630 --> 00:02:43,260
+that can quite often give the image
+some kind of internal direction and
+
+44
+00:02:43,260 --> 00:02:48,320
+can be quite a powerful aspect of
+composition when working with images.
+
+45
+00:02:48,320 --> 00:02:51,650
+So, let's try and make this one
+a little bit more complicated.
+
+46
+00:02:51,650 --> 00:02:54,510
+So let's stick a giant apple on my head.
+
+47
+00:02:54,510 --> 00:02:57,660
+And again, one of the things
+that this does is it make us
+
+48
+00:02:57,660 --> 00:02:59,010
+think about relationships.
+
+49
+00:02:59,010 --> 00:03:02,610
+The apple and the head might
+feel like it's about surrealism.
+
+50
+00:03:02,610 --> 00:03:06,210
+Suddenly, we start to build again
+the relationship between the corkscrew and
+
+51
+00:03:06,210 --> 00:03:10,490
+the apple, that the corkscrew
+might stick into the apple.
+
+52
+00:03:10,490 --> 00:03:13,410
+Or even, because of the scale and
+the meaning relationship, we look at
+
+53
+00:03:13,410 --> 00:03:18,030
+the glasses and think about whether
+the apple head could wear the glasses.
+
+54
+00:03:18,030 --> 00:03:22,200
+So, again, the objects here are working
+in a similar way to when we'd worked with
+
+55
+00:03:22,200 --> 00:03:26,400
+geometric abstract shapes, but
+the meaning is really adding another
+
+56
+00:03:26,400 --> 00:03:30,040
+compositional level,
+another way that we read composition.
+
+57
+00:03:31,050 --> 00:03:34,470
+So let's see what happens if we
+change that scale quite dramatically,
+
+58
+00:03:34,470 --> 00:03:39,280
+and try and get the objects to read
+more as purely directional objects and
+
+59
+00:03:39,280 --> 00:03:42,050
+perhaps have a little bit
+less of a relationship.
+
+60
+00:03:42,050 --> 00:03:46,220
+So here you can see we've just got a clear
+diagonal being formed by all the shapes,
+
+61
+00:03:46,220 --> 00:03:50,030
+and the apple,
+the one concentric circular shape,
+
+62
+00:03:50,030 --> 00:03:53,560
+is just floating outside of that,
+being fairly self contained.
+
+63
+00:03:53,560 --> 00:03:57,060
+So you can see you've got a very strong
+line through all of these three objects
+
+64
+00:03:57,060 --> 00:03:59,590
+and then the apple just
+sitting out here on its own.
+
+65
+00:03:59,590 --> 00:04:02,870
+And the face is fairly kind
+of passive in the corner now.
+
+66
+00:04:04,210 --> 00:04:07,770
+So, in terms of meaning,
+we can see in this composition,
+
+67
+00:04:07,770 --> 00:04:12,430
+the objects don't really have a lot
+of relationship to each other.
+
+68
+00:04:12,430 --> 00:04:14,770
+We're seeing them more as
+compositional elements,
+
+69
+00:04:14,770 --> 00:04:20,030
+we're not really making a story out of
+the relationships between the elements.
+
+70
+00:04:20,030 --> 00:04:22,830
+We're just seeing them pretty
+much as formal elements,
+
+71
+00:04:22,830 --> 00:04:25,210
+the way we looked at our abstract shapes.
+
+72
+00:04:25,210 --> 00:04:28,294
+And this is important because
+once we stop doing that,
+
+73
+00:04:28,294 --> 00:04:32,318
+once we force that relationship,
+we actually start to tell stories and
+
+74
+00:04:32,318 --> 00:04:34,790
+to make pictures with our images.
+
+75
+00:04:34,790 --> 00:04:38,750
+So here you can see just by
+adding some more elements and
+
+76
+00:04:38,750 --> 00:04:43,650
+then creating a composition, where
+the corkscrews and the scissors seem to
+
+77
+00:04:43,650 --> 00:04:47,750
+be attacking Applehead,
+there really becomes a story there.
+
+78
+00:04:47,750 --> 00:04:51,630
+And it becomes a picture with
+some kind of meaning to it.
+
+79
+00:04:51,630 --> 00:04:55,020
+Even though, in this case,
+it's quite a surreal strange meaning,
+
+80
+00:04:55,020 --> 00:04:58,480
+we'd really wouldn't read this
+image as pure composition anymore.
+
+81
+00:04:58,480 --> 00:05:00,900
+We'd start to read it
+as having a narrative.
+
+82
+00:05:02,030 --> 00:05:05,290
+So here's a similar image
+with a drastic scale change,
+
+83
+00:05:05,290 --> 00:05:10,870
+and if we were to try and read this image,
+read the story in this image.
+
+84
+00:05:10,870 --> 00:05:14,730
+It might be that this person is thinking
+about these four objects, or this person
+
+85
+00:05:14,730 --> 00:05:18,730
+is trying to remember that he has
+something to do with these four objects.
+
+86
+00:05:19,770 --> 00:05:22,570
+It's definitely not a real
+situation where these objects
+
+87
+00:05:22,570 --> 00:05:24,910
+are actually floating around his head.
+
+88
+00:05:24,910 --> 00:05:28,530
+But it's very different from how we read
+this situation where we understand it's
+
+89
+00:05:28,530 --> 00:05:33,280
+a surreal composition, but we're still
+building an emotional relationship
+
+90
+00:05:33,280 --> 00:05:37,850
+between the apple head and
+the objects attacking him.
+
+91
+00:05:37,850 --> 00:05:40,880
+And part of what we really have to
+remember and why it's useful to look at
+
+92
+00:05:40,880 --> 00:05:46,020
+this is just to think about images as
+in composition as having two aspects.
+
+93
+00:05:46,020 --> 00:05:51,310
+One is the regular kind of compositional
+aspects that we've looked at with objects.
+
+94
+00:05:51,310 --> 00:05:54,150
+And the other really is this
+idea of meaning, narrative, and
+
+95
+00:05:54,150 --> 00:05:57,240
+storytelling that's really
+impossible to avoid.
+
+96
+00:05:57,240 --> 00:06:01,580
+And, as human beings, we're always trying
+to connect these objects together.
+
+97
+00:06:01,580 --> 00:06:05,780
+We're trying to make sense of them, either
+make sense of their place in the world or
+
+98
+00:06:05,780 --> 00:06:10,150
+their relationships or
+we're trying to make them do something so
+
+99
+00:06:10,150 --> 00:06:11,280
+we can understand them.
+
+100
+00:06:11,280 --> 00:06:16,010
+And I think that's clear when we look
+at this final image that it's really
+
+101
+00:06:16,010 --> 00:06:20,040
+just the pile of objects, but we really,
+really want to read it as a face.

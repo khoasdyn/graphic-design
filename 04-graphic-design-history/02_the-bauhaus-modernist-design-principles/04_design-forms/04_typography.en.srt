@@ -1,0 +1,127 @@
+1
+00:00:02,740 --> 00:00:06,089
+There was a lot of type design going on at the Bauhaus.
+
+2
+00:00:06,089 --> 00:00:10,439
+Again, experiments in taking the notion of modularity and
+
+3
+00:00:10,439 --> 00:00:14,615
+structure, and trying to make it work for the alphabet.
+
+4
+00:00:14,615 --> 00:00:19,284
+Like this is a student project, developing a stencil type, where
+
+5
+00:00:19,284 --> 00:00:25,220
+a vertical unit that has a kind of radius to edge, creates a set of simple forms.
+
+6
+00:00:25,220 --> 00:00:29,390
+And here is a student drawing, learning how to design and
+
+7
+00:00:29,390 --> 00:00:33,550
+draw what is called a Grotesk or a sans-serif letter.
+
+8
+00:00:33,550 --> 00:00:36,466
+When you look at posters during this time,
+
+9
+00:00:36,466 --> 00:00:42,298
+a lot of them don't look like they're hand drawn, but they are, and that's because
+
+10
+00:00:42,298 --> 00:00:47,332
+the students didn't necessarily have access to typesetting of a scale.
+
+11
+00:00:47,332 --> 00:00:52,390
+And so, the notion of building a letter geometrically out of these same
+
+12
+00:00:52,390 --> 00:00:57,446
+shapes had this appeal, again, as a kind of constructed letter form,
+
+13
+00:00:57,446 --> 00:01:02,591
+using the same kind of modularity and simplicity that the architectural
+
+14
+00:01:02,591 --> 00:01:06,583
+work that was going on, that the Bauhaus had, as well.
+
+15
+00:01:06,583 --> 00:01:11,652
+And, Herbert Bayer was interested in the idea of trying to
+
+16
+00:01:11,652 --> 00:01:17,977
+eliminate capital letters in a further simplification of typography.
+
+17
+00:01:17,977 --> 00:01:24,140
+Maybe you know that in German typesetting, nouns are often capitalized,
+
+18
+00:01:24,140 --> 00:01:28,270
+and this convention of typesettings seemed old fashioned to Bayer.
+
+19
+00:01:28,270 --> 00:01:32,420
+And he wanted to come up with what we would now call a unicase,
+
+20
+00:01:32,420 --> 00:01:37,560
+meaning an alphabet that doesn't have capital letters or lower case letters.
+
+21
+00:01:37,560 --> 00:01:42,990
+This is one of his drawings, for what he called the Universal Type Design.
+
+22
+00:01:42,990 --> 00:01:48,480
+As a result, in a lot of Bauhaus printing, you see the use of things like it,
+
+23
+00:01:48,480 --> 00:01:53,690
+and especially, the elimination of capital letters in typesetting.
+
+24
+00:01:53,690 --> 00:01:57,590
+But here's Herbert Bayer actually not doing a Bauhaus project, but
+
+25
+00:01:57,590 --> 00:02:05,330
+this is a poster that he designed for an exhibition on decorative arts in 1927.
+
+26
+00:02:05,330 --> 00:02:09,900
+And this is a clearly kind of entirely hand drawn font.
+
+27
+00:02:09,900 --> 00:02:14,330
+It's not his unicase, but you can see, you sense by looking at the letters,
+
+28
+00:02:14,330 --> 00:02:17,550
+that they're all drawn along the same grid.
+
+29
+00:02:17,550 --> 00:02:21,078
+The stroke on both the round parts of the letter and
+
+30
+00:02:21,078 --> 00:02:24,859
+the straight lines of the letter are all the same, and
+
+31
+00:02:24,859 --> 00:02:30,238
+it has that kind of uniform modularity, which, of course, is exaggerated
+
+32
+00:02:30,238 --> 00:02:35,220
+by the way he places it on this grid of rectangles of different colors.

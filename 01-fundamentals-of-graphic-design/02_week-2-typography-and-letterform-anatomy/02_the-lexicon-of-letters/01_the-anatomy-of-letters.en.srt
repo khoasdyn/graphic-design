@@ -1,0 +1,235 @@
+1
+00:00:02,040 --> 00:00:04,200
+In order to learn how to
+work with typography,
+
+2
+00:00:04,200 --> 00:00:07,840
+you're first of all going to need to
+learn how to talk about typography.
+
+3
+00:00:07,840 --> 00:00:11,660
+You're going to need to know
+some typographic terminology or
+
+4
+00:00:11,660 --> 00:00:14,670
+what you might call
+the lexicon of letters.
+
+5
+00:00:14,670 --> 00:00:18,740
+That's going to give you a shared
+vocabulary with other designers, but
+
+6
+00:00:18,740 --> 00:00:22,340
+it's also going to let you look
+at letter forms in typography and
+
+7
+00:00:22,340 --> 00:00:24,719
+understand all their intricacies and
+how they work.
+
+8
+00:00:26,480 --> 00:00:31,110
+So let's start out by looking at
+the simplest building block of typography.
+
+9
+00:00:31,110 --> 00:00:32,720
+The single letter.
+
+10
+00:00:32,720 --> 00:00:35,110
+So lets look at the letter a.
+
+11
+00:00:35,110 --> 00:00:39,990
+Letter forms are constructed of strokes so
+if we look at our letter a for
+
+12
+00:00:39,990 --> 00:00:44,780
+instance, here we can see that the letter
+form is constructed of two strokes.
+
+13
+00:00:44,780 --> 00:00:47,160
+And this construction by stroke.
+
+14
+00:00:47,160 --> 00:00:52,060
+Really goes back to when letter forms
+were drawn by a pen or a brush.
+
+15
+00:00:52,060 --> 00:00:55,910
+So they would have individual strokes
+drawn by hand to make up the letter form.
+
+16
+00:00:57,280 --> 00:01:00,150
+Letter forms have their
+own specific terminology
+
+17
+00:01:00,150 --> 00:01:03,090
+to describe the various
+different parts of each letter.
+
+18
+00:01:03,090 --> 00:01:07,180
+So here we can see some different parts of
+the letter form that make up the anatomy
+
+19
+00:01:07,180 --> 00:01:07,970
+of the letter a.
+
+20
+00:01:09,190 --> 00:01:12,100
+So hear you can see the two
+strokes of our letter form.
+
+21
+00:01:12,100 --> 00:01:15,450
+And you can see the vertical
+stroke is called the stem,
+
+22
+00:01:15,450 --> 00:01:19,700
+and this holds a lot of the weight and
+the stress of the letter form.
+
+23
+00:01:19,700 --> 00:01:21,280
+And then the other part
+of the letter form,
+
+24
+00:01:21,280 --> 00:01:24,509
+the other stroke, is called the bowl,
+where it's round and curved.
+
+25
+00:01:25,850 --> 00:01:28,020
+The end of the letter form
+is called the terminal.
+
+26
+00:01:28,020 --> 00:01:33,040
+And this area can be truncated,
+cut perpendicular or
+
+27
+00:01:33,040 --> 00:01:36,670
+diagonally or have a rounder,
+more bowl shape.
+
+28
+00:01:38,070 --> 00:01:41,600
+The space that's trapped inside a letter
+form is called the counterspace.
+
+29
+00:01:41,600 --> 00:01:45,210
+And this can be space that
+is entirely trapped or
+
+30
+00:01:45,210 --> 00:01:46,650
+space that is partially trapped.
+
+31
+00:01:48,120 --> 00:01:52,440
+Where the end of the letter form
+trails off is known as a spur.
+
+32
+00:01:52,440 --> 00:01:57,900
+And obviously the ends of the letters
+can also be a place where serifs might exist.
+
+33
+00:01:57,900 --> 00:02:00,790
+A lot of typographic terms
+are based on the human body.
+
+34
+00:02:00,790 --> 00:02:06,230
+And that's probably because letter forms
+were drawn on humanous proportions based
+
+35
+00:02:06,230 --> 00:02:12,330
+either on proportions of the human figure,
+or drawn showing evidence of human hand.
+
+36
+00:02:12,330 --> 00:02:14,040
+So let's look at some of those terms.
+
+37
+00:02:15,600 --> 00:02:19,700
+Here, for instance, we can see a group of
+terms that relate to the human body, but
+
+38
+00:02:19,700 --> 00:02:21,750
+also relate to letterforms.
+
+39
+00:02:21,750 --> 00:02:25,230
+So here you can see the capital
+letter R has a shoulder,
+
+40
+00:02:25,230 --> 00:02:27,680
+but it also has a leg that sticks out.
+
+41
+00:02:28,790 --> 00:02:30,340
+And these elements are named this way,
+
+42
+00:02:30,340 --> 00:02:33,240
+because they look like these
+parts of the human body.
+
+43
+00:02:33,240 --> 00:02:36,910
+The small appendage on the upper
+part of the g is called an ear.
+
+44
+00:02:36,910 --> 00:02:41,260
+At the bottom of the leg of the k
+you can see it has a foot, and
+
+45
+00:02:41,260 --> 00:02:44,930
+sticking up in the air above that
+you can see there's the arm.
+
+46
+00:02:44,930 --> 00:02:47,950
+And here you can see the negative space,
+the counter space,
+
+47
+00:02:47,950 --> 00:02:51,270
+that's trapped inside
+the letter e is called the eye.
+
+48
+00:02:51,270 --> 00:02:54,310
+And the diagonal holding
+a lot of the weight and
+
+49
+00:02:54,310 --> 00:02:57,450
+stress of the letter s
+is called the spine.

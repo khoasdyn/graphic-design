@@ -1,0 +1,130 @@
+1
+00:00:00,195 --> 00:00:08,517
+[MUSIC]
+
+2
+00:00:08,517 --> 00:00:12,850
+Over the last two weeks,
+we've taken an up-close look at type.
+
+3
+00:00:12,850 --> 00:00:16,100
+We've looked at both the formal
+qualities of type faces and
+
+4
+00:00:16,100 --> 00:00:18,609
+at the meanings and
+associations they carry with them.
+
+5
+00:00:19,740 --> 00:00:23,934
+This week, we're going to turn our
+attention to the principles, conventions,
+
+6
+00:00:23,934 --> 00:00:27,701
+and best practices that govern how
+designers work with type and space.
+
+7
+00:00:27,701 --> 00:00:32,005
+Setting type is fairly traditional
+convention bound area of graphic design,
+
+8
+00:00:32,005 --> 00:00:35,210
+and it's really important to
+know how to do it by the book.
+
+9
+00:00:36,560 --> 00:00:38,120
+But know that we will revisit and
+
+10
+00:00:38,120 --> 00:00:41,380
+question some of what we talk about
+here in the last week of this course.
+
+11
+00:00:42,660 --> 00:00:45,960
+Traditionally, the fundamental
+objective of setting type
+
+12
+00:00:45,960 --> 00:00:49,580
+has been to give the type a visual form,
+both in its details and
+
+13
+00:00:49,580 --> 00:00:54,060
+in its overall composition, that supports
+and elucidates the meaning of the text.
+
+14
+00:00:55,640 --> 00:00:59,010
+There are a number of ways we
+can achieve this as designers.
+
+15
+00:00:59,010 --> 00:01:04,470
+We can carefully control the spaces in and
+around letters, lines, and blocks of text
+
+16
+00:01:04,470 --> 00:01:08,320
+so that it's really easy and unconfusing
+for our eyes to navigate the type.
+
+17
+00:01:09,640 --> 00:01:13,260
+We can visually reflect
+the organizational logic of the text
+
+18
+00:01:13,260 --> 00:01:17,130
+by using space semantically,
+by grouping things that go together, for
+
+19
+00:01:17,130 --> 00:01:19,180
+instance, and
+separating things that don't.
+
+20
+00:01:20,350 --> 00:01:24,980
+We can create hierarchy, visually
+reflecting what content is most essential,
+
+21
+00:01:24,980 --> 00:01:28,220
+so that a reader can easily appraise
+themselves of the most important
+
+22
+00:01:28,220 --> 00:01:29,180
+points of information.
+
+23
+00:01:30,440 --> 00:01:34,440
+And we can apply the traditional
+conventions and rules of typesetting
+
+24
+00:01:34,440 --> 00:01:38,520
+to make type as smooth, refined, and
+semantically correct as possible.
+
+25
+00:01:40,140 --> 00:01:42,370
+There's a lot to cover here, but
+
+26
+00:01:42,370 --> 00:01:47,290
+unlike other more abstract aspects of
+design, it's all really learnable stuff.
+
+27
+00:01:47,290 --> 00:01:50,710
+And it can have a really dramatic
+effect on the refinement of your work.

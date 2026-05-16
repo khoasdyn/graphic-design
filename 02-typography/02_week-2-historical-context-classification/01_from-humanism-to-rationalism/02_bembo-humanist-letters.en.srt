@@ -1,0 +1,248 @@
+1
+00:00:01,290 --> 00:00:05,120
+In our first case study, we're going to
+look at the story behind an early type
+
+2
+00:00:05,120 --> 00:00:09,880
+face, today known as Bembo that was
+designed in the late 15th century.
+
+3
+00:00:11,520 --> 00:00:15,430
+Before Johannes Gutenberg
+introduced movable type to Europe,
+
+4
+00:00:15,430 --> 00:00:20,070
+books were handwritten by scribes,
+many of whom worked in monasteries.
+
+5
+00:00:20,070 --> 00:00:23,440
+These books took a lot of skill and
+labor to produce.
+
+6
+00:00:23,440 --> 00:00:27,760
+They were rarefied, valuable objects,
+and marks of prestige for their owners.
+
+7
+00:00:28,910 --> 00:00:33,060
+When Gutenberg developed his
+system of movable type in 1439 and
+
+8
+00:00:33,060 --> 00:00:37,830
+began printing and selling books, it made
+sense for him to try to simulate the look
+
+9
+00:00:37,830 --> 00:00:40,949
+and feel of these handmade
+books as closely as possible.
+
+10
+00:00:42,040 --> 00:00:46,080
+So his early typefaces imitated
+the handwriting style of scribes in
+
+11
+00:00:46,080 --> 00:00:46,860
+northern Europe.
+
+12
+00:00:48,080 --> 00:00:50,420
+This style was called the black-letter and
+
+13
+00:00:50,420 --> 00:00:53,760
+it remained popular in parts of
+Europe into the 20th century.
+
+14
+00:00:55,040 --> 00:00:59,110
+Gutenberg was so intent on simulating
+human handwriting with his type
+
+15
+00:00:59,110 --> 00:01:03,090
+that he developed dozens of slightly
+different versions of each letter,
+
+16
+00:01:03,090 --> 00:01:06,200
+to try to simulate the irregularities
+of human handwriting.
+
+17
+00:01:08,230 --> 00:01:13,210
+In the late 1400s, printing technologies
+started moving south from Germany to
+
+18
+00:01:13,210 --> 00:01:16,980
+Italy and especially to
+the prosperous port cities of Venice.
+
+19
+00:01:18,170 --> 00:01:22,230
+Type designers, or punch cutters as they
+were called because they carved the letter
+
+20
+00:01:22,230 --> 00:01:27,230
+forms at actual size into the punches
+used to cast type, started making
+
+21
+00:01:27,230 --> 00:01:30,610
+type that imitated the writing
+style of southern European scribes.
+
+22
+00:01:32,080 --> 00:01:36,300
+This writing style was called
+Humanist Minuscule, or just Roman Script.
+
+23
+00:01:37,320 --> 00:01:38,340
+And as you can see,
+
+24
+00:01:38,340 --> 00:01:41,200
+it's the style of letters that
+we're most familiar with today.
+
+25
+00:01:42,810 --> 00:01:46,310
+The most influential figure in
+the Venetian printing scene was
+
+26
+00:01:46,310 --> 00:01:50,820
+Aldus Manutius, a publisher who ran
+a press called the Aldine Press.
+
+27
+00:01:51,960 --> 00:01:56,190
+Manutius was the first publisher to
+successfully produce books cheaply and in
+
+28
+00:01:56,190 --> 00:02:01,020
+large quantities for more mass audience,
+rather than just for elite customers.
+
+29
+00:02:02,480 --> 00:02:08,080
+In around 1495, Manutius commissioned a
+prominent punch cutter, Francesco Griffo,
+
+30
+00:02:08,080 --> 00:02:12,620
+to create a type face for his press, and
+the result was what we now call Bembo.
+
+31
+00:02:13,780 --> 00:02:17,900
+Digital versions of bembo actually
+originate from a redrawing of Manutius'
+
+32
+00:02:17,900 --> 00:02:23,180
+design by the American type designer,
+Stanley Morrison in the early 1920s.
+
+33
+00:02:23,180 --> 00:02:27,520
+The name is taken from a book of poetry
+by Pietro Bembo in which Griffo's
+
+34
+00:02:27,520 --> 00:02:28,880
+typeface was first used.
+
+35
+00:02:31,200 --> 00:02:36,470
+In Manutius' this day, books were printed
+on expensive vellum, animal skin, rather
+
+36
+00:02:36,470 --> 00:02:42,040
+than on paper, in an effort to save money
+by cramming as much text onto each page
+
+37
+00:02:42,040 --> 00:02:46,870
+as possible, Manutius also commissioned
+Griffo to draw one of the first italics.
+
+38
+00:02:48,310 --> 00:02:52,650
+Italics were based on another, less
+formal style of southern European script.
+
+39
+00:02:53,780 --> 00:02:57,366
+If you carefully compare an italic
+typeface to a Roman typeface,
+
+40
+00:02:57,366 --> 00:03:02,080
+you'll see that there's a lot more
+difference than just the slanted angle.
+
+41
+00:03:02,080 --> 00:03:05,850
+The shapes of the letters themselves
+are actually quite different.
+
+42
+00:03:05,850 --> 00:03:10,490
+And in fact, italic type was not initially
+designed to go together with Roman type.
+
+43
+00:03:10,490 --> 00:03:11,590
+That only happened later.
+
+44
+00:03:12,910 --> 00:03:15,820
+Early Roman style typeface
+is from the 15th and
+
+45
+00:03:15,820 --> 00:03:21,690
+16th century like Bembo are often
+referred to old-style serif typefaces.
+
+46
+00:03:22,690 --> 00:03:26,170
+This style is characterized by
+a strong calligraphic flavor.
+
+47
+00:03:27,280 --> 00:03:32,770
+Some common features of old-style
+typefaces are a tilted axis,
+
+48
+00:03:32,770 --> 00:03:36,540
+bracketed serifs, serifs that have
+a curved connection to the rest of
+
+49
+00:03:36,540 --> 00:03:40,740
+the stroke, and a small x-height.
+
+50
+00:03:40,740 --> 00:03:45,946
+Because of their age and their association
+with books, we tend to associate
+
+51
+00:03:45,946 --> 00:03:51,004
+typefaces like Bembo with literature,
+classicism and the Middle Ages.

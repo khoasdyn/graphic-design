@@ -1,0 +1,233 @@
+1
+00:00:01,450 --> 00:00:07,120
+So far we've looked at how to use space
+to organize and structure typography.
+
+2
+00:00:07,120 --> 00:00:12,784
+In this video, we'll look at how a visual
+hierarchy can further clarify and
+
+3
+00:00:12,784 --> 00:00:14,389
+structure our type.
+
+4
+00:00:14,389 --> 00:00:17,920
+100 years ago, the front page
+of a newspaper looked like this.
+
+5
+00:00:19,090 --> 00:00:20,620
+Today, it looks more like this.
+
+6
+00:00:21,890 --> 00:00:26,450
+Both layouts are cluttered, but the
+contemporary newspaper is much easier and
+
+7
+00:00:26,450 --> 00:00:29,760
+more inviting to read,
+and that's mostly because
+
+8
+00:00:29,760 --> 00:00:33,810
+this newspaper does a better job of
+establishing typographic hierarchy.
+
+9
+00:00:35,270 --> 00:00:40,000
+In the old newspaper, all of
+the information on the page looks similar.
+
+10
+00:00:40,000 --> 00:00:44,320
+The only way to read this paper is to
+start at the top and work your way down.
+
+11
+00:00:44,320 --> 00:00:47,820
+Not very convenient if you just want to
+get a quick sense of the days events.
+
+12
+00:00:49,090 --> 00:00:51,910
+By contrast in the contemporary newspaper,
+
+13
+00:00:51,910 --> 00:00:54,680
+different kinds of information
+look different from one another.
+
+14
+00:00:54,680 --> 00:00:58,040
+With some kinds of information more
+visually prominent than others.
+
+15
+00:00:59,210 --> 00:01:02,610
+So we can glance at this paper and
+read just the headlines.
+
+16
+00:01:02,610 --> 00:01:06,160
+Or we can glance at the article and
+quickly find the page number reference.
+
+17
+00:01:07,530 --> 00:01:11,830
+So typographic hierarchy is the strategy
+of making different kinds of content
+
+18
+00:01:11,830 --> 00:01:12,960
+look different.
+
+19
+00:01:12,960 --> 00:01:16,470
+And reflecting the relative importance
+of different content with styling.
+
+20
+00:01:18,450 --> 00:01:23,320
+The key to effective typographic hierarchy
+is to make each type style look clearly
+
+21
+00:01:23,320 --> 00:01:28,960
+distinct from the last even when working
+within a limited palette of typefaces and
+
+22
+00:01:28,960 --> 00:01:34,340
+we can do this by deploying the stylistic
+variables of typeface, style,
+
+23
+00:01:34,340 --> 00:01:37,170
+size, weight, color and setting.
+
+24
+00:01:38,910 --> 00:01:42,140
+As an example,
+let's style these two paragraphs.
+
+25
+00:01:42,140 --> 00:01:44,590
+The one on the left is important text, and
+
+26
+00:01:44,590 --> 00:01:46,560
+the one on the right is
+less important text.
+
+27
+00:01:48,010 --> 00:01:50,140
+We'll start by changing type size.
+
+28
+00:01:50,140 --> 00:01:53,400
+Making the type on the left larger,
+and the type on the right smaller.
+
+29
+00:01:54,480 --> 00:01:55,530
+Then we'll change style.
+
+30
+00:01:55,530 --> 00:01:58,140
+We'll make the right
+hand paragraph italic.
+
+31
+00:01:59,220 --> 00:02:03,200
+Will change color, making the less
+important paragraph lighter.
+
+32
+00:02:03,200 --> 00:02:05,480
+And then we'll change the typeface weight.
+
+33
+00:02:05,480 --> 00:02:08,430
+Let's make the type on the right bold,
+so it's a little more visible.
+
+34
+00:02:09,820 --> 00:02:13,370
+To further differentiate the two styles,
+we'll change the leading.
+
+35
+00:02:13,370 --> 00:02:15,850
+We'll make the paragraph
+on the left looser, and
+
+36
+00:02:15,850 --> 00:02:17,570
+the paragraph on the right tighter.
+
+37
+00:02:18,830 --> 00:02:21,950
+And finally we'll differentiate
+the typeface itself.
+
+38
+00:02:21,950 --> 00:02:25,460
+We'll make the type on
+the right a sans-serif.
+
+39
+00:02:25,460 --> 00:02:29,260
+Now, we have two styles that are
+immediately recognizable as different from
+
+40
+00:02:29,260 --> 00:02:33,400
+one another, and also read us
+a different levels of importance.
+
+41
+00:02:33,400 --> 00:02:36,790
+While still appearing somewhat cohesive
+because of the tight phase pairing.
+
+42
+00:02:38,060 --> 00:02:41,530
+If I apply this strategy to the example
+of the tight phase timeline
+
+43
+00:02:41,530 --> 00:02:45,610
+from a few videos ago, you'll see that
+I can add a further level of clarity.
+
+44
+00:02:46,780 --> 00:02:50,190
+Now, because all of the designers
+names are styled in a distinct way,
+
+45
+00:02:50,190 --> 00:02:51,350
+for instance,
+
+46
+00:02:51,350 --> 00:02:55,010
+I can quickly pick out that category
+of information from the other content.
+
+47
+00:02:57,200 --> 00:03:01,883
+As with spacing, it's hard to exaggerate
+the importance of well-executed
+
+48
+00:03:01,883 --> 00:03:05,199
+hierarchy in creating
+typography that is inviting and
+
+49
+00:03:05,199 --> 00:03:08,021
+can easily be accessed and
+parsed by a reader.

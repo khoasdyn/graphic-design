@@ -1,0 +1,312 @@
+1
+00:00:00,158 --> 00:00:09,468
+[MUSIC]
+
+2
+00:00:09,468 --> 00:00:12,438
+Type is the basic material of typography.
+
+3
+00:00:12,438 --> 00:00:14,210
+But what exactly is type?
+
+4
+00:00:15,340 --> 00:00:19,500
+Well let's start by sorting out
+two terms that get confused a lot,
+
+5
+00:00:19,500 --> 00:00:20,600
+font and typeface.
+
+6
+00:00:21,810 --> 00:00:24,450
+This might seem like a nit
+picky distinction, but
+
+7
+00:00:24,450 --> 00:00:27,750
+it's a distinction that actually
+reflects the dual nature of type.
+
+8
+00:00:28,950 --> 00:00:31,650
+On the one hand, type is a tangible thing,
+
+9
+00:00:31,650 --> 00:00:36,678
+a movable kit of pre-designed forms that
+can be shuffled around to make words.
+
+10
+00:00:36,678 --> 00:00:41,523
+And on the other hand, it's something
+less tangible, a work of design that
+
+11
+00:00:41,523 --> 00:00:46,308
+can be represented and re-represented
+at many sizes and in many formats.
+
+12
+00:00:46,308 --> 00:00:47,510
+Let's start with the tangible.
+
+13
+00:00:51,560 --> 00:00:55,196
+A font originally referred
+to one set of metal type.
+
+14
+00:00:55,196 --> 00:00:59,834
+This font is in a California job case,
+a standard filing system for metal type
+
+15
+00:00:59,834 --> 00:01:04,100
+that has the letters and other typographic
+elements arranged according to frequency
+
+16
+00:01:04,100 --> 00:01:08,750
+of use, not unlike the way that the keys
+are arranged on a computer keyboard.
+
+17
+00:01:08,750 --> 00:01:11,510
+So for instance,
+you can see that there are a particularly
+
+18
+00:01:11,510 --> 00:01:16,880
+large number of lowercase e's because e
+is the most common letter in English.
+
+19
+00:01:16,880 --> 00:01:22,078
+Metal type obviously can't be made
+bigger or smaller or italic or bold.
+
+20
+00:01:22,078 --> 00:01:26,080
+So a font of metal type is just
+one type design in one style,
+
+21
+00:01:26,080 --> 00:01:27,740
+in one weight at one size.
+
+22
+00:01:28,790 --> 00:01:31,550
+This is 12 point Bodoni
+extra bold regular.
+
+23
+00:01:32,960 --> 00:01:37,390
+Movable type like this was first
+invented in China around 1040 by
+
+24
+00:01:37,390 --> 00:01:40,020
+an inventor named Bi Sheng.
+
+25
+00:01:40,020 --> 00:01:44,560
+It was reinvented 400 years later
+in Germany in the 15th century
+
+26
+00:01:44,560 --> 00:01:46,280
+by Johannes Gutenberg.
+
+27
+00:01:46,280 --> 00:01:49,440
+Gutenberg carved his letter
+forms at actual scale and
+
+28
+00:01:49,440 --> 00:01:52,090
+then cast them in a mixture of metals,
+mostly lead.
+
+29
+00:01:53,200 --> 00:01:55,450
+He then arranged the cast
+letters into words and
+
+30
+00:01:55,450 --> 00:01:59,160
+sentences in a lockup like this one.
+
+31
+00:01:59,160 --> 00:02:01,860
+Ink them and press them against
+the paper to make prints.
+
+32
+00:02:03,180 --> 00:02:05,780
+This is the process of
+letterpress printing.
+
+33
+00:02:05,780 --> 00:02:08,960
+It remained the main technology for
+setting and
+
+34
+00:02:08,960 --> 00:02:14,458
+reproducing type from its invention
+in the 1450's up into the 1960's.
+
+35
+00:02:14,458 --> 00:02:19,095
+And even today, a lot of the vocabulary
+we use to talk about type
+
+36
+00:02:19,095 --> 00:02:21,996
+references letterpress technology.
+
+37
+00:02:21,996 --> 00:02:27,608
+In the 1960s and 70s, metal typesetting
+was replaced by photo typesetting.
+
+38
+00:02:27,608 --> 00:02:31,772
+A photo type font, like this one,
+was essentially a slide or
+
+39
+00:02:31,772 --> 00:02:37,700
+film reel of letter forms that was
+projected in sequence onto photo paper.
+
+40
+00:02:37,700 --> 00:02:38,980
+This is Bookman medium.
+
+41
+00:02:40,640 --> 00:02:47,180
+Today, a font of type is a .otf or
+.ttf file stored on your computer.
+
+42
+00:02:47,180 --> 00:02:51,980
+These files contain vector information
+describing the shapes of the letter forms,
+
+43
+00:02:51,980 --> 00:02:55,709
+and also information about the space
+between different combinations of letters.
+
+44
+00:02:57,620 --> 00:03:02,870
+So a font is the physical manifestation
+of type, whether in metal, film or code.
+
+45
+00:03:03,980 --> 00:03:05,385
+In contrast to a font,
+
+46
+00:03:05,385 --> 00:03:10,170
+typeface describes the visual design
+of a particular set of letter forms.
+
+47
+00:03:11,440 --> 00:03:14,380
+Typefaces are massive design projects.
+
+48
+00:03:14,380 --> 00:03:18,630
+To create a fully functioning
+contemporary typeface, a designer must
+
+49
+00:03:18,630 --> 00:03:22,350
+create hundreds and thousands of
+carefully considered individual drawings.
+
+50
+00:03:23,650 --> 00:03:28,757
+At minimum, typefaces these
+days include uppercase letters,
+
+51
+00:03:28,757 --> 00:03:34,960
+lowercase letters, numbers called figures,
+often in several different styles,
+
+52
+00:03:36,290 --> 00:03:40,080
+fractions and mathematical symbols,
+punctuation and
+
+53
+00:03:40,080 --> 00:03:45,190
+special characters, accented characters
+in both upper and lower case.
+
+54
+00:03:46,380 --> 00:03:49,970
+And ligatures, specially drawn
+combinations of two or more letters.
+
+55
+00:03:51,750 --> 00:03:55,760
+All of these characters must be
+individually drawn in both regular and
+
+56
+00:03:55,760 --> 00:03:57,620
+italic styles.
+
+57
+00:03:57,620 --> 00:04:01,260
+And both of these styles must be
+drawn in at least three weights.
+
+58
+00:04:01,260 --> 00:04:03,370
+Different degrees of boldness.
+
+59
+00:04:03,370 --> 00:04:07,140
+So type faces are time consuming and
+skill demanding works of design.
+
+60
+00:04:08,150 --> 00:04:12,800
+And like other works of design, they're
+protected as intellectual property.
+
+61
+00:04:12,800 --> 00:04:15,590
+In order to use a type face
+in the piece of design work,
+
+62
+00:04:15,590 --> 00:04:17,060
+you need to have a license to do so.
+
+63
+00:04:18,180 --> 00:04:21,060
+The typefaces that come with
+our operating system or
+
+64
+00:04:21,060 --> 00:04:25,570
+other software have been licensed for
+us by the software company.
+
+65
+00:04:25,570 --> 00:04:29,000
+But most other high quality
+typefaces must be purchased and
+
+66
+00:04:29,000 --> 00:04:32,480
+downloaded from their designer or
+distributor in order to be used legally.

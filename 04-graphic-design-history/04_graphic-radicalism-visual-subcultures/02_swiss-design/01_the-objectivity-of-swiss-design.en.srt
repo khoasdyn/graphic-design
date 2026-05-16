@@ -1,0 +1,319 @@
+1
+00:00:00,820 --> 00:00:05,720
+We often think of graphic design as being something that
+
+2
+00:00:05,720 --> 00:00:10,910
+is really expressive and has a great visual quality, but
+
+3
+00:00:10,910 --> 00:00:17,530
+there are periods when graphic designers decide for several reasons
+
+4
+00:00:17,530 --> 00:00:23,790
+that the visual language of their design needs some kind of control.
+
+5
+00:00:23,790 --> 00:00:29,360
+The most famous time that this happened was in the late 1950s in
+
+6
+00:00:29,360 --> 00:00:34,980
+Switzerland when a group of young designers really embraced
+
+7
+00:00:34,980 --> 00:00:40,310
+the idea of what they called objective graphic design.
+
+8
+00:00:40,310 --> 00:00:46,390
+Objective graphic design was supposed to be design that used typography and
+
+9
+00:00:46,390 --> 00:00:51,370
+photography to communicate facts to people.
+
+10
+00:00:51,370 --> 00:00:54,330
+In other words, whatever the subject was, and
+
+11
+00:00:54,330 --> 00:01:00,250
+it didn't matter if it was a car advertisement, or an educational program,
+
+12
+00:01:00,250 --> 00:01:04,410
+or even a description of an art exhibition.
+
+13
+00:01:04,410 --> 00:01:08,040
+The design needed to be sober, simple,
+
+14
+00:01:08,040 --> 00:01:13,380
+usually driven by a use of typography that was radically simplified.
+
+15
+00:01:13,380 --> 00:01:19,610
+If images were used, photographs were preferred over illustrations,
+
+16
+00:01:19,610 --> 00:01:25,490
+because photographs were seen as something that was a record of what a thing
+
+17
+00:01:25,490 --> 00:01:30,550
+actually looked like instead of the idea of something that could be manipulated,
+
+18
+00:01:30,550 --> 00:01:36,160
+or with an illustration, something that had personal expression embedded in it.
+
+19
+00:01:36,160 --> 00:01:41,250
+This cover that we're looking at is from a magazine called New Graphic Design,
+
+20
+00:01:41,250 --> 00:01:43,070
+published in 1958.
+
+21
+00:01:43,070 --> 00:01:48,890
+And this young group of designers, led by a man named Joseph Muller-Brockmann,
+
+22
+00:01:48,890 --> 00:01:53,340
+used the magazine to describe the kind of work that they felt really
+
+23
+00:01:53,340 --> 00:01:56,060
+adhered to this strict set of ideals.
+
+24
+00:01:56,060 --> 00:01:59,120
+You can tell even by looking at this front cover
+
+25
+00:01:59,120 --> 00:02:02,630
+that the magazine is set on a four column grid.
+
+26
+00:02:02,630 --> 00:02:06,390
+It's in multiple languages, and each one is set identically.
+
+27
+00:02:07,550 --> 00:02:13,440
+And the typeface is Akzidenz-Grotesk, which is an early version of Helvetica.
+
+28
+00:02:13,440 --> 00:02:18,150
+The style kind of continued on to use Akzidenz, to use Helvetica,
+
+29
+00:02:18,150 --> 00:02:19,800
+to use Universe.
+
+30
+00:02:19,800 --> 00:02:23,620
+These plain sans serif fonts were seen as the ultimate
+
+31
+00:02:23,620 --> 00:02:28,420
+perfected modern form that also didn't really refer to history,
+
+32
+00:02:28,420 --> 00:02:32,750
+that looked contemporary, but were extremely plain.
+
+33
+00:02:32,750 --> 00:02:37,460
+This ad that I'm showing you is actually for a department store.
+
+34
+00:02:37,460 --> 00:02:42,726
+It's kind of an Ikea type ad, in that it shows a set of products,
+
+35
+00:02:42,726 --> 00:02:45,954
+furniture, and it's from 1960.
+
+36
+00:02:45,954 --> 00:02:48,562
+The department store was called Globus,
+
+37
+00:02:48,562 --> 00:02:51,850
+and it also depicts the designers of the furniture.
+
+38
+00:02:51,850 --> 00:02:56,540
+But you look at the furniture and you realize that the pictures themselves
+
+39
+00:02:56,540 --> 00:02:59,610
+look like they could be just inventory pictures.
+
+40
+00:02:59,610 --> 00:03:04,780
+There's no photo styling, there's no potted plant to make the dresser look
+
+41
+00:03:04,780 --> 00:03:11,660
+nicer, everything is presented almost like police forensic photography.
+
+42
+00:03:11,660 --> 00:03:14,860
+Again, the idea was that the photograph
+
+43
+00:03:14,860 --> 00:03:20,178
+should be used as a device to deliver the truth to people.
+
+44
+00:03:20,178 --> 00:03:25,180
+Even in a medium that was supposed to be seductive, like in advertisement.
+
+45
+00:03:25,180 --> 00:03:26,360
+Now, why was this?
+
+46
+00:03:26,360 --> 00:03:30,480
+Where was this interest in objectivity come from?
+
+47
+00:03:30,480 --> 00:03:34,070
+These designers were reacting to the idea
+
+48
+00:03:34,070 --> 00:03:39,150
+that the war that had rocked Europe had been driven by political passions,
+
+49
+00:03:39,150 --> 00:03:44,010
+political prejudices, and a kind of embrace of violence, and
+
+50
+00:03:44,010 --> 00:03:49,060
+extreme gestures, and propaganda, and all those kinds of things.
+
+51
+00:03:49,060 --> 00:03:54,855
+And so this radically simplified language was seen as kind of cool scientific
+
+52
+00:03:54,855 --> 00:04:01,350
+response to trying to eliminate all that extremity out of the lives of people.
+
+53
+00:04:01,350 --> 00:04:07,530
+The idea that the graphic designer, through their production of this very calm
+
+54
+00:04:07,530 --> 00:04:13,050
+rational work, would be a force for cultural good was part of their program.
+
+55
+00:04:13,050 --> 00:04:19,770
+So, the New Graphic Design really promoted this style not just for an aesthetic but
+
+56
+00:04:19,770 --> 00:04:25,620
+for the feeling that it could be used to create a sense of cultural calm.
+
+57
+00:04:25,620 --> 00:04:31,120
+One of the interesting things about Swiss design is that it was used for
+
+58
+00:04:31,120 --> 00:04:33,080
+all kinds of clients.
+
+59
+00:04:33,080 --> 00:04:37,690
+For instance, this is an ad designed by a wonderful designer
+
+60
+00:04:37,690 --> 00:04:40,120
+in that group named Carlos Vivarelli.
+
+61
+00:04:40,120 --> 00:04:43,240
+It's for a manufacturer of wall plugs,
+
+62
+00:04:43,240 --> 00:04:48,120
+which seems like a really unglamorous product, and the photographs,
+
+63
+00:04:48,120 --> 00:04:52,260
+as they're presented in the ad, are photographed perfectly.
+
+64
+00:04:52,260 --> 00:04:54,610
+It's black and white photography.
+
+65
+00:04:54,610 --> 00:04:58,800
+It looks, again, simple and kind of like police evidence, but
+
+66
+00:04:58,800 --> 00:05:03,020
+it's done with a kind of craft that makes the objects really beautiful.
+
+67
+00:05:03,020 --> 00:05:06,240
+And then the sense of the type around it,
+
+68
+00:05:06,240 --> 00:05:11,890
+where you can see all the information is organized on a grid,
+
+69
+00:05:11,890 --> 00:05:14,940
+it's organized without a complicated hierarchy,
+
+70
+00:05:14,940 --> 00:05:19,280
+all you have is the repeated name of the manufacturer at large,
+
+71
+00:05:19,280 --> 00:05:23,990
+but all the other type is small so that there's this kind of clarity and
+
+72
+00:05:23,990 --> 00:05:29,140
+lack of complexity that's favoring the sort of calm communication.
+
+73
+00:05:29,140 --> 00:05:33,270
+Even in this ad for a manufacturer of faucets,
+
+74
+00:05:33,270 --> 00:05:36,510
+the photographs are really beautifully done.
+
+75
+00:05:36,510 --> 00:05:40,730
+Even the photography has been created to fit the grid.
+
+76
+00:05:40,730 --> 00:05:45,943
+The mathematics of the grid, which were felt to be akin to an architecture
+
+77
+00:05:45,943 --> 00:05:51,829
+of the page, was another critical part of Swiss design, the idea that information
+
+78
+00:05:51,829 --> 00:05:57,494
+could be structured in the same kind of rational way that buildings were built.
+
+79
+00:05:57,494 --> 00:06:02,492
+It was an idea that contributed to the notion of the graphic
+
+80
+00:06:02,492 --> 00:06:05,964
+designer as builder of communication.

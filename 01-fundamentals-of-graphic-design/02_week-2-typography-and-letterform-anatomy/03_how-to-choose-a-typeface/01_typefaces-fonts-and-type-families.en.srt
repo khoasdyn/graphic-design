@@ -1,0 +1,354 @@
+1
+00:00:00,740 --> 00:00:02,660
+When you first start to work with type,
+
+2
+00:00:02,660 --> 00:00:05,870
+one of the things that can be the most
+daunting is choosing a typeface.
+
+3
+00:00:05,870 --> 00:00:10,630
+There's so many typefaces out there,
+it can be quite overwhelming.
+
+4
+00:00:10,630 --> 00:00:11,850
+How do you know which one to choose?
+
+5
+00:00:11,850 --> 00:00:14,880
+How do you know the good
+ones from the bad ones, or
+
+6
+00:00:14,880 --> 00:00:16,970
+how do you know which one might
+be right for a certain job?
+
+7
+00:00:16,970 --> 00:00:18,700
+And that's what we're going to look at.
+
+8
+00:00:18,700 --> 00:00:21,050
+We're gonna look at how
+do you choose a typeface.
+
+9
+00:00:22,730 --> 00:00:25,260
+Let's start by clarifying
+just what a typeface is.
+
+10
+00:00:26,830 --> 00:00:29,080
+We all think we know what a typeface is.
+
+11
+00:00:29,080 --> 00:00:32,200
+It's that thing that we recognize
+the shape of when we see it.
+
+12
+00:00:32,200 --> 00:00:35,790
+We see these shapes, and
+we think oh, that's very familiar.
+
+13
+00:00:35,790 --> 00:00:37,879
+We know that typeface,
+it's Times New Roman.
+
+14
+00:00:39,830 --> 00:00:43,440
+For most typefaces,
+you'd use the regular or Roman version.
+
+15
+00:00:43,440 --> 00:00:47,690
+This means that the strokes
+are straight and non-italic, and
+
+16
+00:00:47,690 --> 00:00:50,550
+it's an average weight,
+not too heavy and not too light.
+
+17
+00:00:52,760 --> 00:00:56,280
+Each typeface is normally
+part of a larger type family.
+
+18
+00:00:56,280 --> 00:00:59,890
+A simple family is made up
+of the regular or Roman,
+
+19
+00:00:59,890 --> 00:01:04,630
+a bolder version, an italic version for
+emphasis, and bold italic version.
+
+20
+00:01:04,630 --> 00:01:06,970
+And this makes up a simple type family.
+
+21
+00:01:08,790 --> 00:01:11,400
+One thing that often
+causes a little confusion
+
+22
+00:01:11,400 --> 00:01:15,270
+is the difference between a typeface and
+a font.
+
+23
+00:01:15,270 --> 00:01:19,580
+Often in computer programs,
+the typeface is described as a font, but
+
+24
+00:01:19,580 --> 00:01:22,230
+the two terms actually aren't synonymous.
+
+25
+00:01:22,230 --> 00:01:25,387
+So let's take a look at the difference
+between a font and a typeface.
+
+26
+00:01:29,633 --> 00:01:32,510
+A typeface is what we've
+already looked at.
+
+27
+00:01:32,510 --> 00:01:35,560
+So that's one style within a type family.
+
+28
+00:01:35,560 --> 00:01:38,640
+So here we can see
+Times Italic is a typeface.
+
+29
+00:01:38,640 --> 00:01:40,420
+Times Roman is a typeface.
+
+30
+00:01:40,420 --> 00:01:42,120
+Times Bold is a typeface.
+
+31
+00:01:42,120 --> 00:01:45,080
+And it doesn't matter what
+size you set that typeface in
+
+32
+00:01:45,080 --> 00:01:47,970
+it's still going to be the same typeface,
+Times Roman.
+
+33
+00:01:49,280 --> 00:01:54,140
+When used correctly, the term font
+actually applies to both the typeface and
+
+34
+00:01:54,140 --> 00:01:56,530
+the size that it's set in.
+
+35
+00:01:56,530 --> 00:02:01,020
+So for instance, 72 point Times Roman
+would be a totally different font
+
+36
+00:02:01,020 --> 00:02:04,660
+than 36 point Times Roman, even though
+they would be the same typeface.
+
+37
+00:02:07,330 --> 00:02:11,489
+And this terminology is from the days
+of metal type, when type would be cast
+
+38
+00:02:11,489 --> 00:02:15,054
+on a certain size body, and
+the type would actually be redrawn,
+
+39
+00:02:15,054 --> 00:02:18,373
+depending on the size that it
+was going to be reproduced at.
+
+40
+00:02:18,373 --> 00:02:19,232
+So actually,
+
+41
+00:02:19,232 --> 00:02:24,310
+72 point Times Roman would look slightly
+different from 36 point Times Roman.
+
+42
+00:02:24,310 --> 00:02:28,370
+And so it would be a different font
+because the letter forms would be adjusted
+
+43
+00:02:28,370 --> 00:02:29,620
+to print at a certain size.
+
+44
+00:02:29,620 --> 00:02:33,590
+And that's no longer the case
+with digital typography,
+
+45
+00:02:33,590 --> 00:02:37,430
+where everything is scaled up and
+scaled down very evenly.
+
+46
+00:02:37,430 --> 00:02:41,005
+So we really now have changed the way
+that we use the term font, and
+
+47
+00:02:41,005 --> 00:02:43,575
+the two become relatively interchangeable.
+
+48
+00:02:43,575 --> 00:02:48,850
+But if you ever get stuck or get confused,
+it's always safer just to save typeface.
+
+49
+00:02:51,040 --> 00:02:53,650
+When choosing a typeface,
+it can help you to start up
+
+50
+00:02:53,650 --> 00:02:56,500
+by asking yourself some of
+the larger typographic questions.
+
+51
+00:02:57,920 --> 00:03:00,770
+Should I use a Serif, or a Sans Serif?
+
+52
+00:03:00,770 --> 00:03:02,945
+And what's the difference
+between the two anyway?
+
+53
+00:03:02,945 --> 00:03:04,400
+Well we can take a look at that right now.
+
+54
+00:03:05,530 --> 00:03:07,700
+Serifs basically,
+at the end of their strokes
+
+55
+00:03:08,740 --> 00:03:13,180
+they have areas that stick out
+beyond the end of the stroke.
+
+56
+00:03:13,180 --> 00:03:15,730
+And these were often originally came from
+
+57
+00:03:15,730 --> 00:03:18,220
+chisel marks when letters
+were carved into stone.
+
+58
+00:03:18,220 --> 00:03:22,750
+But they also became decorative and
+exist in many different forms.
+
+59
+00:03:22,750 --> 00:03:27,300
+One of the functions of the Serif is
+to actually accentuate the baseline and
+
+60
+00:03:27,300 --> 00:03:30,268
+this sometimes helps the letters
+be easier to read in long text.
+
+61
+00:03:30,268 --> 00:03:34,380
+In contrast,
+Sans Serifs have no serifs at all.
+
+62
+00:03:34,380 --> 00:03:39,543
+You can see that the strokes are actually
+truncated at their terminals,
+
+63
+00:03:39,543 --> 00:03:41,800
+they're cut off flat.
+
+64
+00:03:41,800 --> 00:03:44,360
+This gives a very clean, modern look.
+
+65
+00:03:44,360 --> 00:03:47,620
+And while we've been trained to
+read Serifs perhaps a little bit
+
+66
+00:03:47,620 --> 00:03:51,240
+easier than Sans Serifs, we're so
+accustomed to it now that
+
+67
+00:03:51,240 --> 00:03:55,140
+you can really read both of them
+with the same speed and legibility.
+
+68
+00:03:55,140 --> 00:03:59,380
+So one of the deciding factors is often
+just how the type looks and feels.
+
+69
+00:03:59,380 --> 00:04:02,510
+A Serif obviously feels a little
+bit old more old fashioned,
+
+70
+00:04:02,510 --> 00:04:04,270
+a little bit more classical.
+
+71
+00:04:04,270 --> 00:04:08,450
+Whereas a Sans Serif can feel more modern
+and cleaner, more geometric as well.
+
+72
+00:04:09,620 --> 00:04:12,360
+So we've broken down
+the categories into Serif and
+
+73
+00:04:12,360 --> 00:04:14,660
+Sans Serif, two major categories.
+
+74
+00:04:14,660 --> 00:04:18,350
+But let's break them down a little bit
+further and see what happens after that.
+
+75
+00:04:18,350 --> 00:04:21,190
+Let's start by looking at how
+the Serif typefaces break down

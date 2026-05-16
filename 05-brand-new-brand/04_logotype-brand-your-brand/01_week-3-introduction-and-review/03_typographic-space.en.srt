@@ -1,0 +1,435 @@
+1
+00:00:01,490 --> 00:00:06,450
+Typography is as much about shaping the
+space between and around letters, words,
+
+2
+00:00:06,450 --> 00:00:09,940
+and blocks of text as it is
+about shaping type itself.
+
+3
+00:00:10,950 --> 00:00:14,710
+In typography, there are terms for
+different kinds of spaces and
+
+4
+00:00:14,710 --> 00:00:19,030
+there are principles that govern how these
+spaces should relate to one another.
+
+5
+00:00:19,030 --> 00:00:21,570
+So let's take a closer
+look at typographic space.
+
+6
+00:00:23,390 --> 00:00:26,350
+The spacing of letters relative
+to one another in a typeface
+
+7
+00:00:26,350 --> 00:00:27,890
+is called letter spacing.
+
+8
+00:00:29,040 --> 00:00:33,230
+Type designers program letter
+spacing directly into the font file.
+
+9
+00:00:33,230 --> 00:00:36,360
+In general, they aim to make
+the spaces between letters
+
+10
+00:00:36,360 --> 00:00:38,350
+balanced with the spaces within letters.
+
+11
+00:00:40,000 --> 00:00:43,880
+Adding or subtracting space between
+the letters in a word, sentence, or
+
+12
+00:00:43,880 --> 00:00:47,640
+paragraph in typesetting
+is called tracking.
+
+13
+00:00:47,640 --> 00:00:50,810
+If you're setting type at small sizes,
+like nine points or
+
+14
+00:00:50,810 --> 00:00:54,130
+below, adding a little bit of tracking,
+say 10 or
+
+15
+00:00:54,130 --> 00:00:57,510
+20 units, can help make
+the letters more clearly legible.
+
+16
+00:00:59,170 --> 00:01:00,470
+But at large sizes,
+
+17
+00:01:00,470 --> 00:01:04,480
+too much tracking will make a word
+start to visually disintegrate,
+
+18
+00:01:04,480 --> 00:01:08,230
+because the letters aren't close enough to
+one another to stick together as a word.
+
+19
+00:01:09,590 --> 00:01:13,610
+In fact, if you're setting a large title,
+you may want to set negative tracking,
+
+20
+00:01:13,610 --> 00:01:17,079
+to bring the letters even closer together
+than their native letter spacing.
+
+21
+00:01:18,870 --> 00:01:19,610
+One place for
+
+22
+00:01:19,610 --> 00:01:25,130
+extra tracking is always appropriate
+is in setting all uppercase type.
+
+23
+00:01:25,130 --> 00:01:29,190
+Because uppercase letters usually
+appear next to lower case letters.
+
+24
+00:01:29,190 --> 00:01:32,650
+They're designed with the tighter
+spacing of the lower case.
+
+25
+00:01:32,650 --> 00:01:34,300
+So when you set them with one another.
+
+26
+00:01:34,300 --> 00:01:37,110
+You need to add tracking
+a good 20 to 50 units.
+
+27
+00:01:39,730 --> 00:01:42,880
+Adjusting the spacing between
+two particular letters
+
+28
+00:01:42,880 --> 00:01:45,950
+regardless of the overall
+tracking is called kerning.
+
+29
+00:01:47,150 --> 00:01:50,390
+Kerning is sometimes necessary
+when you have two letters that fit
+
+30
+00:01:50,390 --> 00:01:52,380
+together awkwardly.
+
+31
+00:01:52,380 --> 00:01:55,570
+In this word, because of
+the shapes of the uppercase A and
+
+32
+00:01:55,570 --> 00:02:00,230
+the v, there's some distracting extra
+space between these two letters.
+
+33
+00:02:00,230 --> 00:02:02,020
+So we'll kern them to be closer together.
+
+34
+00:02:03,400 --> 00:02:06,440
+Typefaces these days
+are preprogrammed with kerning for
+
+35
+00:02:06,440 --> 00:02:08,710
+problematic letter combinations.
+
+36
+00:02:08,710 --> 00:02:11,240
+So manually kerning is rarely necessary.
+
+37
+00:02:11,240 --> 00:02:16,320
+The space between lines
+of type in a paragraph.
+
+38
+00:02:16,320 --> 00:02:20,810
+The space between one baseline and
+the next is called leading.
+
+39
+00:02:20,810 --> 00:02:24,490
+The name comes from the strips of lead
+that used to be placed between lines of
+
+40
+00:02:24,490 --> 00:02:25,980
+type in letterpress printing.
+
+41
+00:02:27,630 --> 00:02:33,140
+A particular setting of type is described
+as a combination of type size and leading.
+
+42
+00:02:33,140 --> 00:02:34,990
+A common setting for text in books, for
+
+43
+00:02:34,990 --> 00:02:38,370
+instance is nine point type
+with 12 points of leading.
+
+44
+00:02:39,520 --> 00:02:43,940
+This is described as typeset 9/12,
+and it's written like this.
+
+45
+00:02:45,580 --> 00:02:49,050
+There's no easy rule to
+determine proper leading, but
+
+46
+00:02:49,050 --> 00:02:53,520
+the principle is to set the lines of type
+far enough away from one another that our
+
+47
+00:02:53,520 --> 00:02:56,350
+eyes can clearly distinguish between them,
+but
+
+48
+00:02:56,350 --> 00:03:01,220
+still close enough together that we see
+the paragraph of type as a single block.
+
+49
+00:03:01,220 --> 00:03:04,020
+And not as a collection of
+disconnected floating lines.
+
+50
+00:03:05,220 --> 00:03:07,970
+In this typesetting there
+is too little leading.
+
+51
+00:03:07,970 --> 00:03:11,970
+It's hard for our eyes to follow along
+the line without getting it confused with
+
+52
+00:03:11,970 --> 00:03:13,230
+the one above or below.
+
+53
+00:03:14,750 --> 00:03:17,810
+And in this paragraph there's
+probably too much leading.
+
+54
+00:03:17,810 --> 00:03:20,050
+The lines are really distinct
+from one another but
+
+55
+00:03:20,050 --> 00:03:24,540
+the paragraph is no longer holding
+together as one visually cohesive chunk.
+
+56
+00:03:26,620 --> 00:03:30,090
+The x height of the typeface you're
+setting affects the leading,
+
+57
+00:03:30,090 --> 00:03:34,860
+because typefaces with big x heights look
+visually larger than typefaces with small
+
+58
+00:03:34,860 --> 00:03:36,530
+x heights, they need more leading.
+
+59
+00:03:37,610 --> 00:03:40,570
+Here both typefaces are set nine over 12,
+but
+
+60
+00:03:40,570 --> 00:03:44,575
+the typeface on the right with the smaller
+excite, feels like it has more leading.
+
+61
+00:03:46,200 --> 00:03:51,180
+Another factor in this matrix of
+spacial relationships, is line length.
+
+62
+00:03:51,180 --> 00:03:54,929
+Line length is measured by the average
+number of letters that fit on a line.
+
+63
+00:03:56,070 --> 00:04:00,050
+A good line length is long enough that
+your eye doesn't have to keep start new
+
+64
+00:04:00,050 --> 00:04:05,060
+lines every few words, but short enough
+that when you come to the end of one line
+
+65
+00:04:05,060 --> 00:04:08,520
+you're close enough to the start of
+the next to be able to find it easily.
+
+66
+00:04:08,520 --> 00:04:13,260
+66 characters per line is
+often seen as a sweet spot for
+
+67
+00:04:13,260 --> 00:04:17,340
+line length, but
+up to 80 characters still works, and
+
+68
+00:04:17,340 --> 00:04:20,880
+down to 40 for
+narrower columns of text also works.
+
+69
+00:04:22,360 --> 00:04:24,780
+So how does line length affect leading?
+
+70
+00:04:24,780 --> 00:04:28,230
+Well, if your lines are longer,
+you may need more space between them
+
+71
+00:04:28,230 --> 00:04:30,650
+in order to help the reader's
+eyes follow along them.
+
+72
+00:04:30,650 --> 00:04:35,830
+A final variable is text alignment.
+
+73
+00:04:35,830 --> 00:04:38,000
+When text is aligned on the left side and
+
+74
+00:04:38,000 --> 00:04:40,930
+not on the right,
+it's referred to as left aligned.
+
+75
+00:04:41,990 --> 00:04:45,850
+The advantage of setting type this way
+is that it allows the typeface's native
+
+76
+00:04:45,850 --> 00:04:50,190
+letter spacing and
+word spacing to be preserved unaltered.
+
+77
+00:04:50,190 --> 00:04:54,080
+The disadvantage is that it creates
+an uneven edge along one side of the text,
+
+78
+00:04:54,080 --> 00:04:55,760
+called a rag.
+
+79
+00:04:55,760 --> 00:04:59,050
+And in a future video we'll look at
+how this rag can be manipulated to
+
+80
+00:04:59,050 --> 00:05:01,240
+make it as visually pleasing as possible.
+
+81
+00:05:02,470 --> 00:05:05,940
+An alternative to left aligned
+text is justified text,
+
+82
+00:05:05,940 --> 00:05:09,680
+text that has been aligned on
+both the left and right sides.
+
+83
+00:05:09,680 --> 00:05:14,080
+The advantage of setting type like this is
+that it creates even edges on both sides.
+
+84
+00:05:15,130 --> 00:05:18,910
+But the disadvantages that word
+spacing and/or tracking have to be
+
+85
+00:05:18,910 --> 00:05:23,440
+altered in order to make longer lines
+shorter and shorter lines longer.
+
+86
+00:05:23,440 --> 00:05:27,290
+And this breaks up the lines of text,
+creating vertical channels through
+
+87
+00:05:27,290 --> 00:05:31,270
+the paragraph, and has to be
+compensated for by increasing leading.
+
+88
+00:05:33,210 --> 00:05:37,910
+So as you can see the variables that
+define typographic space, tracking,
+
+89
+00:05:37,910 --> 00:05:42,200
+leading, line length, and
+alignment all effect one another.
+
+90
+00:05:42,200 --> 00:05:46,420
+So as a typographer it's important to
+be really aware of all of these spacial
+
+91
+00:05:46,420 --> 00:05:48,490
+relationships when your working with type.

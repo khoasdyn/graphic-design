@@ -1,0 +1,410 @@
+1
+00:00:01,240 --> 00:00:05,365
+Over the last two weeks we've seen how
+type face choice, composition, and
+
+2
+00:00:05,365 --> 00:00:10,060
+typesetting not only determine the
+aesthetics of a piece of typography but
+
+3
+00:00:10,060 --> 00:00:12,560
+also shape its meaning in subtle ways.
+
+4
+00:00:13,610 --> 00:00:17,745
+In this video, we're going to go a step
+further and look at how the tools
+
+5
+00:00:17,745 --> 00:00:23,159
+of typesetting can be used to dramatically
+express meaning through type.
+
+6
+00:00:23,159 --> 00:00:27,877
+In traditional typography, the objective
+has usually been to present the text in as
+
+7
+00:00:27,877 --> 00:00:31,770
+elegant, legible, and
+efficient a way as possible.
+
+8
+00:00:31,770 --> 00:00:35,570
+Typographic styles have historically
+reflected the conventions of the time
+
+9
+00:00:35,570 --> 00:00:38,130
+period more than they have
+the content of the text.
+
+10
+00:00:39,700 --> 00:00:42,522
+But since the start of the 20th century,
+artists and
+
+11
+00:00:42,522 --> 00:00:46,460
+designers have experimented with ways
+of using typography expressively.
+
+12
+00:00:47,740 --> 00:00:48,550
+In 1916 for instance,
+
+13
+00:00:48,550 --> 00:00:54,770
+the French surrealist poet
+published this concrete poem.
+
+14
+00:00:54,770 --> 00:00:56,185
+The poem is about rain and
+
+15
+00:00:56,185 --> 00:00:59,980
+its typographic form expresses
+this as much as its content does.
+
+16
+00:01:01,500 --> 00:01:06,650
+This book from around the same time by
+the Italian futurist Felipo Marinetti sets
+
+17
+00:01:06,650 --> 00:01:11,260
+out to capture a visceral sense of war
+through dramatic typographic compositions.
+
+18
+00:01:12,630 --> 00:01:16,590
+And in this book, a mid century
+typographic interpretation of a play by
+
+19
+00:01:16,590 --> 00:01:21,140
+Eugene Ionesco, typographic
+compositions express the tone and
+
+20
+00:01:21,140 --> 00:01:25,070
+pace of the dialogue progressing
+from subdued to frenetic.
+
+21
+00:01:26,610 --> 00:01:31,230
+While expressive typography was sometimes
+at odds with the functionalist outlook of
+
+22
+00:01:31,230 --> 00:01:37,200
+mid 20th century graphic design,
+it made a comeback in the 1980s and 90s.
+
+23
+00:01:37,200 --> 00:01:41,159
+This is a poster for a theater company
+by the American designer Paula Share.
+
+24
+00:01:42,950 --> 00:01:46,980
+Today the consensus amongst designers
+is that there's a time and place for
+
+25
+00:01:46,980 --> 00:01:47,760
+typography like this.
+
+26
+00:01:48,810 --> 00:01:52,910
+It might be appropriate for
+a poster or a book cover but
+
+27
+00:01:52,910 --> 00:01:57,294
+it's probably not appropriate for
+a science text book.
+
+28
+00:01:57,294 --> 00:02:01,173
+There are infinite ways to shape
+the meaning of text through typographic
+
+29
+00:02:01,173 --> 00:02:01,879
+treatment.
+
+30
+00:02:01,879 --> 00:02:06,344
+At the most basic level, we can
+manipulate meaning by using the variables
+
+31
+00:02:06,344 --> 00:02:10,390
+of typeface, size, style,
+color, and arrangement.
+
+32
+00:02:10,390 --> 00:02:12,715
+The same variables we
+use to create hierarchy.
+
+33
+00:02:13,940 --> 00:02:17,590
+By way of example,
+I'm going to style the title of this film,
+
+34
+00:02:17,590 --> 00:02:19,570
+an action movie about fast cars.
+
+35
+00:02:21,230 --> 00:02:24,240
+I'll start by changing the type
+phase to something squarer and
+
+36
+00:02:24,240 --> 00:02:27,260
+more industrial,
+something that connotes machines.
+
+37
+00:02:28,370 --> 00:02:31,140
+Then I'll change the weight
+to something super bold so
+
+38
+00:02:31,140 --> 00:02:32,760
+that it feels tough and aggressive.
+
+39
+00:02:33,780 --> 00:02:37,560
+I'll change the type to all caps
+to look even more aggressive.
+
+40
+00:02:37,560 --> 00:02:41,270
+And I'll make it italic to look like
+it's leaning forward, to connote speed.
+
+41
+00:02:42,730 --> 00:02:45,490
+To convey more of a sense
+of horizontal movement,
+
+42
+00:02:45,490 --> 00:02:48,970
+I'll break the title into two lines and
+offset them horizontally.
+
+43
+00:02:50,260 --> 00:02:53,110
+This looks pretty good, but
+maybe it feels too conventional.
+
+44
+00:02:53,110 --> 00:02:57,360
+So I'll try to differentiate
+the two words in the title.
+
+45
+00:02:57,360 --> 00:03:00,820
+I'll make fast smaller and
+lighter and track it out so
+
+46
+00:03:00,820 --> 00:03:02,770
+it feels even more nimble and speedy.
+
+47
+00:03:04,130 --> 00:03:06,190
+Now furious looks too prominent, so
+
+48
+00:03:06,190 --> 00:03:09,800
+I'll try to restore some balance
+by making it a little lighter.
+
+49
+00:03:09,800 --> 00:03:12,920
+And I'll make the ampersand smaller so
+it gets less emphasis.
+
+50
+00:03:14,700 --> 00:03:17,620
+Of course, if I were setting
+the title to a different film, or
+
+51
+00:03:17,620 --> 00:03:21,880
+TV show in this case, I'd be trying to
+convey a different set of meanings.
+
+52
+00:03:23,130 --> 00:03:26,880
+This show is about a traditional wealthy
+family in Britain at the start of the 20th
+
+53
+00:03:26,880 --> 00:03:28,150
+century.
+
+54
+00:03:28,150 --> 00:03:31,290
+So I'll choose a traditional
+British type face, Baskerville.
+
+55
+00:03:32,380 --> 00:03:36,070
+I'll set it in all caps in this case
+because that looks more formal.
+
+56
+00:03:37,410 --> 00:03:40,190
+And I'll choose the center
+line to stacked arrangement
+
+57
+00:03:40,190 --> 00:03:42,650
+because that's a traditional
+way to set title type.
+
+58
+00:03:44,420 --> 00:03:47,330
+I'll tweak it a little to
+create more visual interest.
+
+59
+00:03:47,330 --> 00:03:49,370
+I'll make Downton slightly bolder and
+
+60
+00:03:49,370 --> 00:03:52,240
+larger and
+Abbey slightly smaller and lighter.
+
+61
+00:03:53,880 --> 00:03:57,960
+In reality, there are few subjects
+that clearly suggest a particular
+
+62
+00:03:57,960 --> 00:04:00,130
+type treatment like these do.
+
+63
+00:04:00,130 --> 00:04:04,920
+In most cases as the designer, you'll need
+to make a decision about what ideas or
+
+64
+00:04:04,920 --> 00:04:07,300
+concepts you want to
+pull from the content and
+
+65
+00:04:07,300 --> 00:04:11,350
+express through the type treatment, and
+this is really a form of authorship.
+
+66
+00:04:13,400 --> 00:04:16,800
+Zooming out from a single
+title to a full composition,
+
+67
+00:04:16,800 --> 00:04:20,980
+we can revisit the idea of compositional
+gesture from last week but
+
+68
+00:04:20,980 --> 00:04:23,770
+now with an eye toward making
+the gesture expressive.
+
+69
+00:04:25,180 --> 00:04:29,770
+We can create a composition that suggests
+horizontal movement, like in this poster
+
+70
+00:04:29,770 --> 00:04:34,330
+about canal boats, conjuring up the slow
+movement of the boats along the water.
+
+71
+00:04:35,740 --> 00:04:38,890
+Or a composition that feels vertical,
+like in this poster for
+
+72
+00:04:38,890 --> 00:04:42,360
+a conference in Shanghai,
+a city know for its skyscrapers.
+
+73
+00:04:43,630 --> 00:04:46,490
+We can make a composition that's a vortex.
+
+74
+00:04:46,490 --> 00:04:51,210
+Here in this poster from the 1920s
+the vortex gesture expresses the dizzy
+
+75
+00:04:51,210 --> 00:04:53,580
+feeling of being in
+the bustle of a modern city.
+
+76
+00:04:55,030 --> 00:04:59,330
+Or a composition that is random and
+scattered, perhaps suggesting chaos or
+
+77
+00:04:59,330 --> 00:05:01,450
+something organic, like these flies.
+
+78
+00:05:02,842 --> 00:05:05,905
+Or in the opposite extreme,
+we can create a gridded and
+
+79
+00:05:05,905 --> 00:05:10,167
+orderly composition like Armin Hofmann,
+the mid century Swiss designer,
+
+80
+00:05:10,167 --> 00:05:12,979
+has done in this poster
+about formal principles.
+
+81
+00:05:14,907 --> 00:05:18,955
+There's no formula here for
+exactly what compositional gesture or
+
+82
+00:05:18,955 --> 00:05:23,640
+what typographic style will best
+express a particular meaning.
+
+83
+00:05:23,640 --> 00:05:26,800
+But that doesn't mean that
+designers are off the hook.
+
+84
+00:05:26,800 --> 00:05:31,312
+Typography is always about communication
+and a piece of expressive type is only
+
+85
+00:05:31,312 --> 00:05:35,844
+successful if it is able to clearly convey
+its intended message to an audience.
